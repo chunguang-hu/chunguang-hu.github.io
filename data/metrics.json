@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T13:42:15Z",
+  "generated_at": "2026-12-07T13:28:57Z",
   "openalex": {
     "available": true,
     "works_count": 51,
-    "total_citations": 1140,
+    "total_citations": 1146,
     "h_index": 20,
     "i10_index": 26,
-    "max_citations": 126,
+    "max_citations": 127,
     "citations_by_year": [
       {
         "year": 2003,
@@ -66,12 +66,12 @@
       {
         "year": 2025,
         "works": 11,
-        "citations": 424
+        "citations": 425
       },
       {
         "year": 2026,
         "works": 18,
-        "citations": 465
+        "citations": 470
       }
     ],
     "author_count": 3,

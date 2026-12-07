@@ -1,13 +1,13 @@
 {
   "orcid": "0009-0003-6832-3957",
   "source": "https://api.openalex.org",
-  "fetched_at": "2026-11-30T13:42:15Z",
+  "fetched_at": "2026-12-07T13:28:57Z",
   "authors": [
     {
       "id": "A5103083652",
       "url": "https://openalex.org/A5103083652",
       "name": "Chunguang Hu",
-      "cited_by_count": 1091,
+      "cited_by_count": 1094,
       "works_count": 43,
       "h_index": 19,
       "i10_index": 24,
@@ -88,13 +88,13 @@
           "year": 2025,
           "works_count": 10,
           "oa_works_count": 6,
-          "cited_by_count": 424
+          "cited_by_count": 425
         },
         {
           "year": 2026,
           "works_count": 11,
           "oa_works_count": 7,
-          "cited_by_count": 416
+          "cited_by_count": 418
         }
       ]
     },
@@ -102,7 +102,7 @@
       "id": "A5126642634",
       "url": "https://openalex.org/A5126642634",
       "name": "Chunguang Hu",
-      "cited_by_count": 49,
+      "cited_by_count": 52,
       "works_count": 7,
       "h_index": 3,
       "i10_index": 2,
@@ -120,7 +120,7 @@
           "year": 2026,
           "works_count": 6,
           "oa_works_count": 1,
-          "cited_by_count": 49
+          "cited_by_count": 52
         }
       ]
     },
@@ -147,10 +147,10 @@
   ],
   "deduplication": "按 DOI 去重，多个重复作者档案中同一论文只计一次",
   "works_count": 51,
-  "total_citations": 1140,
+  "total_citations": 1146,
   "h_index": 20,
   "i10_index": 26,
-  "max_citations": 126,
+  "max_citations": 127,
   "citations_by_year": [
     {
       "year": 2003,
@@ -210,49 +210,49 @@
     {
       "year": 2025,
       "works": 11,
-      "citations": 424
+      "citations": 425
     },
     {
       "year": 2026,
       "works": 18,
-      "citations": 465
+      "citations": 470
     }
   ],
   "per_doi_citations": {
-    "10.3390/land11020213": 126,
     "10.3390/atmos15111375": 123,
     "10.1016/j.scs.2024.105916": 100,
     "10.1016/j.eiar.2025.107895": 60,
-    "10.3390/land13111909": 57,
-    "10.1016/j.scs.2025.106357": 54,
+    "10.1016/j.scs.2025.106357": 55,
     "10.1016/j.scs.2025.106402": 43,
     "10.3390/land14030598": 42,
-    "10.1016/j.eiar.2026.108401": 27,
-    "10.3390/rs14051292": 44,
-    "10.1109/jstars.2021.3105586": 41,
+    "10.1016/j.eiar.2026.108401": 29,
+    "10.1080/17538947.2026.2616889": 15,
+    "10.1016/j.rse.2026.115311": 14,
+    "10.1016/j.landurbplan.2026.105725": 12,
+    "10.3390/land11020213": 127,
+    "10.3390/land13111909": 57,
     "10.1016/j.enbuild.2025.116220": 36,
     "10.3390/su17031085": 35,
-    "10.3390/rs14236036": 34,
-    "10.3390/ijerph192316184": 34,
-    "10.3389/feart.2023.1226795": 30,
-    "10.3389/fenvs.2022.927818": 29,
-    "10.1007/s11769-023-1397-2": 28,
-    "10.1016/j.scs.2025.106865": 15,
-    "10.1080/17538947.2026.2616889": 15,
-    "10.1016/j.rse.2026.115311": 13,
-    "10.1016/j.landurbplan.2026.105725": 12,
-    "10.1016/j.bej.2017.10.013": 43,
-    "10.1016/j.jpowsour.2020.227889": 26,
-    "10.3390/ijerph192316136": 19,
-    "10.3390/su16093741": 14,
-    "10.3390/land11101835": 8,
-    "10.3390/su16187952": 8,
-    "10.3390/app14198873": 7,
-    "10.3390/land14010153": 5,
     "10.1016/j.envpol.2026.127674": 4,
+    "10.1016/j.scs.2025.106865": 16,
     "10.1016/j.ufug.2026.129413": 2,
     "10.1186/s13717-026-00724-2": 2,
     "10.1016/j.asr.2026.08.039": 2,
+    "10.3390/rs14051292": 44,
+    "10.3389/feart.2023.1226795": 30,
+    "10.1109/jstars.2021.3105586": 41,
+    "10.3390/rs14236036": 34,
+    "10.3390/ijerph192316184": 34,
+    "10.1007/s11769-023-1397-2": 28,
+    "10.1016/j.bej.2017.10.013": 43,
+    "10.3389/fenvs.2022.927818": 29,
+    "10.3390/su16093741": 14,
+    "10.3390/land14010153": 5,
+    "10.1016/j.jpowsour.2020.227889": 26,
+    "10.3390/ijerph192316136": 19,
+    "10.3390/su16187952": 8,
+    "10.3390/app14198873": 7,
+    "10.3390/land11101835": 8,
     "10.1109/igarss55030.2025.11243605": 1,
     "10.1016/j.apr.2025.102880": 1,
     "10.2139/ssrn.5111561": 0,
@@ -273,7 +273,7 @@
       "doi": "10.1016/j.rse.2026.115311",
       "title": "A parameterization-based framework for quantifying the cooling effects of urban blue–green spaces: Comparative evaluation with buffer and Gaussian models",
       "year": 2026,
-      "cited_by_count": 13,
+      "cited_by_count": 14,
       "type": "article",
       "openalex_id": "https://openalex.org/W7131190101"
     },
@@ -309,7 +309,7 @@
       "doi": "10.1016/j.eiar.2026.108401",
       "title": "Cooling varies with green space characteristics: Unraveling nonlinear spatial heterogeneity in cooling effects of urban green spaces with geographic explainable AI",
       "year": 2026,
-      "cited_by_count": 27,
+      "cited_by_count": 29,
       "type": "article",
       "openalex_id": "https://openalex.org/W7131415770"
     },
@@ -453,7 +453,7 @@
       "doi": "10.1016/j.scs.2025.106865",
       "title": "Differentiated landscape pattern transformation strategies drive territorial space carbon neutrality: A path exploration based on mixed land use units",
       "year": 2025,
-      "cited_by_count": 15,
+      "cited_by_count": 16,
       "type": "article",
       "openalex_id": "https://openalex.org/W4414709257"
     },
@@ -471,7 +471,7 @@
       "doi": "10.1016/j.scs.2025.106357",
       "title": "Investigating the quantitative impact of the vegetation indices on the urban thermal comfort based on machine learning: A case study of the Qinhuai River Basin, China",
       "year": 2025,
-      "cited_by_count": 54,
+      "cited_by_count": 55,
       "type": "article",
       "openalex_id": "https://openalex.org/W4409195573"
     },
@@ -606,7 +606,7 @@
       "doi": "10.3390/land11020213",
       "title": "Combining MSPA-MCR Model to Evaluate the Ecological Network in Wuhan, China",
       "year": 2022,
-      "cited_by_count": 126,
+      "cited_by_count": 127,
       "type": "article",
       "openalex_id": "https://openalex.org/W4210820463"
     },
