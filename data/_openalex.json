@@ -1,13 +1,13 @@
 {
   "orcid": "0009-0003-6832-3957",
   "source": "https://api.openalex.org",
-  "fetched_at": "2026-12-07T13:28:57Z",
+  "fetched_at": "2026-12-14T19:18:31Z",
   "authors": [
     {
       "id": "A5103083652",
       "url": "https://openalex.org/A5103083652",
       "name": "Chunguang Hu",
-      "cited_by_count": 1094,
+      "cited_by_count": 1104,
       "works_count": 43,
       "h_index": 19,
       "i10_index": 24,
@@ -88,13 +88,13 @@
           "year": 2025,
           "works_count": 10,
           "oa_works_count": 6,
-          "cited_by_count": 425
+          "cited_by_count": 429
         },
         {
           "year": 2026,
           "works_count": 11,
           "oa_works_count": 7,
-          "cited_by_count": 418
+          "cited_by_count": 424
         }
       ]
     },
@@ -102,7 +102,7 @@
       "id": "A5126642634",
       "url": "https://openalex.org/A5126642634",
       "name": "Chunguang Hu",
-      "cited_by_count": 52,
+      "cited_by_count": 56,
       "works_count": 7,
       "h_index": 3,
       "i10_index": 2,
@@ -120,7 +120,7 @@
           "year": 2026,
           "works_count": 6,
           "oa_works_count": 1,
-          "cited_by_count": 52
+          "cited_by_count": 56
         }
       ]
     },
@@ -147,10 +147,10 @@
   ],
   "deduplication": "按 DOI 去重，多个重复作者档案中同一论文只计一次",
   "works_count": 51,
-  "total_citations": 1146,
+  "total_citations": 1160,
   "h_index": 20,
   "i10_index": 26,
-  "max_citations": 127,
+  "max_citations": 129,
   "citations_by_year": [
     {
       "year": 2003,
@@ -210,43 +210,44 @@
     {
       "year": 2025,
       "works": 11,
-      "citations": 425
+      "citations": 429
     },
     {
       "year": 2026,
       "works": 18,
-      "citations": 470
+      "citations": 480
     }
   ],
   "per_doi_citations": {
-    "10.3390/atmos15111375": 123,
+    "10.3390/atmos15111375": 124,
     "10.1016/j.scs.2024.105916": 100,
-    "10.1016/j.eiar.2025.107895": 60,
-    "10.1016/j.scs.2025.106357": 55,
+    "10.1016/j.eiar.2025.107895": 62,
+    "10.1016/j.scs.2025.106357": 56,
+    "10.3390/land14030598": 43,
     "10.1016/j.scs.2025.106402": 43,
-    "10.3390/land14030598": 42,
-    "10.1016/j.eiar.2026.108401": 29,
+    "10.1016/j.eiar.2026.108401": 30,
     "10.1080/17538947.2026.2616889": 15,
-    "10.1016/j.rse.2026.115311": 14,
-    "10.1016/j.landurbplan.2026.105725": 12,
-    "10.3390/land11020213": 127,
-    "10.3390/land13111909": 57,
+    "10.1016/j.rse.2026.115311": 15,
+    "10.1016/j.landurbplan.2026.105725": 14,
+    "10.3390/land11020213": 129,
+    "10.3390/land13111909": 58,
     "10.1016/j.enbuild.2025.116220": 36,
     "10.3390/su17031085": 35,
     "10.1016/j.envpol.2026.127674": 4,
     "10.1016/j.scs.2025.106865": 16,
+    "10.1186/s13717-026-00724-2": 3,
     "10.1016/j.ufug.2026.129413": 2,
-    "10.1186/s13717-026-00724-2": 2,
     "10.1016/j.asr.2026.08.039": 2,
     "10.3390/rs14051292": 44,
     "10.3389/feart.2023.1226795": 30,
     "10.1109/jstars.2021.3105586": 41,
     "10.3390/rs14236036": 34,
     "10.3390/ijerph192316184": 34,
-    "10.1007/s11769-023-1397-2": 28,
+    "10.1007/s11769-023-1397-2": 29,
+    "10.1080/13504509.2026.2698121": 1,
     "10.1016/j.bej.2017.10.013": 43,
     "10.3389/fenvs.2022.927818": 29,
-    "10.3390/su16093741": 14,
+    "10.3390/su16093741": 13,
     "10.3390/land14010153": 5,
     "10.1016/j.jpowsour.2020.227889": 26,
     "10.3390/ijerph192316136": 19,
@@ -258,7 +259,6 @@
     "10.2139/ssrn.5111561": 0,
     "10.5281/zenodo.20323909": 0,
     "10.1021/acs.est.6c09652": 0,
-    "10.1080/13504509.2026.2698121": 0,
     "10.1016/j.enbuild.2026.118156": 0,
     "10.5281/zenodo.22281416": 0,
     "10.1016/j.envres.2026.125570": 0,
@@ -273,7 +273,7 @@
       "doi": "10.1016/j.rse.2026.115311",
       "title": "A parameterization-based framework for quantifying the cooling effects of urban blue–green spaces: Comparative evaluation with buffer and Gaussian models",
       "year": 2026,
-      "cited_by_count": 14,
+      "cited_by_count": 15,
       "type": "article",
       "openalex_id": "https://openalex.org/W7131190101"
     },
@@ -309,7 +309,7 @@
       "doi": "10.1016/j.eiar.2026.108401",
       "title": "Cooling varies with green space characteristics: Unraveling nonlinear spatial heterogeneity in cooling effects of urban green spaces with geographic explainable AI",
       "year": 2026,
-      "cited_by_count": 29,
+      "cited_by_count": 30,
       "type": "article",
       "openalex_id": "https://openalex.org/W7131415770"
     },
@@ -327,7 +327,7 @@
       "doi": "10.1186/s13717-026-00724-2",
       "title": "Decoding urban heat and cold cores: spatiotemporal evolution and multidimensional drivers in hyper-urbanized regions",
       "year": 2026,
-      "cited_by_count": 2,
+      "cited_by_count": 3,
       "type": "article",
       "openalex_id": "https://openalex.org/W7168310255"
     },
@@ -390,7 +390,7 @@
       "doi": "10.1080/13504509.2026.2698121",
       "title": "Optimizing blue–green infrastructure for sustainable urban cooling: nonlinear thresholds of internal attributes and built environments",
       "year": 2026,
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "type": "article",
       "openalex_id": "https://openalex.org/W7167087270"
     },
@@ -426,7 +426,7 @@
       "doi": "10.1016/j.landurbplan.2026.105725",
       "title": "Unveiling urban heat exposure risk networks: a network analysis approach for mitigating thermal discomfort",
       "year": 2026,
-      "cited_by_count": 12,
+      "cited_by_count": 14,
       "type": "article",
       "openalex_id": "https://openalex.org/W7164755526"
     },
@@ -444,7 +444,7 @@
       "doi": "10.1016/j.eiar.2025.107895",
       "title": "Decoding spatial patterns of urban thermal comfort: Explainable machine learning reveals drivers of thermal perception",
       "year": 2025,
-      "cited_by_count": 60,
+      "cited_by_count": 62,
       "type": "article",
       "openalex_id": "https://openalex.org/W4408130330"
     },
@@ -471,7 +471,7 @@
       "doi": "10.1016/j.scs.2025.106357",
       "title": "Investigating the quantitative impact of the vegetation indices on the urban thermal comfort based on machine learning: A case study of the Qinhuai River Basin, China",
       "year": 2025,
-      "cited_by_count": 55,
+      "cited_by_count": 56,
       "type": "article",
       "openalex_id": "https://openalex.org/W4409195573"
     },
@@ -480,7 +480,7 @@
       "doi": "10.3390/land14030598",
       "title": "Spatiotemporal Dynamics and Response of Land Surface Temperature and Kernel Normalized Difference Vegetation Index in Yangtze River Economic Belt, China: Multi-Method Analysis",
       "year": 2025,
-      "cited_by_count": 42,
+      "cited_by_count": 43,
       "type": "article",
       "openalex_id": "https://openalex.org/W4408414445"
     },
@@ -534,7 +534,7 @@
       "doi": "10.3390/su16093741",
       "title": "A Study of the Spatiotemporal Evolution Patterns and Coupling Coordination between Ecosystem Service Values and Habitat Quality in Diverse Scenarios: The Case of Chengdu Metropolitan Area, China",
       "year": 2024,
-      "cited_by_count": 14,
+      "cited_by_count": 13,
       "type": "article",
       "openalex_id": "https://openalex.org/W4396518598"
     },
@@ -561,7 +561,7 @@
       "doi": "10.3390/atmos15111375",
       "title": "Impact of Urban Surfaces on Microclimatic Conditions and Thermal Comfort in Burdur, Türkiye",
       "year": 2024,
-      "cited_by_count": 123,
+      "cited_by_count": 124,
       "type": "article",
       "openalex_id": "https://openalex.org/W4404373409"
     },
@@ -570,7 +570,7 @@
       "doi": "10.3390/land13111909",
       "title": "Spatiotemporal Changes and Influencing Factors of the Coupled Production–Living–Ecological Functions in the Yellow River Basin, China",
       "year": 2024,
-      "cited_by_count": 57,
+      "cited_by_count": 58,
       "type": "article",
       "openalex_id": "https://openalex.org/W4404345028"
     },
@@ -597,7 +597,7 @@
       "doi": "10.1007/s11769-023-1397-2",
       "title": "Multi-Scenario Simulation of the Impact of Land Use Change on the Ecosystem Service Value in the Suzhou-Wuxi-Changzhou Metropolitan Area, China",
       "year": 2023,
-      "cited_by_count": 28,
+      "cited_by_count": 29,
       "type": "article",
       "openalex_id": "https://openalex.org/W4388913144"
     },
@@ -606,7 +606,7 @@
       "doi": "10.3390/land11020213",
       "title": "Combining MSPA-MCR Model to Evaluate the Ecological Network in Wuhan, China",
       "year": 2022,
-      "cited_by_count": 127,
+      "cited_by_count": 129,
       "type": "article",
       "openalex_id": "https://openalex.org/W4210820463"
     },
