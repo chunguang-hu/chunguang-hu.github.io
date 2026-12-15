@@ -6,8 +6,10 @@
     "10.1016/j.rse.2026.115311",
     "10.1016/j.eiar.2025.107895",
     "10.1016/j.scs.2024.105916",
-    "10.1016/j.enbuild.2026.118156",
-    "10.1016/j.ufug.2026.129413"
+    "10.1016/j.scs.2025.106402",
+    "10.1016/j.cities.2026.107727",
+    "10.1016/j.ufug.2026.129413",
+    "10.1016/j.scs.2025.106357"
   ],
   "corresponding": [
     "10.3390/land14010153",
@@ -75,23 +77,29 @@
       "url": "https://doi.org/10.1016/j.scs.2024.105916"
     },
     {
-      "doi": "10.1016/j.enbuild.2026.118156",
-      "title": "Spatially heterogeneous impacts of 2D/3D urban form on thermal comfort: insights from urban functional zones",
+      "doi": "10.1016/j.scs.2025.106402",
+      "title": "The landscape pattern characteristics of urban built-up land significantly influence urban thermal comfort: Evidence from large cities in China",
       "authors": [
         "Chunguang Hu",
-        "Chunqiang Li",
-        "Houbao Fan",
-        "Xiaohuan Gu",
-        "Xin Li",
-        "Jinyu Hu",
-        "Peng Zeng",
-        "Jianqing Zhao"
+        "Hui Zeng"
       ],
-      "journal": "Energy and Buildings",
+      "journal": "Sustainable Cities and Society",
+      "year": 2025,
+      "role": "first",
+      "url": "https://doi.org/10.1016/j.scs.2025.106402",
+      "citations": 43
+    },
+    {
+      "doi": "10.1016/j.cities.2026.107727",
+      "title": "Regulating thermal comfort via 2D and 3D urban morphology heterogeneity: Evidence from Beijing's local climate zones",
+      "authors": [
+        "Chunguang Hu",
+        "Hui Zeng"
+      ],
+      "journal": "Cities",
       "year": 2026,
       "role": "first",
-      "citations": 0,
-      "url": "https://doi.org/10.1016/j.enbuild.2026.118156"
+      "url": "https://doi.org/10.1016/j.cities.2026.107727"
     },
     {
       "doi": "10.1016/j.ufug.2026.129413",
@@ -106,6 +114,24 @@
       "role": "first",
       "citations": 2,
       "url": "https://doi.org/10.1016/j.ufug.2026.129413"
+    },
+    {
+      "title": "Investigating the quantitative impact of the vegetation indices on the urban thermal comfort based on machine learning: A case study of the Qinhuai River Basin, China",
+      "authors": [
+        "Jianqing Zhao",
+        "Chunguang Hu",
+        "Zhuoqi Li",
+        "Maomao Zhang",
+        "Houbao Fan",
+        "Kaili Li",
+        "Ruidi Yuan"
+      ],
+      "role": "corresponding",
+      "journal": "Sustainable Cities and Society",
+      "doi": "10.1016/j.scs.2025.106357",
+      "url": "https://doi.org/10.1016/j.scs.2025.106357",
+      "year": 2025,
+      "citations": 56
     }
   ]
 }
