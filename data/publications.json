@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:39:51Z",
+  "generated_at": "2026-12-15T13:41:49Z",
   "orcid": "0009-0003-6832-3957",
   "total": 58,
   "articles": 58,
@@ -33,7 +33,19 @@
           "doi": "10.1016/j.landusepol.2026.108409",
           "title": "From urban greenbelt to peri-urban ecological zone: A counterfactual evaluation of nature-based solutions under the Park City strategy",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Wenqiang Wan",
+            "Xiaobin Jin",
+            "Houbao Fan",
+            "Pengshan Li",
+            "Miao Yang",
+            "Junjun Zhu",
+            "Kunyu Liang",
+            "Suchen Ying",
+            "Shilei Wang",
+            "Chunguang Hu",
+            "Yinkang Zhou"
+          ],
           "year": 2027,
           "journal": "Land Use Policy",
           "type": "journal-article",
@@ -61,7 +73,11 @@
           "doi": "10.1016/j.rse.2026.115311",
           "title": "A parameterization-based framework for quantifying the cooling effects of urban blue–green spaces: Comparative evaluation with buffer and Gaussian models",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Chunguang Hu",
+            "Kaixin Li",
+            "Hui Zeng"
+          ],
           "year": 2026,
           "journal": "Remote Sensing of Environment",
           "type": "journal-article",
@@ -83,7 +99,23 @@
           "doi": "10.1021/acs.est.6c09652",
           "title": "Building Footprint Has a Stronger Land Surface Temperature Signal than Building Height across Global Cities",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Jinyu Hu",
+            "Zhaowu Yu",
+            "Huiwen Zhang",
+            "Yuxia Hu",
+            "Yujia Zhang",
+            "Wenjun Yang",
+            "Wenjuan Ma",
+            "Mincong Wang",
+            "Yuxuan Wang",
+            "Chunguang Hu",
+            "Xin Li",
+            "Xinyu Zhang",
+            "Yuheng Mao",
+            "Xinya Wang",
+            "Zhuo Chen"
+          ],
           "year": 2026,
           "journal": "Environmental Science & Technology",
           "type": "journal-article",
@@ -105,7 +137,15 @@
           "doi": "10.3389/fenvs.2026.1938446",
           "title": "Climate and forest form divergences amplify spatiotemporal heterogeneity and environmental inequity in China’s forest cooling services",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Feng Yue",
+            "Heng Zheng",
+            "Chunguang Hu",
+            "Jinglin He",
+            "Muyi Li",
+            "Chengyuan Wang",
+            "Zhuoxian Liu"
+          ],
           "year": 2026,
           "journal": "Frontiers in Environmental Science",
           "type": "journal-article",
@@ -127,7 +167,15 @@
           "doi": "10.1016/j.eiar.2026.108401",
           "title": "Cooling varies with green space characteristics: Unraveling nonlinear spatial heterogeneity in cooling effects of urban green spaces with geographic explainable AI",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Zhang, Xinyu",
+            "Hu, Jinyu",
+            "Xia, Tianyu",
+            "Mao, Yuheng",
+            "Li, Xin",
+            "Hu, Chunguang",
+            "Zhang, Jinguang"
+          ],
           "year": 2026,
           "journal": "Environmental Impact Assessment Review",
           "type": "journal-article",
@@ -149,7 +197,14 @@
           "doi": "10.1016/j.asr.2025.09.061",
           "title": "Decoding the impact of land use change on summer land surface temperature using machine learning: insights from Yingtan, China",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Feiyan Wu",
+            "Maomao Zhang",
+            "Chunguang Hu",
+            "Xufeng Cui",
+            "Pengtao Wang",
+            "Enqing Chen"
+          ],
           "year": 2026,
           "journal": "Advances in Space Research",
           "type": "journal-article",
@@ -171,7 +226,12 @@
           "doi": "10.1186/s13717-026-00724-2",
           "title": "Decoding urban heat and cold cores: spatiotemporal evolution and multidimensional drivers in hyper-urbanized regions",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Feng Yue",
+            "Chunguang Hu",
+            "Shunwei Chen",
+            "Hui Zeng"
+          ],
           "year": 2026,
           "journal": "Ecological Processes",
           "type": "journal-article",
@@ -193,7 +253,16 @@
           "doi": "10.1007/s10668-026-07320-6",
           "title": "Driving factors and multi-scenario simulation of ecological resilience in the middle reaches of the Yangtze river metropolitan area",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Shufei Fu",
+            "Yishen Liao",
+            "Tiangui Lv",
+            "Qiao Zhao",
+            "Anying Chen",
+            "Menghan Yuan",
+            "Chunguang Hu",
+            "Houbao Fan"
+          ],
           "year": 2026,
           "journal": "Environment, Development and Sustainability",
           "type": "journal-article",
@@ -215,7 +284,13 @@
           "doi": "10.1016/j.asr.2026.08.039",
           "title": "Dynamic changes in land use/land cover and their impact on urban thermal environment: insights from remote sensing and predictive modeling",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Weizheng Ye",
+            "Enqing Chen",
+            "Chunguang Hu",
+            "Cheng Zhang",
+            "Maomao Zhang"
+          ],
           "year": 2026,
           "journal": "Advances in Space Research",
           "type": "journal-article",
@@ -237,7 +312,12 @@
           "doi": "10.1016/j.buildenv.2025.114126",
           "title": "How geographic barriers mitigate urban PM2.5 pollution: Evidence from 282 cities in China",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Anjian Song",
+            "Zhiyuan Zhang",
+            "Chunguang Hu",
+            "Luyao Wang"
+          ],
           "year": 2026,
           "journal": "Building and Environment",
           "type": "journal-article",
@@ -259,7 +339,12 @@
           "doi": "10.1080/17538947.2026.2616889",
           "title": "Identification and tracking of heat and cold cores in highly urbanized areas: spatiotemporal characteristics and evolutionary patterns",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Feng Yue",
+            "Chunguang Hu",
+            "Shunwei Chen",
+            "Hui Zeng"
+          ],
           "year": 2026,
           "journal": "International Journal of Digital Earth",
           "type": "journal-article",
@@ -281,7 +366,14 @@
           "doi": "10.1016/j.uclim.2026.102928",
           "title": "Mapping ecological inequality across the urban-rural gradient of the Loess Plateau",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Jing Cheng",
+            "Rentao Liu",
+            "Peng Wang",
+            "Wenzhi Zhao",
+            "Chunguang Hu",
+            "Houbao Fan"
+          ],
           "year": 2026,
           "journal": "Urban Climate",
           "type": "journal-article",
@@ -303,7 +395,19 @@
           "doi": "10.1109/jstars.2026.3739890",
           "title": "MNOPNet: A Lightweight Rotated Object Detection Network for Small-Scale Wildfire Detection",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Wenjie Xu",
+            "Xin Li",
+            "Mengmeng Zhang",
+            "Yuxuan Zou",
+            "Xiaohuan Gu",
+            "Chunguang Hu",
+            "Jianqing Zhao",
+            "Zhaoyang Han",
+            "Demin Gao",
+            "Ting Yun",
+            "Zhou Gu"
+          ],
           "year": 2026,
           "journal": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
           "type": "journal-article",
@@ -325,7 +429,14 @@
           "doi": "10.1080/13504509.2026.2698121",
           "title": "Optimizing blue–green infrastructure for sustainable urban cooling: nonlinear thresholds of internal attributes and built environments",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Jianqiao Zhang",
+            "Chunguang Hu",
+            "Kaixin Li",
+            "Wenfeng Gu",
+            "Fenfen Yang",
+            "Hui Zeng"
+          ],
           "year": 2026,
           "journal": "International Journal of Sustainable Development &  World Ecology",
           "type": "journal-article",
@@ -347,7 +458,10 @@
           "doi": "10.1016/j.cities.2026.107727",
           "title": "Regulating thermal comfort via 2D and 3D urban morphology heterogeneity: Evidence from Beijing's local climate zones",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Chunguang Hu",
+            "Hui Zeng"
+          ],
           "year": 2026,
           "journal": "Cities",
           "type": "journal-article",
@@ -369,7 +483,16 @@
           "doi": "10.1016/j.enbuild.2026.118156",
           "title": "Spatially heterogeneous impacts of 2D/3D urban form on thermal comfort: insights from urban functional zones",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Chunguang Hu",
+            "Chunqiang Li",
+            "Houbao Fan",
+            "Xiaohuan Gu",
+            "Xin Li",
+            "Jinyu Hu",
+            "Peng Zeng",
+            "Jianqing Zhao"
+          ],
           "year": 2026,
           "journal": "Energy and Buildings",
           "type": "journal-article",
@@ -391,7 +514,13 @@
           "doi": "10.1016/j.envpol.2026.127674",
           "title": "Spatiotemporal non-stationarity and heterogeneity in atmospheric aerosol pollution regulation by subtropical urban green space: A GTNNWR-Based study in Shenzhen, China",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Feng Yue",
+            "Zhuoxian Liu",
+            "Chunguang Hu",
+            "Heng Zheng",
+            "Jinglin He"
+          ],
           "year": 2026,
           "journal": "Environmental Pollution",
           "type": "journal-article",
@@ -413,7 +542,11 @@
           "doi": "10.1016/j.ufug.2026.129413",
           "title": "Unraveling multifactorial drivers of urban phenology through precise quantification with high-spatiotemporal NDVI fusion",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Chunguang Hu",
+            "Xinyi Yang",
+            "Hui Zeng"
+          ],
           "year": 2026,
           "journal": "Urban Forestry & Urban Greening",
           "type": "journal-article",
@@ -435,7 +568,12 @@
           "doi": "10.1016/j.apr.2025.102880",
           "title": "Unveiling spatially differentiated drivers of PM2.5 concentrations: Insights from multi-model urban environmental analysis",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Anjian Song",
+            "Chunguang Hu",
+            "Yajuan Liang",
+            "Maomao Zhang"
+          ],
           "year": 2026,
           "journal": "Atmospheric Pollution Research",
           "type": "journal-article",
@@ -457,7 +595,10 @@
           "doi": "10.1016/j.landurbplan.2026.105725",
           "title": "Unveiling urban heat exposure risk networks: a network analysis approach for mitigating thermal discomfort",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Chunguang Hu",
+            "Hui Zeng"
+          ],
           "year": 2026,
           "journal": "Landscape and Urban Planning",
           "type": "journal-article",
@@ -485,7 +626,10 @@
           "doi": "10.1016/j.eiar.2025.107895",
           "title": "Decoding spatial patterns of urban thermal comfort: Explainable machine learning reveals drivers of thermal perception",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Chunguang Hu",
+            "Hui Zeng"
+          ],
           "year": 2025,
           "journal": "Environmental Impact Assessment Review",
           "type": "journal-article",
@@ -507,7 +651,16 @@
           "doi": "10.1016/j.scs.2025.106865",
           "title": "Differentiated landscape pattern transformation strategies drive territorial space carbon neutrality: A path exploration based on mixed land use units",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Houbao Fan",
+            "Xiaobin Jin",
+            "Junjun Zhu",
+            "Zhouyao Zhang",
+            "Chunguang Hu",
+            "Han Hu",
+            "Xiaoya Du",
+            "Yinkang Zhou"
+          ],
           "year": 2025,
           "journal": "Sustainable Cities and Society",
           "type": "journal-article",
@@ -529,7 +682,13 @@
           "doi": "10.3390/su17031085",
           "title": "Evaluating the Influence of Environmental, Social, and Governance (ESG) Performance on Green Technology Innovation: Based on Chinese A-Share Listed Companies",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Kun Liang",
+            "Zhihong Cao",
+            "Sheng Tang",
+            "Chunguang Hu",
+            "Maomao Zhang"
+          ],
           "year": 2025,
           "journal": "Sustainability",
           "type": "journal-article",
@@ -551,7 +710,15 @@
           "doi": "10.1016/j.scs.2025.106357",
           "title": "Investigating the quantitative impact of the vegetation indices on the urban thermal comfort based on machine learning: A case study of the Qinhuai River Basin, China",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Jianqing Zhao",
+            "Chunguang Hu",
+            "Zhuoqi Li",
+            "Maomao Zhang",
+            "Houbao Fan",
+            "Kaili Li",
+            "Ruidi Yuan"
+          ],
           "year": 2025,
           "journal": "Sustainable Cities and Society",
           "type": "journal-article",
@@ -573,7 +740,13 @@
           "doi": "10.3390/land14030598",
           "title": "Spatiotemporal Dynamics and Response of Land Surface Temperature and Kernel Normalized Difference Vegetation Index in Yangtze River Economic Belt, China: Multi-Method Analysis",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Hongjia Zhu",
+            "Ao Wang",
+            "Pengtao Wang",
+            "Chunguang Hu",
+            "Maomao Zhang"
+          ],
           "year": 2025,
           "journal": "Land",
           "type": "journal-article",
@@ -595,7 +768,12 @@
           "doi": "10.3390/land14010153",
           "title": "The Impact of Policy Quantification on Rural Spatial Development in Suburbs: A Case Study of Dalian’s Main Urban Area",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Jiaxiang Wang",
+            "Zehao Cao",
+            "Tian Chen",
+            "Chunguang Hu"
+          ],
           "year": 2025,
           "journal": "Land",
           "type": "journal-article",
@@ -617,7 +795,10 @@
           "doi": "10.1016/j.scs.2025.106402",
           "title": "The landscape pattern characteristics of urban built-up land significantly influence urban thermal comfort: Evidence from large cities in China",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Chunguang Hu",
+            "Hui Zeng"
+          ],
           "year": 2025,
           "journal": "Sustainable Cities and Society",
           "type": "journal-article",
@@ -639,7 +820,11 @@
           "doi": "10.1109/igarss55030.2025.11243605",
           "title": "Towards Intelligent Urban Park Development Monitoring: LLM Agents for Multi-Modal Information Fusion and Analysis",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Xiao, Zixuan",
+            "Hu, Chunguang",
+            "Ma, Jun"
+          ],
           "year": 2025,
           "journal": "Proceedings of International Geoscience and Remote Sensing Symposium (IGARSS)",
           "type": "journal-article",
@@ -661,7 +846,16 @@
           "doi": "10.1016/j.enbuild.2025.116220",
           "title": "Unveiling the impact of 2D/3D urban morphology on thermal comfort across urban-rural gradients using machine learning",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Chunguang Hu",
+            "Yuxuan Tao",
+            "Maomao Zhang",
+            "Houbao Fan",
+            "Nan Xu",
+            "Yucheng Sun",
+            "Ruidi Yuan",
+            "Jianqing Zhao"
+          ],
           "year": 2025,
           "journal": "Energy and Buildings",
           "type": "journal-article",
@@ -689,7 +883,11 @@
           "doi": "10.3390/su16093741",
           "title": "A Study of the Spatiotemporal Evolution Patterns and Coupling Coordination between Ecosystem Service Values and Habitat Quality in Diverse Scenarios: The Case of Chengdu Metropolitan Area, China",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Gaoliu Huang",
+            "Shiming Feng",
+            "Chunguang Hu"
+          ],
           "year": 2024,
           "journal": "Sustainability",
           "type": "journal-article",
@@ -711,7 +909,15 @@
           "doi": "10.3390/app14198873",
           "title": "An Algorithm for Predicting Vehicle Behavior in High-Speed Scenes Using Visual and Dynamic Graphical Neural Network Inference",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Menghao Li",
+            "Miao Liu",
+            "Weiwei Zhang",
+            "Wenfeng Guo",
+            "Enqing Chen",
+            "Chunguang Hu",
+            "Maomao Zhang"
+          ],
           "year": 2024,
           "journal": "Applied Sciences",
           "type": "journal-article",
@@ -733,7 +939,11 @@
           "doi": "10.3390/su16187952",
           "title": "Decoding the Characteristics of Ecosystem Services and the Scale Effect in the Middle Reaches of the Yangtze River Urban Agglomeration: Insights for Planning and Management",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Ruiqi Zhang",
+            "Chunguang Hu",
+            "Yucheng Sun"
+          ],
           "year": 2024,
           "journal": "Sustainability",
           "type": "journal-article",
@@ -755,7 +965,17 @@
           "doi": "10.3390/atmos15111375",
           "title": "Impact of Urban Surfaces on Microclimatic Conditions and Thermal Comfort in Burdur, Türkiye",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Maomao Zhang",
+            "İlker Yiğit",
+            "Fatih Adigüzel",
+            "Chunguang Hu",
+            "Enqing Chen",
+            "Ahmet Emrah Siyavuş",
+            "Necmettin Elmastaş",
+            "Mustafa Ustuner",
+            "Aşır Yüksel Kaya"
+          ],
           "year": 2024,
           "journal": "Atmosphere",
           "type": "journal-article",
@@ -777,7 +997,15 @@
           "doi": "10.3390/land13111909",
           "title": "Spatiotemporal Changes and Influencing Factors of the Coupled Production–Living–Ecological Functions in the Yellow River Basin, China",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Zidao Lu",
+            "Maomao Zhang",
+            "Chunguang Hu",
+            "Lianlong Ma",
+            "Enqing Chen",
+            "Cheng Zhang",
+            "Guozhen Xia"
+          ],
           "year": 2024,
           "journal": "Land",
           "type": "journal-article",
@@ -799,7 +1027,14 @@
           "doi": "10.1016/j.scs.2024.105916",
           "title": "Tracking the impact of the land cover change on the spatial-temporal distribution of the thermal comfort: Insights from the Qinhuai River Basin, China",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Chunguang Hu",
+            "Maomao Zhang",
+            "Gaoliu Huang",
+            "Zhuoqi Li",
+            "Yucheng Sun",
+            "Jianqing Zhao"
+          ],
           "year": 2024,
           "journal": "Sustainable Cities and Society",
           "type": "journal-article",
@@ -821,7 +1056,13 @@
           "doi": "",
           "title": "城市季节性地表温度模式及其驱动因素分析——以重庆市为例",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "孙玉成",
+            "胡纯广",
+            "张睿琪",
+            "谢宇薇",
+            "李卓起"
+          ],
           "year": 2024,
           "journal": "美丽中国，共建共治共享——2024中国城市规划年会论文集（19山地城乡规划）",
           "type": "conference-paper",
@@ -843,7 +1084,11 @@
           "doi": "",
           "title": "多尺度生态系统服务时空演变特征及优化策略——以长江中游城市群为例",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "孙玉成",
+            "李卓起",
+            "胡纯广"
+          ],
           "year": 2024,
           "journal": "美丽中国，共建共治共享——2024中国城市规划年会论文集（09城市生态规划）",
           "type": "conference-paper",
@@ -865,7 +1110,11 @@
           "doi": "",
           "title": "武汉市蓝绿空间格局对城市热舒适度的影响",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "黄高流",
+            "王智勇",
+            "胡纯广"
+          ],
           "year": 2024,
           "journal": "美丽中国，共建共治共享——2024中国城市规划年会论文集（09城市生态规划）",
           "type": "conference-paper",
@@ -893,7 +1142,11 @@
           "doi": "10.3389/feart.2023.1226795",
           "title": "Exploring the seasonal relationship between spatial and temporal features of land surface temperature and its potential drivers: the case of Chengdu metropolitan area, China",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Chunguang Hu",
+            "Gaoliu Huang",
+            "Zhiyong Wang"
+          ],
           "year": 2023,
           "journal": "Frontiers in Earth Science",
           "type": "journal-article",
@@ -915,7 +1168,11 @@
           "doi": "10.1007/s11769-023-1397-2",
           "title": "Multi-Scenario Simulation of the Impact of Land Use Change on the Ecosystem Service Value in the Suzhou-Wuxi-Changzhou Metropolitan Area, China",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Bin Wang",
+            "Chunguang Hu",
+            "Yushuo Zhang"
+          ],
           "year": 2023,
           "journal": "Chinese Geographical Science",
           "type": "journal-article",
@@ -937,7 +1194,10 @@
           "doi": "",
           "title": "成都都市圈碳储量时空演变特征及规划建议",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "张旭",
+            "胡纯广"
+          ],
           "year": 2023,
           "journal": "人民城市，规划赋能——2023中国城市规划年会论文集（05城市规划新技术应用）",
           "type": "conference-paper",
@@ -959,7 +1219,10 @@
           "doi": "",
           "title": "武汉城市圈城镇化与生态系统健康耦合协调的空间特征与优化策略研究",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "胡纯广",
+            "王智勇"
+          ],
           "year": 2023,
           "journal": "人民城市，规划赋能——2022中国城市规划年会论文集（08城市生态规划）",
           "type": "conference-paper",
@@ -981,7 +1244,11 @@
           "doi": "",
           "title": "武汉市土地利用演化仿真模拟及优化策略研究",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "胡纯广",
+            "王智勇",
+            "黄高流"
+          ],
           "year": 2023,
           "journal": "人民城市，规划赋能——2023中国城市规划年会论文集（05城市规划新技术应用）",
           "type": "conference-paper",
@@ -1003,7 +1270,10 @@
           "doi": "",
           "title": "武汉市绿地系统格局对城市热岛效应的影响",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "胡纯广",
+            "王智勇"
+          ],
           "year": 2023,
           "journal": "人民城市，规划赋能——2023中国城市规划年会论文集（08城市生态规划）",
           "type": "conference-paper",
@@ -1031,7 +1301,13 @@
           "doi": "10.3390/land11020213",
           "title": "Combining MSPA-MCR Model to Evaluate the Ecological Network in Wuhan, China",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Chunguang Hu",
+            "Ziyi Wang",
+            "Yu Wang",
+            "Dongqi Sun",
+            "Jingxiang Zhang"
+          ],
           "year": 2022,
           "journal": "Land",
           "type": "journal-article",
@@ -1053,7 +1329,12 @@
           "doi": "10.3390/ijerph192316184",
           "title": "Construction, Evaluation, and Optimization of a Regional Ecological Security Pattern Based on MSPA–Circuit Theory Approach",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Chunguang Hu",
+            "Zhiyong Wang",
+            "Gaoliu Huang",
+            "Yichen Ding"
+          ],
           "year": 2022,
           "journal": "International Journal of Environmental Research and Public Health",
           "type": "journal-article",
@@ -1075,7 +1356,11 @@
           "doi": "10.3390/ijerph192316136",
           "title": "Coupling and Coordination Relationship between the Tourism Economy and Ecosystem Service Value in Southern Jiangsu, China",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Bin Wang",
+            "Chunguang Hu",
+            "Jianxiong Li"
+          ],
           "year": 2022,
           "journal": "International Journal of Environmental Research and Public Health",
           "type": "journal-article",
@@ -1097,7 +1382,13 @@
           "doi": "10.3389/fenvs.2022.927818",
           "title": "Quantifying the Temporal and Spatial Patterns of Ecosystem Services and Exploring the Spatial Differentiation of Driving Factors: a Case Study of Sichuan Basin, China",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Chunguang Hu",
+            "Ziyi Wang",
+            "Jiaming Li",
+            "Huan Liu",
+            "Dongqi Sun"
+          ],
           "year": 2022,
           "journal": "Frontiers in Environmental Science",
           "type": "journal-article",
@@ -1119,7 +1410,10 @@
           "doi": "10.3390/rs14236036",
           "title": "Reverse Thinking: The Logical System Research Method of Urban Thermal Safety Pattern Construction, Evaluation, and Optimization",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Chunguang Hu",
+            "He Li"
+          ],
           "year": 2022,
           "journal": "Remote Sensing",
           "type": "journal-article",
@@ -1141,7 +1435,13 @@
           "doi": "10.3390/rs14051292",
           "title": "Seasonal Contrast and Interactive Effects of Potential Drivers on Land Surface Temperature in the Sichuan Basin, China",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Ziyi Wang",
+            "Dongqi Sun",
+            "Chunguang Hu",
+            "Yu Wang",
+            "Jingxiang Zhang"
+          ],
           "year": 2022,
           "journal": "Remote Sensing",
           "type": "journal-article",
@@ -1163,7 +1463,15 @@
           "doi": "10.3390/land11101835",
           "title": "Spatial Patterns Exploration and Impacts Modelling of Carbon Emissions: Evidence from Three Stages of Metropolitan Areas in the YREB, China",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Yichen Ding",
+            "Yaping Huang",
+            "Lairong Xie",
+            "Shiwei Lu",
+            "Leizhou Zhu",
+            "Chunguang Hu",
+            "Yidan Chen"
+          ],
           "year": 2022,
           "journal": "Land",
           "type": "journal-article",
@@ -1185,7 +1493,13 @@
           "doi": "",
           "title": "基于“三调”成果的山地县域建设用地高效发展优化策略——以湖北省竹山县为例",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "胡纯广",
+            "王智勇",
+            "段名材",
+            "艾玉红",
+            "林颖"
+          ],
           "year": 2022,
           "journal": "规划师",
           "type": "journal-article",
@@ -1207,7 +1521,12 @@
           "doi": "",
           "title": "我国市级人口的时空演化特征及空间引导策略——基于317个地级市“五普”、“六普”和“七普”人口数据",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "王智勇",
+            "胡纯广",
+            "严慧慧",
+            "邱岚"
+          ],
           "year": 2022,
           "journal": "规划师",
           "type": "journal-article",
@@ -1229,7 +1548,12 @@
           "doi": "",
           "title": "湖北省国土空间碳排放格局特征与优化对策",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "王智勇",
+            "胡纯广",
+            "张毅",
+            "刘合林"
+          ],
           "year": 2022,
           "journal": "规划师",
           "type": "journal-article",
@@ -1257,7 +1581,13 @@
           "doi": "10.1109/jstars.2021.3105586",
           "title": "Examining Spatio-Temporal Characteristics of Urban Heat Islands and Factors Driving Them in Hangzhou, China",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "Dongqi Sun",
+            "Chunguang Hu",
+            "Yu Wang",
+            "Ziyi Wang",
+            "Jingxiang Zhang"
+          ],
           "year": 2021,
           "journal": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
           "type": "journal-article",
@@ -1285,7 +1615,11 @@
           "doi": "10.13239/j.bjsshkxy.cswt.200703",
           "title": "疫情防控背景下社区医养结合养老服务规划再思考",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "杨国霞",
+            "尤海梅",
+            "胡纯广"
+          ],
           "year": 2020,
           "journal": "城市问题",
           "type": "journal-article",
@@ -1313,7 +1647,15 @@
           "doi": "10.13776/j.cnki.resourcesindustries.20191206.005",
           "title": "基于引力模型的淮海经济区空间格局研究",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "胡纯广",
+            "王仲智",
+            "杨光",
+            "邢力",
+            "杨韬",
+            "何一苇",
+            "李贺"
+          ],
           "year": 2019,
           "journal": "资源与产业",
           "type": "journal-article",
@@ -1335,7 +1677,11 @@
           "doi": "",
           "title": "淮海经济区空气质量时空分布特征",
           "title_zh": "",
-          "authors": [],
+          "authors": [
+            "胡纯广",
+            "史春云",
+            "于淑芹"
+          ],
           "year": 2019,
           "journal": "江苏师范大学学报(自然科学版)",
           "type": "journal-article",
@@ -1361,7 +1707,19 @@
       "doi": "10.1016/j.landusepol.2026.108409",
       "title": "From urban greenbelt to peri-urban ecological zone: A counterfactual evaluation of nature-based solutions under the Park City strategy",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Wenqiang Wan",
+        "Xiaobin Jin",
+        "Houbao Fan",
+        "Pengshan Li",
+        "Miao Yang",
+        "Junjun Zhu",
+        "Kunyu Liang",
+        "Suchen Ying",
+        "Shilei Wang",
+        "Chunguang Hu",
+        "Yinkang Zhou"
+      ],
       "year": 2027,
       "journal": "Land Use Policy",
       "type": "journal-article",
@@ -1383,7 +1741,11 @@
       "doi": "10.1016/j.rse.2026.115311",
       "title": "A parameterization-based framework for quantifying the cooling effects of urban blue–green spaces: Comparative evaluation with buffer and Gaussian models",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Chunguang Hu",
+        "Kaixin Li",
+        "Hui Zeng"
+      ],
       "year": 2026,
       "journal": "Remote Sensing of Environment",
       "type": "journal-article",
@@ -1405,7 +1767,23 @@
       "doi": "10.1021/acs.est.6c09652",
       "title": "Building Footprint Has a Stronger Land Surface Temperature Signal than Building Height across Global Cities",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Jinyu Hu",
+        "Zhaowu Yu",
+        "Huiwen Zhang",
+        "Yuxia Hu",
+        "Yujia Zhang",
+        "Wenjun Yang",
+        "Wenjuan Ma",
+        "Mincong Wang",
+        "Yuxuan Wang",
+        "Chunguang Hu",
+        "Xin Li",
+        "Xinyu Zhang",
+        "Yuheng Mao",
+        "Xinya Wang",
+        "Zhuo Chen"
+      ],
       "year": 2026,
       "journal": "Environmental Science & Technology",
       "type": "journal-article",
@@ -1427,7 +1805,15 @@
       "doi": "10.3389/fenvs.2026.1938446",
       "title": "Climate and forest form divergences amplify spatiotemporal heterogeneity and environmental inequity in China’s forest cooling services",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Feng Yue",
+        "Heng Zheng",
+        "Chunguang Hu",
+        "Jinglin He",
+        "Muyi Li",
+        "Chengyuan Wang",
+        "Zhuoxian Liu"
+      ],
       "year": 2026,
       "journal": "Frontiers in Environmental Science",
       "type": "journal-article",
@@ -1449,7 +1835,15 @@
       "doi": "10.1016/j.eiar.2026.108401",
       "title": "Cooling varies with green space characteristics: Unraveling nonlinear spatial heterogeneity in cooling effects of urban green spaces with geographic explainable AI",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Zhang, Xinyu",
+        "Hu, Jinyu",
+        "Xia, Tianyu",
+        "Mao, Yuheng",
+        "Li, Xin",
+        "Hu, Chunguang",
+        "Zhang, Jinguang"
+      ],
       "year": 2026,
       "journal": "Environmental Impact Assessment Review",
       "type": "journal-article",
@@ -1471,7 +1865,14 @@
       "doi": "10.1016/j.asr.2025.09.061",
       "title": "Decoding the impact of land use change on summer land surface temperature using machine learning: insights from Yingtan, China",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Feiyan Wu",
+        "Maomao Zhang",
+        "Chunguang Hu",
+        "Xufeng Cui",
+        "Pengtao Wang",
+        "Enqing Chen"
+      ],
       "year": 2026,
       "journal": "Advances in Space Research",
       "type": "journal-article",
@@ -1493,7 +1894,12 @@
       "doi": "10.1186/s13717-026-00724-2",
       "title": "Decoding urban heat and cold cores: spatiotemporal evolution and multidimensional drivers in hyper-urbanized regions",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Feng Yue",
+        "Chunguang Hu",
+        "Shunwei Chen",
+        "Hui Zeng"
+      ],
       "year": 2026,
       "journal": "Ecological Processes",
       "type": "journal-article",
@@ -1515,7 +1921,16 @@
       "doi": "10.1007/s10668-026-07320-6",
       "title": "Driving factors and multi-scenario simulation of ecological resilience in the middle reaches of the Yangtze river metropolitan area",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Shufei Fu",
+        "Yishen Liao",
+        "Tiangui Lv",
+        "Qiao Zhao",
+        "Anying Chen",
+        "Menghan Yuan",
+        "Chunguang Hu",
+        "Houbao Fan"
+      ],
       "year": 2026,
       "journal": "Environment, Development and Sustainability",
       "type": "journal-article",
@@ -1537,7 +1952,13 @@
       "doi": "10.1016/j.asr.2026.08.039",
       "title": "Dynamic changes in land use/land cover and their impact on urban thermal environment: insights from remote sensing and predictive modeling",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Weizheng Ye",
+        "Enqing Chen",
+        "Chunguang Hu",
+        "Cheng Zhang",
+        "Maomao Zhang"
+      ],
       "year": 2026,
       "journal": "Advances in Space Research",
       "type": "journal-article",
@@ -1559,7 +1980,12 @@
       "doi": "10.1016/j.buildenv.2025.114126",
       "title": "How geographic barriers mitigate urban PM2.5 pollution: Evidence from 282 cities in China",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Anjian Song",
+        "Zhiyuan Zhang",
+        "Chunguang Hu",
+        "Luyao Wang"
+      ],
       "year": 2026,
       "journal": "Building and Environment",
       "type": "journal-article",
@@ -1581,7 +2007,12 @@
       "doi": "10.1080/17538947.2026.2616889",
       "title": "Identification and tracking of heat and cold cores in highly urbanized areas: spatiotemporal characteristics and evolutionary patterns",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Feng Yue",
+        "Chunguang Hu",
+        "Shunwei Chen",
+        "Hui Zeng"
+      ],
       "year": 2026,
       "journal": "International Journal of Digital Earth",
       "type": "journal-article",
@@ -1603,7 +2034,14 @@
       "doi": "10.1016/j.uclim.2026.102928",
       "title": "Mapping ecological inequality across the urban-rural gradient of the Loess Plateau",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Jing Cheng",
+        "Rentao Liu",
+        "Peng Wang",
+        "Wenzhi Zhao",
+        "Chunguang Hu",
+        "Houbao Fan"
+      ],
       "year": 2026,
       "journal": "Urban Climate",
       "type": "journal-article",
@@ -1625,7 +2063,19 @@
       "doi": "10.1109/jstars.2026.3739890",
       "title": "MNOPNet: A Lightweight Rotated Object Detection Network for Small-Scale Wildfire Detection",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Wenjie Xu",
+        "Xin Li",
+        "Mengmeng Zhang",
+        "Yuxuan Zou",
+        "Xiaohuan Gu",
+        "Chunguang Hu",
+        "Jianqing Zhao",
+        "Zhaoyang Han",
+        "Demin Gao",
+        "Ting Yun",
+        "Zhou Gu"
+      ],
       "year": 2026,
       "journal": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
       "type": "journal-article",
@@ -1647,7 +2097,14 @@
       "doi": "10.1080/13504509.2026.2698121",
       "title": "Optimizing blue–green infrastructure for sustainable urban cooling: nonlinear thresholds of internal attributes and built environments",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Jianqiao Zhang",
+        "Chunguang Hu",
+        "Kaixin Li",
+        "Wenfeng Gu",
+        "Fenfen Yang",
+        "Hui Zeng"
+      ],
       "year": 2026,
       "journal": "International Journal of Sustainable Development &  World Ecology",
       "type": "journal-article",
@@ -1669,7 +2126,10 @@
       "doi": "10.1016/j.cities.2026.107727",
       "title": "Regulating thermal comfort via 2D and 3D urban morphology heterogeneity: Evidence from Beijing's local climate zones",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Chunguang Hu",
+        "Hui Zeng"
+      ],
       "year": 2026,
       "journal": "Cities",
       "type": "journal-article",
@@ -1691,7 +2151,16 @@
       "doi": "10.1016/j.enbuild.2026.118156",
       "title": "Spatially heterogeneous impacts of 2D/3D urban form on thermal comfort: insights from urban functional zones",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Chunguang Hu",
+        "Chunqiang Li",
+        "Houbao Fan",
+        "Xiaohuan Gu",
+        "Xin Li",
+        "Jinyu Hu",
+        "Peng Zeng",
+        "Jianqing Zhao"
+      ],
       "year": 2026,
       "journal": "Energy and Buildings",
       "type": "journal-article",
@@ -1713,7 +2182,13 @@
       "doi": "10.1016/j.envpol.2026.127674",
       "title": "Spatiotemporal non-stationarity and heterogeneity in atmospheric aerosol pollution regulation by subtropical urban green space: A GTNNWR-Based study in Shenzhen, China",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Feng Yue",
+        "Zhuoxian Liu",
+        "Chunguang Hu",
+        "Heng Zheng",
+        "Jinglin He"
+      ],
       "year": 2026,
       "journal": "Environmental Pollution",
       "type": "journal-article",
@@ -1735,7 +2210,11 @@
       "doi": "10.1016/j.ufug.2026.129413",
       "title": "Unraveling multifactorial drivers of urban phenology through precise quantification with high-spatiotemporal NDVI fusion",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Chunguang Hu",
+        "Xinyi Yang",
+        "Hui Zeng"
+      ],
       "year": 2026,
       "journal": "Urban Forestry & Urban Greening",
       "type": "journal-article",
@@ -1757,7 +2236,12 @@
       "doi": "10.1016/j.apr.2025.102880",
       "title": "Unveiling spatially differentiated drivers of PM2.5 concentrations: Insights from multi-model urban environmental analysis",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Anjian Song",
+        "Chunguang Hu",
+        "Yajuan Liang",
+        "Maomao Zhang"
+      ],
       "year": 2026,
       "journal": "Atmospheric Pollution Research",
       "type": "journal-article",
@@ -1779,7 +2263,10 @@
       "doi": "10.1016/j.landurbplan.2026.105725",
       "title": "Unveiling urban heat exposure risk networks: a network analysis approach for mitigating thermal discomfort",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Chunguang Hu",
+        "Hui Zeng"
+      ],
       "year": 2026,
       "journal": "Landscape and Urban Planning",
       "type": "journal-article",
@@ -1801,7 +2288,10 @@
       "doi": "10.1016/j.eiar.2025.107895",
       "title": "Decoding spatial patterns of urban thermal comfort: Explainable machine learning reveals drivers of thermal perception",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Chunguang Hu",
+        "Hui Zeng"
+      ],
       "year": 2025,
       "journal": "Environmental Impact Assessment Review",
       "type": "journal-article",
@@ -1823,7 +2313,16 @@
       "doi": "10.1016/j.scs.2025.106865",
       "title": "Differentiated landscape pattern transformation strategies drive territorial space carbon neutrality: A path exploration based on mixed land use units",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Houbao Fan",
+        "Xiaobin Jin",
+        "Junjun Zhu",
+        "Zhouyao Zhang",
+        "Chunguang Hu",
+        "Han Hu",
+        "Xiaoya Du",
+        "Yinkang Zhou"
+      ],
       "year": 2025,
       "journal": "Sustainable Cities and Society",
       "type": "journal-article",
@@ -1845,7 +2344,13 @@
       "doi": "10.3390/su17031085",
       "title": "Evaluating the Influence of Environmental, Social, and Governance (ESG) Performance on Green Technology Innovation: Based on Chinese A-Share Listed Companies",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Kun Liang",
+        "Zhihong Cao",
+        "Sheng Tang",
+        "Chunguang Hu",
+        "Maomao Zhang"
+      ],
       "year": 2025,
       "journal": "Sustainability",
       "type": "journal-article",
@@ -1867,7 +2372,15 @@
       "doi": "10.1016/j.scs.2025.106357",
       "title": "Investigating the quantitative impact of the vegetation indices on the urban thermal comfort based on machine learning: A case study of the Qinhuai River Basin, China",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Jianqing Zhao",
+        "Chunguang Hu",
+        "Zhuoqi Li",
+        "Maomao Zhang",
+        "Houbao Fan",
+        "Kaili Li",
+        "Ruidi Yuan"
+      ],
       "year": 2025,
       "journal": "Sustainable Cities and Society",
       "type": "journal-article",
@@ -1889,7 +2402,13 @@
       "doi": "10.3390/land14030598",
       "title": "Spatiotemporal Dynamics and Response of Land Surface Temperature and Kernel Normalized Difference Vegetation Index in Yangtze River Economic Belt, China: Multi-Method Analysis",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Hongjia Zhu",
+        "Ao Wang",
+        "Pengtao Wang",
+        "Chunguang Hu",
+        "Maomao Zhang"
+      ],
       "year": 2025,
       "journal": "Land",
       "type": "journal-article",
@@ -1911,7 +2430,12 @@
       "doi": "10.3390/land14010153",
       "title": "The Impact of Policy Quantification on Rural Spatial Development in Suburbs: A Case Study of Dalian’s Main Urban Area",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Jiaxiang Wang",
+        "Zehao Cao",
+        "Tian Chen",
+        "Chunguang Hu"
+      ],
       "year": 2025,
       "journal": "Land",
       "type": "journal-article",
@@ -1933,7 +2457,10 @@
       "doi": "10.1016/j.scs.2025.106402",
       "title": "The landscape pattern characteristics of urban built-up land significantly influence urban thermal comfort: Evidence from large cities in China",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Chunguang Hu",
+        "Hui Zeng"
+      ],
       "year": 2025,
       "journal": "Sustainable Cities and Society",
       "type": "journal-article",
@@ -1955,7 +2482,11 @@
       "doi": "10.1109/igarss55030.2025.11243605",
       "title": "Towards Intelligent Urban Park Development Monitoring: LLM Agents for Multi-Modal Information Fusion and Analysis",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Xiao, Zixuan",
+        "Hu, Chunguang",
+        "Ma, Jun"
+      ],
       "year": 2025,
       "journal": "Proceedings of International Geoscience and Remote Sensing Symposium (IGARSS)",
       "type": "journal-article",
@@ -1977,7 +2508,16 @@
       "doi": "10.1016/j.enbuild.2025.116220",
       "title": "Unveiling the impact of 2D/3D urban morphology on thermal comfort across urban-rural gradients using machine learning",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Chunguang Hu",
+        "Yuxuan Tao",
+        "Maomao Zhang",
+        "Houbao Fan",
+        "Nan Xu",
+        "Yucheng Sun",
+        "Ruidi Yuan",
+        "Jianqing Zhao"
+      ],
       "year": 2025,
       "journal": "Energy and Buildings",
       "type": "journal-article",
@@ -1999,7 +2539,11 @@
       "doi": "10.3390/su16093741",
       "title": "A Study of the Spatiotemporal Evolution Patterns and Coupling Coordination between Ecosystem Service Values and Habitat Quality in Diverse Scenarios: The Case of Chengdu Metropolitan Area, China",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Gaoliu Huang",
+        "Shiming Feng",
+        "Chunguang Hu"
+      ],
       "year": 2024,
       "journal": "Sustainability",
       "type": "journal-article",
@@ -2021,7 +2565,15 @@
       "doi": "10.3390/app14198873",
       "title": "An Algorithm for Predicting Vehicle Behavior in High-Speed Scenes Using Visual and Dynamic Graphical Neural Network Inference",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Menghao Li",
+        "Miao Liu",
+        "Weiwei Zhang",
+        "Wenfeng Guo",
+        "Enqing Chen",
+        "Chunguang Hu",
+        "Maomao Zhang"
+      ],
       "year": 2024,
       "journal": "Applied Sciences",
       "type": "journal-article",
@@ -2043,7 +2595,11 @@
       "doi": "10.3390/su16187952",
       "title": "Decoding the Characteristics of Ecosystem Services and the Scale Effect in the Middle Reaches of the Yangtze River Urban Agglomeration: Insights for Planning and Management",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Ruiqi Zhang",
+        "Chunguang Hu",
+        "Yucheng Sun"
+      ],
       "year": 2024,
       "journal": "Sustainability",
       "type": "journal-article",
@@ -2065,7 +2621,17 @@
       "doi": "10.3390/atmos15111375",
       "title": "Impact of Urban Surfaces on Microclimatic Conditions and Thermal Comfort in Burdur, Türkiye",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Maomao Zhang",
+        "İlker Yiğit",
+        "Fatih Adigüzel",
+        "Chunguang Hu",
+        "Enqing Chen",
+        "Ahmet Emrah Siyavuş",
+        "Necmettin Elmastaş",
+        "Mustafa Ustuner",
+        "Aşır Yüksel Kaya"
+      ],
       "year": 2024,
       "journal": "Atmosphere",
       "type": "journal-article",
@@ -2087,7 +2653,15 @@
       "doi": "10.3390/land13111909",
       "title": "Spatiotemporal Changes and Influencing Factors of the Coupled Production–Living–Ecological Functions in the Yellow River Basin, China",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Zidao Lu",
+        "Maomao Zhang",
+        "Chunguang Hu",
+        "Lianlong Ma",
+        "Enqing Chen",
+        "Cheng Zhang",
+        "Guozhen Xia"
+      ],
       "year": 2024,
       "journal": "Land",
       "type": "journal-article",
@@ -2109,7 +2683,14 @@
       "doi": "10.1016/j.scs.2024.105916",
       "title": "Tracking the impact of the land cover change on the spatial-temporal distribution of the thermal comfort: Insights from the Qinhuai River Basin, China",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Chunguang Hu",
+        "Maomao Zhang",
+        "Gaoliu Huang",
+        "Zhuoqi Li",
+        "Yucheng Sun",
+        "Jianqing Zhao"
+      ],
       "year": 2024,
       "journal": "Sustainable Cities and Society",
       "type": "journal-article",
@@ -2131,7 +2712,13 @@
       "doi": "",
       "title": "城市季节性地表温度模式及其驱动因素分析——以重庆市为例",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "孙玉成",
+        "胡纯广",
+        "张睿琪",
+        "谢宇薇",
+        "李卓起"
+      ],
       "year": 2024,
       "journal": "美丽中国，共建共治共享——2024中国城市规划年会论文集（19山地城乡规划）",
       "type": "conference-paper",
@@ -2153,7 +2740,11 @@
       "doi": "",
       "title": "多尺度生态系统服务时空演变特征及优化策略——以长江中游城市群为例",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "孙玉成",
+        "李卓起",
+        "胡纯广"
+      ],
       "year": 2024,
       "journal": "美丽中国，共建共治共享——2024中国城市规划年会论文集（09城市生态规划）",
       "type": "conference-paper",
@@ -2175,7 +2766,11 @@
       "doi": "",
       "title": "武汉市蓝绿空间格局对城市热舒适度的影响",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "黄高流",
+        "王智勇",
+        "胡纯广"
+      ],
       "year": 2024,
       "journal": "美丽中国，共建共治共享——2024中国城市规划年会论文集（09城市生态规划）",
       "type": "conference-paper",
@@ -2197,7 +2792,11 @@
       "doi": "10.3389/feart.2023.1226795",
       "title": "Exploring the seasonal relationship between spatial and temporal features of land surface temperature and its potential drivers: the case of Chengdu metropolitan area, China",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Chunguang Hu",
+        "Gaoliu Huang",
+        "Zhiyong Wang"
+      ],
       "year": 2023,
       "journal": "Frontiers in Earth Science",
       "type": "journal-article",
@@ -2219,7 +2818,11 @@
       "doi": "10.1007/s11769-023-1397-2",
       "title": "Multi-Scenario Simulation of the Impact of Land Use Change on the Ecosystem Service Value in the Suzhou-Wuxi-Changzhou Metropolitan Area, China",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Bin Wang",
+        "Chunguang Hu",
+        "Yushuo Zhang"
+      ],
       "year": 2023,
       "journal": "Chinese Geographical Science",
       "type": "journal-article",
@@ -2241,7 +2844,10 @@
       "doi": "",
       "title": "成都都市圈碳储量时空演变特征及规划建议",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "张旭",
+        "胡纯广"
+      ],
       "year": 2023,
       "journal": "人民城市，规划赋能——2023中国城市规划年会论文集（05城市规划新技术应用）",
       "type": "conference-paper",
@@ -2263,7 +2869,10 @@
       "doi": "",
       "title": "武汉城市圈城镇化与生态系统健康耦合协调的空间特征与优化策略研究",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "胡纯广",
+        "王智勇"
+      ],
       "year": 2023,
       "journal": "人民城市，规划赋能——2022中国城市规划年会论文集（08城市生态规划）",
       "type": "conference-paper",
@@ -2285,7 +2894,11 @@
       "doi": "",
       "title": "武汉市土地利用演化仿真模拟及优化策略研究",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "胡纯广",
+        "王智勇",
+        "黄高流"
+      ],
       "year": 2023,
       "journal": "人民城市，规划赋能——2023中国城市规划年会论文集（05城市规划新技术应用）",
       "type": "conference-paper",
@@ -2307,7 +2920,10 @@
       "doi": "",
       "title": "武汉市绿地系统格局对城市热岛效应的影响",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "胡纯广",
+        "王智勇"
+      ],
       "year": 2023,
       "journal": "人民城市，规划赋能——2023中国城市规划年会论文集（08城市生态规划）",
       "type": "conference-paper",
@@ -2329,7 +2945,13 @@
       "doi": "10.3390/land11020213",
       "title": "Combining MSPA-MCR Model to Evaluate the Ecological Network in Wuhan, China",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Chunguang Hu",
+        "Ziyi Wang",
+        "Yu Wang",
+        "Dongqi Sun",
+        "Jingxiang Zhang"
+      ],
       "year": 2022,
       "journal": "Land",
       "type": "journal-article",
@@ -2351,7 +2973,12 @@
       "doi": "10.3390/ijerph192316184",
       "title": "Construction, Evaluation, and Optimization of a Regional Ecological Security Pattern Based on MSPA–Circuit Theory Approach",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Chunguang Hu",
+        "Zhiyong Wang",
+        "Gaoliu Huang",
+        "Yichen Ding"
+      ],
       "year": 2022,
       "journal": "International Journal of Environmental Research and Public Health",
       "type": "journal-article",
@@ -2373,7 +3000,11 @@
       "doi": "10.3390/ijerph192316136",
       "title": "Coupling and Coordination Relationship between the Tourism Economy and Ecosystem Service Value in Southern Jiangsu, China",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Bin Wang",
+        "Chunguang Hu",
+        "Jianxiong Li"
+      ],
       "year": 2022,
       "journal": "International Journal of Environmental Research and Public Health",
       "type": "journal-article",
@@ -2395,7 +3026,13 @@
       "doi": "10.3389/fenvs.2022.927818",
       "title": "Quantifying the Temporal and Spatial Patterns of Ecosystem Services and Exploring the Spatial Differentiation of Driving Factors: a Case Study of Sichuan Basin, China",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Chunguang Hu",
+        "Ziyi Wang",
+        "Jiaming Li",
+        "Huan Liu",
+        "Dongqi Sun"
+      ],
       "year": 2022,
       "journal": "Frontiers in Environmental Science",
       "type": "journal-article",
@@ -2417,7 +3054,10 @@
       "doi": "10.3390/rs14236036",
       "title": "Reverse Thinking: The Logical System Research Method of Urban Thermal Safety Pattern Construction, Evaluation, and Optimization",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Chunguang Hu",
+        "He Li"
+      ],
       "year": 2022,
       "journal": "Remote Sensing",
       "type": "journal-article",
@@ -2439,7 +3079,13 @@
       "doi": "10.3390/rs14051292",
       "title": "Seasonal Contrast and Interactive Effects of Potential Drivers on Land Surface Temperature in the Sichuan Basin, China",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Ziyi Wang",
+        "Dongqi Sun",
+        "Chunguang Hu",
+        "Yu Wang",
+        "Jingxiang Zhang"
+      ],
       "year": 2022,
       "journal": "Remote Sensing",
       "type": "journal-article",
@@ -2461,7 +3107,15 @@
       "doi": "10.3390/land11101835",
       "title": "Spatial Patterns Exploration and Impacts Modelling of Carbon Emissions: Evidence from Three Stages of Metropolitan Areas in the YREB, China",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Yichen Ding",
+        "Yaping Huang",
+        "Lairong Xie",
+        "Shiwei Lu",
+        "Leizhou Zhu",
+        "Chunguang Hu",
+        "Yidan Chen"
+      ],
       "year": 2022,
       "journal": "Land",
       "type": "journal-article",
@@ -2483,7 +3137,13 @@
       "doi": "",
       "title": "基于“三调”成果的山地县域建设用地高效发展优化策略——以湖北省竹山县为例",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "胡纯广",
+        "王智勇",
+        "段名材",
+        "艾玉红",
+        "林颖"
+      ],
       "year": 2022,
       "journal": "规划师",
       "type": "journal-article",
@@ -2505,7 +3165,12 @@
       "doi": "",
       "title": "我国市级人口的时空演化特征及空间引导策略——基于317个地级市“五普”、“六普”和“七普”人口数据",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "王智勇",
+        "胡纯广",
+        "严慧慧",
+        "邱岚"
+      ],
       "year": 2022,
       "journal": "规划师",
       "type": "journal-article",
@@ -2527,7 +3192,12 @@
       "doi": "",
       "title": "湖北省国土空间碳排放格局特征与优化对策",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "王智勇",
+        "胡纯广",
+        "张毅",
+        "刘合林"
+      ],
       "year": 2022,
       "journal": "规划师",
       "type": "journal-article",
@@ -2549,7 +3219,13 @@
       "doi": "10.1109/jstars.2021.3105586",
       "title": "Examining Spatio-Temporal Characteristics of Urban Heat Islands and Factors Driving Them in Hangzhou, China",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "Dongqi Sun",
+        "Chunguang Hu",
+        "Yu Wang",
+        "Ziyi Wang",
+        "Jingxiang Zhang"
+      ],
       "year": 2021,
       "journal": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
       "type": "journal-article",
@@ -2571,7 +3247,11 @@
       "doi": "10.13239/j.bjsshkxy.cswt.200703",
       "title": "疫情防控背景下社区医养结合养老服务规划再思考",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "杨国霞",
+        "尤海梅",
+        "胡纯广"
+      ],
       "year": 2020,
       "journal": "城市问题",
       "type": "journal-article",
@@ -2593,7 +3273,15 @@
       "doi": "10.13776/j.cnki.resourcesindustries.20191206.005",
       "title": "基于引力模型的淮海经济区空间格局研究",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "胡纯广",
+        "王仲智",
+        "杨光",
+        "邢力",
+        "杨韬",
+        "何一苇",
+        "李贺"
+      ],
       "year": 2019,
       "journal": "资源与产业",
       "type": "journal-article",
@@ -2615,7 +3303,11 @@
       "doi": "",
       "title": "淮海经济区空气质量时空分布特征",
       "title_zh": "",
-      "authors": [],
+      "authors": [
+        "胡纯广",
+        "史春云",
+        "于淑芹"
+      ],
       "year": 2019,
       "journal": "江苏师范大学学报(自然科学版)",
       "type": "journal-article",
