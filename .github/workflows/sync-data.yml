@@ -4,10 +4,12 @@
 #   GitHub Actions（公共仓库免费）
 #   → 运行 Python 脚本抓取 ORCID + OpenAlex 公开 API
 #   → 仅当 data/ 有变化时提交
-#   → push 触发 .github/workflows/deploy-gh-pages.yml 重新构建并发布
+#   → 显式 workflow_dispatch 触发 deploy-gh-pages.yml 重新构建并发布
 # 每周一次，远低于免费额度。
 #
-# 注意：commit message 不能带 [skip ci]，否则 GitHub Pages 部署工作流不会被触发。
+# 注意 1：commit message 不能带 [skip ci]。
+# 注意 2：由 GITHUB_TOKEN 产生的 push 不会触发其它工作流（GitHub 防循环机制），
+#         所以提交后必须显式调用 `gh workflow run`，否则数据同步了但站点不更新。
 #
 # 可选：在仓库 Settings → Secrets 中添加
 #   POLITE_EMAIL       联系邮箱（进入 OpenAlex polite pool，提升稳定性）
@@ -26,6 +28,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: sync-academic-data
@@ -74,6 +77,12 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: 推送（触发 GitHub Pages 自动部署）
+      - name: 推送数据提交
         if: steps.commit.outputs.changed == 'true'
         run: git push
+
+      - name: 触发 GitHub Pages 重新部署
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy-gh-pages.yml --ref main
