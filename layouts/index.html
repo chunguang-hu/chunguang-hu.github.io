@@ -4,6 +4,7 @@
 {{- $t := site.Data.timeline -}}
 {{- $rj := site.Data.review_journals -}}
 {{- $icons := slice "heat" "morphology" "bluegreen" "landuse" "remote" "air" -}}
+{{- $isEn := eq .Site.Language.Lang "en" -}}
 
 <section class="hero">
   <div class="hero-media" aria-hidden="true">
@@ -13,18 +14,18 @@
     <div class="hero-copy">
       <p class="eyebrow">Academic Homepage</p>
       {{ partial "avatar.html" (dict "class" "hero-avatar" "size" 112) }}
-      <h1>{{ $p.full_name }}{{ with $p.name_zh }}<span class="name-zh">{{ . }}</span>{{ end }}</h1>
-      <p class="hero-role">{{ $p.tagline }}</p>
-      <p class="lede">研究聚焦城市热环境与热舒适、2D/3D 城市形态的气候响应、蓝绿基础设施降温效应，以及土地利用变化与生态韧性；方法上结合多源遥感与可解释机器学习开展定量分析。</p>
+      <h1>{{ $p.full_name }}{{ with $p.name_zh }}{{ if not $isEn }}<span class="name-zh">{{ . }}</span>{{ end }}{{ end }}</h1>
+      <p class="hero-role">{{ partial "lx.html" (dict "d" $p "k" "tagline") }}</p>
+      <p class="lede">{{ T "home_lede" }}</p>
       <ul class="hero-facts">
-        <li>{{ partial "icon.html" "remote" }}<span>{{ $p.affiliation_zh }} {{ $p.affiliation }}</span></li>
+        <li>{{ partial "icon.html" "remote" }}<span>{{ partial "affil.html" $p }}</span></li>
         <li>{{ partial "icon.html" "heat" }}<span>{{ $p.location }}</span></li>
-        <li>{{ partial "icon.html" "morphology" }}<span>{{ site.Data.publications.articles }} 篇论文 · {{ $t.review_journal_count | default 0 }} 个期刊审稿</span></li>
+        <li>{{ partial "icon.html" "morphology" }}<span>{{ T "home_fact_pubs" (dict "articles" site.Data.publications.articles "journals" ($t.review_journal_count | default 0)) }}</span></li>
       </ul>
       <div class="btn-row">
-        <a class="btn btn-primary" href="{{ "publications/" | relURL }}">论文与引用</a>
-        <a class="btn" href="{{ "cv/" | relURL }}">简历 / CV</a>
-        <a class="btn" href="{{ "contact/" | relURL }}">联系方式</a>
+        <a class="btn btn-primary" href="{{ "publications/" | relLangURL }}">{{ T "btn_publications" }}</a>
+        <a class="btn" href="{{ "cv/" | relLangURL }}">{{ T "btn_cv" }}</a>
+        <a class="btn" href="{{ "contact/" | relLangURL }}">{{ T "btn_contact" }}</a>
       </div>
       <div class="hero-links">
         {{- range $p.links }}<a href="{{ .url }}" target="_blank" rel="noopener me">{{ .label }}<span aria-hidden="true">↗</span></a>{{ end -}}
@@ -38,8 +39,8 @@
   <section class="section is-tinted">
     <div class="section-head">
       <p class="eyebrow">Metrics</p>
-      <h2>学术指标</h2>
-      <p class="section-desc">引用指标由 OpenAlex 按 ORCID 自动同步并去重计算，论文清单来自 ORCID 公共 API。</p>
+      <h2>{{ T "sec_metrics" }}</h2>
+      <p class="section-desc">{{ T "sec_metrics_desc" }}</p>
     </div>
     {{ partial "metrics.html" . }}
   </section>
@@ -47,42 +48,45 @@
   <section class="section">
     <div class="section-head">
       <p class="eyebrow">Research</p>
-      <h2>研究方向</h2>
-      <p class="section-desc">六个相互支撑的方向：从城市热环境机制，到形态与蓝绿空间的调节作用，再到规划响应。</p>
+      <h2>{{ T "sec_research" }}</h2>
+      <p class="section-desc">{{ T "sec_research_desc" }}</p>
     </div>
     <div class="grid-3 research-grid">
       {{- range $i, $r := $s.research }}
       {{- $icon := index $icons (mod $i (len $icons)) }}
+      {{- $rtitle := $r.title }}{{ $rsub := $r.title_en }}{{ $rkw := $r.keywords -}}
+      {{- if and $isEn $r.title_en }}{{ $rtitle = $r.title_en }}{{ $rsub = $r.title }}{{ end -}}
+      {{- if and $isEn $r.keywords_en }}{{ $rkw = $r.keywords_en }}{{ end -}}
       <article class="card research-card">
         <span class="research-icon">{{ partial "icon.html" $icon }}</span>
-        <h3>{{ $r.title }}<span class="en">{{ $r.title_en }}</span></h3>
-        <p>{{ $r.description }}</p>
-        <div class="tag-row">{{ range $r.keywords }}<span class="tag">{{ . }}</span>{{ end }}</div>
+        <h3>{{ $rtitle }}{{ with $rsub }}<span class="en">{{ . }}</span>{{ end }}</h3>
+        <p>{{ partial "lx.html" (dict "d" $r "k" "description") }}</p>
+        <div class="tag-row">{{ range $rkw }}<span class="tag">{{ . }}</span>{{ end }}</div>
       </article>
       {{- end }}
     </div>
-    <p class="more-link"><a href="{{ "research/" | relURL }}">查看研究方向详情 <span aria-hidden="true">→</span></a></p>
+    <p class="more-link"><a href="{{ "research/" | relLangURL }}">{{ T "more_research" }} <span aria-hidden="true">→</span></a></p>
   </section>
 
   <section class="section is-tinted">
     <div class="section-head">
       <p class="eyebrow">Publications</p>
-      <h2>近期成果</h2>
-      <p class="section-desc">按年份排列，作者中加粗的为本人。被引次数来自 OpenAlex。</p>
+      <h2>{{ T "sec_pubs" }}</h2>
+      <p class="section-desc">{{ T "sec_pubs_desc" }}</p>
     </div>
     {{ partial "publications.html" (dict "limit" (.Site.Params.homePublicationLimit | default 6) "toolbar" false) }}
-    <p class="more-link"><a href="{{ "publications/" | relURL }}">查看全部 {{ site.Data.publications.total }} 条成果 <span aria-hidden="true">→</span></a></p>
+    <p class="more-link"><a href="{{ "publications/" | relLangURL }}">{{ T "more_pubs" (dict "total" site.Data.publications.total) }} <span aria-hidden="true">→</span></a></p>
   </section>
 
   <section class="section">
     <div class="section-head">
       <p class="eyebrow">Service</p>
-      <h2>学术服务</h2>
-      <p class="section-desc">期刊编辑与同行评审，均由 ORCID 公开记录自动同步。</p>
+      <h2>{{ T "sec_service" }}</h2>
+      <p class="section-desc">{{ T "sec_service_desc" }}</p>
     </div>
     <div class="grid-2">
       <div class="card service-card">
-        <h3>期刊编辑</h3>
+        <h3>{{ T "service_editorial" }}</h3>
         {{- with $t.services }}
         <ul class="plain-list">
           {{- range . }}
@@ -90,19 +94,19 @@
           {{- end }}
         </ul>
         {{- else }}
-        <p class="muted">暂未公开编辑任职记录。</p>
+        <p class="muted">{{ T "service_editorial_empty" }}</p>
         {{- end }}
-        <p class="source-note">来源：ORCID 公开记录（自动同步）</p>
+        <p class="source-note">{{ T "source_orcid_sync" }}</p>
       </div>
 
       <div class="card service-card">
-        <h3>同行评审</h3>
+        <h3>{{ T "service_review" }}</h3>
         {{- if and $rj $rj.available (gt (len $rj.items) 0) }}
-        <p class="service-lead">累计 <strong>{{ $rj.total_reviews }}</strong> 次审阅，覆盖 <strong>{{ $rj.journal_count }}</strong> 个期刊{{ if and $rj.year_from $rj.year_to }}（{{ $rj.year_from }}–{{ $rj.year_to }}）{{ end }}。</p>
+        <p class="service-lead">{{ T "service_review_lead" (dict "reviews" $rj.total_reviews "journals" $rj.journal_count) | safeHTML }}{{ if and $rj.year_from $rj.year_to }}{{ T "year_range" (dict "from" $rj.year_from "to" $rj.year_to) }}{{ else }}{{ T "dot" }}{{ end }}</p>
         {{ partial "review-journals.html" (dict "compact" true "limit" 6) }}
-        <p class="source-note"><a href="{{ "teaching/" | relURL }}#review-journals">查看全部审稿期刊 <span aria-hidden="true">→</span></a></p>
+        <p class="source-note"><a href="{{ "teaching/" | relLangURL }}#review-journals">{{ T "more_reviews" }} <span aria-hidden="true">→</span></a></p>
         {{- else }}
-        <p class="muted">审阅记录暂未公开。</p>
+        <p class="muted">{{ T "service_review_empty" }}</p>
         {{- end }}
       </div>
     </div>
@@ -112,10 +116,10 @@
   <section class="section">
     <div class="section-head">
       <p class="eyebrow">News</p>
-      <h2>动态</h2>
+      <h2>{{ T "sec_news" }}</h2>
     </div>
     <ul class="timeline">
-      {{- range . }}<li><div class="t-head">{{ .text }}</div><div class="t-date">{{ .date }}</div></li>{{ end }}
+      {{- range . }}<li><div class="t-head">{{ partial "lx.html" (dict "d" . "k" "text") }}</div><div class="t-date">{{ .date }}</div></li>{{ end }}
     </ul>
   </section>
   {{- end }}

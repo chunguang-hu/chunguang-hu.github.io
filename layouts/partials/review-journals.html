@@ -7,9 +7,9 @@
 {{- if and $rj $rj.available (gt (len $rj.items) 0) -}}
 <div class="review-module{{ if $compact }} is-compact{{ end }}">
   <div class="review-stats">
-    <span><strong>{{ $rj.journal_count }}</strong> 个期刊</span>
+    <span><strong>{{ $rj.journal_count }}</strong> {{ T "rj_journals" }}</span>
     <span class="sep" aria-hidden="true"></span>
-    <span><strong>{{ $rj.total_reviews }}</strong> 次审阅</span>
+    <span><strong>{{ $rj.total_reviews }}</strong> {{ T "rj_reviews" }}</span>
     {{- if and $rj.year_from $rj.year_to -}}
     <span class="sep" aria-hidden="true"></span>
     <span>{{ $rj.year_from }}–{{ $rj.year_to }}</span>
@@ -25,7 +25,7 @@
     {{- $href := .url | default (printf "https://portal.issn.org/resource/ISSN/%s" .issn) -}}
     <li>
       <a class="review-chip" href="{{ $href }}" target="_blank" rel="noopener"
-         title="{{ .name }}{{ with .publisher }} · {{ . }}{{ end }} · 审阅 {{ .reviews }} 次">
+         title="{{ T "rj_title" (dict "name" .name "publisher" .publisher "reviews" .reviews) }}">
         <span class="review-badge" aria-hidden="true">{{ .initials }}</span>
         <span class="review-name">{{ .name }}</span>
         <span class="review-count">{{ .reviews }}</span>
@@ -48,7 +48,7 @@
         </div>
         <div class="review-bar" aria-hidden="true"><span style="width:{{ .share }}%"></span></div>
       </div>
-      <div class="review-num">{{ .reviews }}<small>次</small></div>
+      <div class="review-num">{{ .reviews }}<small>{{ T "rj_times" }}</small></div>
     </li>
     {{- end -}}
   </ul>

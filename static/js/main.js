@@ -2,6 +2,8 @@
 (function () {
   "use strict";
 
+  var isEn = (document.documentElement.lang || "zh").toLowerCase().indexOf("en") === 0;
+
   var toggle = document.querySelector(".nav-toggle");
   var nav = document.getElementById("nav-list");
   if (toggle && nav) {
@@ -22,7 +24,7 @@
   var toTop = document.createElement("button");
   toTop.className = "to-top";
   toTop.type = "button";
-  toTop.setAttribute("aria-label", "回到顶部");
+  toTop.setAttribute("aria-label", isEn ? "Back to top" : "回到顶部");
   toTop.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
   document.body.appendChild(toTop);
   function onScroll() {
@@ -72,7 +74,7 @@
       h.style.display = anyVisible ? "" : "none";
     });
 
-    if (counter) counter.textContent = shown + " / " + items.length + " 条";
+    if (counter) counter.textContent = isEn ? (shown + " / " + items.length) : (shown + " / " + items.length + " 条");
     if (empty) empty.style.display = shown === 0 ? "block" : "none";
   }
 

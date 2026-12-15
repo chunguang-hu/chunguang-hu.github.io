@@ -2,7 +2,9 @@
   "name": "Chunguang Hu",
   "name_zh": "胡纯广",
   "tagline": "城市热环境与可持续城市研究",
+  "tagline_en": "Urban Thermal Environment & Sustainable Cities",
   "headline": "城市热环境 · 城市形态 · 蓝绿基础设施 · 生态韧性",
+  "headline_en": "Urban thermal environment · Urban morphology · Blue–green infrastructure · Ecological resilience",
   "affiliation": "Peking University",
   "affiliation_zh": "北京大学",
   "location": "Beijing, China",
@@ -38,66 +40,108 @@
       "title": "城市热环境与热舒适",
       "title_en": "Urban Thermal Environment & Thermal Comfort",
       "description": "基于遥感与多源城市数据，刻画城市热岛、热暴露风险网络与居民热舒适的时空分异，识别热/冷核心的演化模式与驱动机制。",
+      "description_en": "Using remote sensing and multi-source urban data, I characterize the spatiotemporal heterogeneity of urban heat islands, heat-exposure risk networks, and residents' thermal comfort, and identify the evolution patterns and driving mechanisms of hot/cold cores.",
       "keywords": [
         "城市热岛",
         "热暴露风险",
         "地表温度",
         "局地气候区"
+      ],
+      "keywords_en": [
+        "Urban heat island",
+        "Heat exposure risk",
+        "Land surface temperature",
+        "Local climate zones"
       ]
     },
     {
       "title": "2D/3D 城市形态与气候响应",
       "title_en": "2D/3D Urban Morphology & Climate Response",
       "description": "量化建筑高度、建筑足迹、城市形态异质性对地表温度与热环境的影响，揭示跨城乡梯度与城市功能区的空间非平稳性。",
+      "description_en": "I quantify the effects of building height, building footprints, and urban morphological heterogeneity on land surface temperature and the thermal environment, revealing spatial non-stationarity across urban–rural gradients and functional zones.",
       "keywords": [
         "城市形态",
         "建筑足迹",
         "空间异质性",
         "机器学习"
+      ],
+      "keywords_en": [
+        "Urban morphology",
+        "Building footprints",
+        "Spatial heterogeneity",
+        "Machine learning"
       ]
     },
     {
       "title": "蓝绿基础设施与城市降温",
       "title_en": "Blue–Green Infrastructure & Urban Cooling",
       "description": "评估城市绿地、水体与蓝绿空间的降温效应及其非线性阈值，构建参数化量化框架，服务于气候适应型规划。",
+      "description_en": "I assess the cooling effects of urban green spaces, water bodies, and blue–green infrastructure together with their nonlinear thresholds, and build parametric quantification frameworks that serve climate-adaptive planning.",
       "keywords": [
         "蓝绿基础设施",
         "降温效应",
         "非线性阈值",
         "自然解决方案"
+      ],
+      "keywords_en": [
+        "Blue–green infrastructure",
+        "Cooling effects",
+        "Nonlinear thresholds",
+        "Nature-based solutions"
       ]
     },
     {
       "title": "土地利用变化与生态韧性",
       "title_en": "Land Use Change & Ecological Resilience",
       "description": "研究土地利用/覆被变化、国土空间碳中和路径、生态韧性与城乡梯度上的生态公平问题。",
+      "description_en": "I study land use/cover change, carbon-neutral pathways for territorial space, ecological resilience, and environmental equity along urban–rural gradients.",
       "keywords": [
         "土地利用",
         "生态韧性",
         "碳中和",
         "环境公平"
+      ],
+      "keywords_en": [
+        "Land use",
+        "Ecological resilience",
+        "Carbon neutrality",
+        "Environmental equity"
       ]
     },
     {
       "title": "遥感与地理空间人工智能",
       "title_en": "Remote Sensing & GeoAI",
       "description": "融合多时相遥感、高时空分辨率 NDVI 与可解释机器学习/深度学习方法，开展城市环境监测与预测建模。",
+      "description_en": "I integrate multi-temporal remote sensing, high spatiotemporal-resolution NDVI, and interpretable machine learning / deep learning for urban environmental monitoring and predictive modeling.",
       "keywords": [
         "遥感",
         "可解释 AI",
         "时空融合",
         "目标检测"
+      ],
+      "keywords_en": [
+        "Remote sensing",
+        "Interpretable AI",
+        "Spatiotemporal fusion",
+        "Object detection"
       ]
     },
     {
       "title": "城市大气污染与暴露",
       "title_en": "Urban Air Pollution & Exposure",
       "description": "分析 PM2.5 与气溶胶污染的空间分异、地理屏障效应以及城市绿地的调节作用。",
+      "description_en": "I analyze the spatial differentiation of PM2.5 and aerosol pollution, geographic barrier effects, and the moderating role of urban green spaces.",
       "keywords": [
         "PM2.5",
         "大气污染",
         "暴露评估",
         "绿地调节"
+      ],
+      "keywords_en": [
+        "PM2.5",
+        "Air pollution",
+        "Exposure assessment",
+        "Green space moderation"
       ]
     }
   ],
@@ -106,14 +150,23 @@
       "title": "基于网络模型的流域聚落热暴露风险识别与精准缓解",
       "title_en": "Identification and Targeted Mitigation of Heat Exposure Risk in Watershed Settlements Based on Network Models",
       "role": "主持 / 承担",
+      "role_en": "Principal Investigator",
       "funding": "中国矿业大学（Contract）",
+      "funding_en": "China University of Mining and Technology (Contract)",
       "period": "2025.11 – 2026.12",
       "status": "在研",
+      "status_en": "Ongoing",
       "description": "以网络模型识别流域聚落的热暴露风险格局并提出靶向缓解策略。数据来源：ORCID 公开记录。",
+      "description_en": "Using network models to identify heat-exposure risk patterns in watershed settlements and propose targeted mitigation strategies. Data source: ORCID public record.",
       "tags": [
         "热暴露风险",
         "网络分析",
         "气候适应"
+      ],
+      "tags_en": [
+        "Heat exposure risk",
+        "Network analysis",
+        "Climate adaptation"
       ]
     }
   ],
@@ -122,7 +175,8 @@
   "news": [
     {
       "date": "2026",
-      "text": "担任 Discover Cities、Asian Journal of Water, Environment and Pollution 等期刊客座编辑。"
+      "text": "担任 Discover Cities、Asian Journal of Water, Environment and Pollution 等期刊客座编辑。",
+      "text_en": "Serving as Guest Editor for Discover Cities, Asian Journal of Water, Environment and Pollution, and other journals."
     }
   ]
 }

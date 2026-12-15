@@ -1,0 +1,7 @@
+{{- /* 数据字段本地化：d=数据 map，k=基础字段名。英文界面优先使用 <k>_en 字段，缺省回退原字段。
+      用法：{{ partial "lx.html" (dict "d" $p "k" "tagline") }} */ -}}
+{{- $v := index .d .k -}}
+{{- if and (eq site.Language.Lang "en") (index .d (printf "%s_en" .k)) -}}
+  {{- $v = index .d (printf "%s_en" .k) -}}
+{{- end -}}
+{{- $v -}}

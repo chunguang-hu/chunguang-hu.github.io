@@ -1,14 +1,99 @@
 # GitHub Pages 默认地址（用户站点）。线上由 .github/workflows/deploy-gh-pages.yml
 # 用 --baseURL 自动覆盖为 Pages 实际地址（含自定义域名），此处仅影响本地预览。
-# 实际用户站点地址。线上由工作流用 --baseURL 自动覆盖，此处仅影响本地预览。
 baseURL: "https://chunguang-hu.github.io/"
-languageCode: "zh-CN"
 defaultContentLanguage: "zh"
+defaultContentLanguageInSubdir: false
 title: "Chunguang Hu | 学术主页"
 enableGitInfo: false
 enableRobotsTXT: true
 enableEmoji: false
 hasCJKLanguage: true
+
+# 中英双语：中文为默认语言（保持在根路径，既有链接不变），英文在 /en/ 下
+languages:
+  zh:
+    languageCode: "zh-CN"
+    languageName: "中文"
+    weight: 1
+    title: "Chunguang Hu | 学术主页"
+    params:
+      description: "Chunguang Hu 的个人学术主页：城市热环境、城市形态与蓝绿基础设施、土地利用与生态韧性、遥感与地理空间人工智能。"
+      keywords:
+        - "Chunguang Hu"
+        - "城市热环境"
+        - "城市热岛"
+        - "蓝绿基础设施"
+        - "土地利用"
+        - "遥感"
+        - "Peking University"
+    menus:
+      main:
+        - name: "首页"
+          pageRef: "/"
+          weight: 10
+        - name: "个人简介"
+          pageRef: "/about"
+          weight: 20
+        - name: "研究方向"
+          pageRef: "/research"
+          weight: 30
+        - name: "论文与引用"
+          pageRef: "/publications"
+          weight: 40
+        - name: "项目"
+          pageRef: "/projects"
+          weight: 50
+        - name: "教学与服务"
+          pageRef: "/teaching"
+          weight: 60
+        - name: "CV / 下载"
+          pageRef: "/cv"
+          weight: 70
+        - name: "联系方式"
+          pageRef: "/contact"
+          weight: 80
+  en:
+    languageCode: "en-US"
+    languageName: "English"
+    weight: 2
+    title: "Chunguang Hu | Academic Homepage"
+    params:
+      description: "Personal academic homepage of Chunguang Hu: urban thermal environment, urban morphology and blue–green infrastructure, land use and ecological resilience, remote sensing and GeoAI."
+      keywords:
+        - "Chunguang Hu"
+        - "urban thermal environment"
+        - "urban heat island"
+        - "blue-green infrastructure"
+        - "land use"
+        - "remote sensing"
+        - "GeoAI"
+        - "Peking University"
+    menus:
+      main:
+        - name: "Home"
+          pageRef: "/"
+          weight: 10
+        - name: "About"
+          pageRef: "/about"
+          weight: 20
+        - name: "Research"
+          pageRef: "/research"
+          weight: 30
+        - name: "Publications"
+          pageRef: "/publications"
+          weight: 40
+        - name: "Projects"
+          pageRef: "/projects"
+          weight: 50
+        - name: "Teaching & Service"
+          pageRef: "/teaching"
+          weight: 60
+        - name: "CV"
+          pageRef: "/cv"
+          weight: 70
+        - name: "Contact"
+          pageRef: "/contact"
+          weight: 80
 
 # 关闭不需要的分类，保持输出干净
 taxonomies: {}
@@ -25,45 +110,9 @@ markup:
     style: github
     noClasses: false
 
-menu:
-  main:
-    - name: "首页"
-      url: "/"
-      weight: 10
-    - name: "个人简介"
-      url: "/about/"
-      weight: 20
-    - name: "研究方向"
-      url: "/research/"
-      weight: 30
-    - name: "论文与引用"
-      url: "/publications/"
-      weight: 40
-    - name: "项目"
-      url: "/projects/"
-      weight: 50
-    - name: "教学与服务"
-      url: "/teaching/"
-      weight: 60
-    - name: "CV / 下载"
-      url: "/cv/"
-      weight: 70
-    - name: "联系方式"
-      url: "/contact/"
-      weight: 80
-
 params:
   # 站点所有者（展示用），如需改动也可直接编辑 data/site.json
   author: "Chunguang Hu"
-  description: "Chunguang Hu 的个人学术主页：城市热环境、城市形态与蓝绿基础设施、土地利用与生态韧性、遥感与地理空间人工智能。"
-  keywords:
-    - "Chunguang Hu"
-    - "城市热环境"
-    - "城市热岛"
-    - "蓝绿基础设施"
-    - "土地利用"
-    - "遥感"
-    - "Peking University"
   # 主题外观
   accent: "#185FA5"
   # 数据来源展示（页面会明确标注，避免把估算值当作官方数据）

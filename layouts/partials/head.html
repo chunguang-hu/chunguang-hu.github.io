@@ -1,9 +1,10 @@
 {{- $p := site.Data.profile -}}
 {{- $site := site.Data.site -}}
+{{- $isEn := eq .Site.Language.Lang "en" -}}
 {{- $displayName := $p.full_name -}}
-{{- with $p.name_zh }}{{ $displayName = printf "%s（%s）" $p.full_name . }}{{ end -}}
-{{- $title := cond .IsHome (printf "%s · 学术主页" $displayName) (printf "%s · %s" .Title $displayName) -}}
-{{- $desc := .Params.description | default (.Site.Params.description | default (printf "%s 的个人学术主页" $p.full_name)) -}}
+{{- if and (not $isEn) $p.name_zh }}{{ $displayName = printf "%s（%s）" $p.full_name $p.name_zh }}{{ end -}}
+{{- $title := cond .IsHome (printf "%s · %s" $displayName (T "site_suffix_home")) (printf "%s · %s" .Title $displayName) -}}
+{{- $desc := .Params.description | default (.Site.Params.description | default (T "site_desc_fallback" (dict "name" $p.full_name))) -}}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{ $title }}</title>
@@ -11,6 +12,9 @@
 <meta name="author" content="{{ $displayName }}">
 <meta name="keywords" content="{{ delimit (.Site.Params.keywords | default (slice)) ", " }}">
 <link rel="canonical" href="{{ .Permalink }}">
+{{- range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
+{{ end -}}
+{{- range .AllTranslations }}{{- if eq .Language.Lang "zh" }}<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">{{ end }}{{ end -}}
 <meta name="theme-color" content="#ffffff">
 
 <!-- Open Graph / Twitter -->
@@ -19,7 +23,8 @@
 <meta property="og:title" content="{{ $title }}">
 <meta property="og:description" content="{{ $desc }}">
 <meta property="og:url" content="{{ .Permalink }}">
-<meta property="og:locale" content="zh_CN">
+<meta property="og:locale" content="{{ cond $isEn "en_US" "zh_CN" }}">
+<meta property="og:locale:alternate" content="{{ cond $isEn "zh_CN" "en_US" }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ $title }}">
 <meta name="twitter:description" content="{{ $desc }}">

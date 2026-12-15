@@ -11,16 +11,16 @@
 
 {{- if $toolbar -}}
 <div class="pub-toolbar no-print">
-  <input id="pub-search" type="search" placeholder="搜索标题、作者、期刊或关键词…" aria-label="搜索成果">
-  <select id="pub-year" aria-label="按年份筛选">
-    <option value="all">全部年份</option>
+  <input id="pub-search" type="search" placeholder="{{ T "search_placeholder" }}" aria-label="{{ T "search_aria" }}">
+  <select id="pub-year" aria-label="{{ T "filter_year_aria" }}">
+    <option value="all">{{ T "filter_year" }}</option>
     {{- range $pubs.years }}<option value="{{ . }}">{{ . }}</option>{{ end -}}
   </select>
-  <select id="pub-type" aria-label="按类型筛选">
-    <option value="all">全部类型</option>
-    {{- range $pubs.types }}<option value="{{ . }}">{{ . }}</option>{{ end -}}
+  <select id="pub-type" aria-label="{{ T "filter_type_aria" }}">
+    <option value="all">{{ T "filter_type" }}</option>
+    {{- range $pubs.types }}<option value="{{ . }}">{{ partial "pub-type.html" . }}</option>{{ end -}}
   </select>
-  <button id="pub-clear" class="btn btn-sm" type="button">重置</button>
+  <button id="pub-clear" class="btn btn-sm" type="button">{{ T "filter_reset" }}</button>
   <span class="count" id="pub-count"></span>
 </div>
 {{- end -}}
@@ -46,7 +46,7 @@
     {{- end -}}
   {{- end -}}
 </ul>
-<p class="pub-empty" id="pub-empty" style="display:none">没有匹配的成果，试试其他关键词。</p>
+<p class="pub-empty" id="pub-empty" style="display:none">{{ T "pubs_empty_filter" }}</p>
 {{- else -}}
-<p class="pub-empty">暂无可展示的成果。</p>
+<p class="pub-empty">{{ T "pubs_empty" }}</p>
 {{- end -}}

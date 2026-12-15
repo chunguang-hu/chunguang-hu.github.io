@@ -2,7 +2,7 @@
 {{- $p := site.Data.profile -}}
 {{- $class := .class | default "avatar" -}}
 {{- $size := .size | default 96 -}}
-{{- $alt := .alt | default (printf "%s 的个人照片" $p.full_name) -}}
+{{- $alt := .alt | default (T "avatar_alt" (dict "name" $p.full_name)) -}}
 {{- $avatar := $p.avatar | default "" -}}
 {{- if hasPrefix $avatar "http" -}}
 <img class="{{ $class }}" src="{{ $avatar }}" alt="{{ $alt }}" width="{{ $size }}" height="{{ $size }}" loading="lazy" decoding="async" referrerpolicy="no-referrer">

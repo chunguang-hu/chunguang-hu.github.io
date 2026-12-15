@@ -1,0 +1,16 @@
+{{- /* 论文类型标签本地化：数据层为中文标签，英文界面映射为英文，未知值原样显示 */ -}}
+{{- $label := . -}}
+{{- if eq site.Language.Lang "en" -}}
+  {{- $map := dict
+    "期刊论文" "Journal Article"
+    "会议论文" "Conference Paper"
+    "预印本" "Preprint"
+    "专著" "Book"
+    "专著章节" "Book Chapter"
+    "学位论文" "Thesis"
+    "数据集" "Dataset"
+    "其他" "Other"
+  -}}
+  {{- with index $map $label }}{{ $label = . }}{{ end -}}
+{{- end -}}
+{{- $label -}}

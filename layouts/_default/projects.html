@@ -1,47 +1,51 @@
 {{ define "main" }}
 {{- $s := site.Data.site -}}
 {{- $t := site.Data.timeline -}}
+{{- $isEn := eq .Site.Language.Lang "en" -}}
 <div class="wrap">
   <div class="page-head">
     <p class="eyebrow">Projects</p>
     <h1>{{ .Title }}</h1>
-    <p class="desc">科研项目与资助信息。</p>
+    <p class="desc">{{ T "proj_head_desc" }}</p>
   </div>
   <div class="prose">{{ .Content }}</div>
 
   {{- with $s.projects }}
-  <h2>在研与完成项目</h2>
+  <h2>{{ T "proj_list" }}</h2>
   <div class="grid-2">
     {{- range . }}
+    {{- $ptitle := .title }}{{ $psub := .title_en }}{{ $ptags := .tags -}}
+    {{- if and $isEn .title_en }}{{ $ptitle = .title_en }}{{ $psub = .title }}{{ end -}}
+    {{- if and $isEn .tags_en }}{{ $ptags = .tags_en }}{{ end -}}
     <article class="card research-card">
       <span class="research-icon">{{ partial "icon.html" "bluegreen" }}</span>
-      <h3>{{ .title }}{{ with .title_en }}<span class="en">{{ . }}</span>{{ end }}</h3>
+      <h3>{{ $ptitle }}{{ with $psub }}<span class="en">{{ . }}</span>{{ end }}</h3>
       <p class="pub-meta">
-        {{- with .role }}{{ . }}{{ end -}}
-        {{- with .funding }} · {{ . }}{{ end -}}
+        {{- with partial "lx.html" (dict "d" . "k" "role") }}{{ . }}{{ end -}}
+        {{- with partial "lx.html" (dict "d" . "k" "funding") }} · {{ . }}{{ end -}}
         {{- with .period }} · {{ . }}{{ end -}}
-        {{- with .status }} · <span class="tag tag-accent">{{ . }}</span>{{ end -}}
+        {{- with partial "lx.html" (dict "d" . "k" "status") }} · <span class="tag tag-accent">{{ . }}</span>{{ end -}}
       </p>
-      {{- with .description }}<p>{{ . }}</p>{{ end -}}
-      {{- with .tags }}<div class="tag-row">{{ range . }}<span class="tag">{{ . }}</span>{{ end }}</div>{{ end -}}
+      {{- with partial "lx.html" (dict "d" . "k" "description") }}<p>{{ . }}</p>{{ end -}}
+      {{- with $ptags }}<div class="tag-row">{{ range . }}<span class="tag">{{ . }}</span>{{ end }}</div>{{ end -}}
     </article>
     {{- end }}
   </div>
   {{- end }}
 
   {{- with $t.fundings }}
-  <h2>ORCID 记录的资助</h2>
+  <h2>{{ T "proj_orcid" }}</h2>
   <div class="table-wrap">
     <table>
-      <thead><tr><th>项目</th><th>资助机构</th><th>起止</th></tr></thead>
+      <thead><tr><th>{{ T "th_project" }}</th><th>{{ T "th_funder" }}</th><th>{{ T "th_period" }}</th></tr></thead>
       <tbody>
         {{- range . }}
-        <tr><td>{{ .title }}</td><td>{{ .organization }}</td><td>{{ .start | default "—" }} – {{ .end | default "至今" }}</td></tr>
+        <tr><td>{{ .title }}</td><td>{{ .organization }}</td><td>{{ .start | default "—" }} – {{ .end | default (T "present") }}</td></tr>
         {{- end }}
       </tbody>
     </table>
   </div>
-  <p class="source-note">来源：ORCID 公开记录，自动同步。</p>
+  <p class="source-note">{{ T "source_orcid_sync" }}{{ T "dot" }}</p>
   {{- end }}
 </div>
 {{ end }}

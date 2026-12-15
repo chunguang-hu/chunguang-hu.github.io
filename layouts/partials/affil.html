@@ -1,0 +1,6 @@
+{{- /* 按语言输出单位名称：中文界面「中文名 英文名」，英文界面仅英文名（入参为 profile 数据 map） */ -}}
+{{- if eq site.Language.Lang "en" -}}
+  {{- .affiliation -}}
+{{- else -}}
+  {{- .affiliation_zh }} {{ .affiliation -}}
+{{- end -}}

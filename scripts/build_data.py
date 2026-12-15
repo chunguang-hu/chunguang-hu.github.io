@@ -276,7 +276,8 @@ def main() -> int:
     write_json(DATA / "metrics.json", metrics)
 
     profile = dict(orcid_profile)
-    site_fields = ("name", "name_zh", "tagline", "headline", "affiliation", "affiliation_zh",
+    site_fields = ("name", "name_zh", "tagline", "tagline_en", "headline", "headline_en",
+                   "affiliation", "affiliation_zh",
                    "location", "email", "email_alt", "avatar", "cv_file", "cv_note", "links")
     profile.update({k: site[k] for k in site_fields if k in site})
     profile["full_name"] = site.get("name") or profile.get("full_name") or "Chunguang Hu"
