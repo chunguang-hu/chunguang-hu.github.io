@@ -12,11 +12,10 @@
     "10.1016/j.enbuild.2026.118156",
     "10.1016/j.enbuild.2025.116220",
     "10.1016/j.scs.2025.106357",
-    "10.1016/j.envpol.2026.127674",
     "10.1080/17538947.2026.2616889",
-    "10.1186/s13717-026-00724-2",
     "10.1080/13504509.2026.2698121",
-    "10.1007/s11769-023-1397-2"
+    "10.1016/j.envpol.2026.127674",
+    "10.1186/s13717-026-00724-2"
   ],
   "corresponding": [
     "10.3390/land14010153",
@@ -179,22 +178,6 @@
       "citations": 56
     },
     {
-      "title": "Spatiotemporal non-stationarity and heterogeneity in atmospheric aerosol pollution regulation by subtropical urban green space: A GTNNWR-Based study in Shenzhen, China",
-      "authors": [
-        "Feng Yue",
-        "Zhuoxian Liu",
-        "Chunguang Hu",
-        "Heng Zheng",
-        "Jinglin He"
-      ],
-      "role": "corresponding",
-      "journal": "Environmental Pollution",
-      "doi": "10.1016/j.envpol.2026.127674",
-      "url": "https://doi.org/10.1016/j.envpol.2026.127674",
-      "year": 2026,
-      "citations": 4
-    },
-    {
       "title": "Identification and tracking of heat and cold cores in highly urbanized areas: spatiotemporal characteristics and evolutionary patterns",
       "authors": [
         "Feng Yue",
@@ -208,21 +191,6 @@
       "url": "https://doi.org/10.1080/17538947.2026.2616889",
       "year": 2026,
       "citations": 15
-    },
-    {
-      "title": "Decoding urban heat and cold cores: spatiotemporal evolution and multidimensional drivers in hyper-urbanized regions",
-      "authors": [
-        "Feng Yue",
-        "Chunguang Hu",
-        "Shunwei Chen",
-        "Hui Zeng"
-      ],
-      "role": "corresponding",
-      "journal": "Ecological Processes",
-      "doi": "10.1186/s13717-026-00724-2",
-      "url": "https://doi.org/10.1186/s13717-026-00724-2",
-      "year": 2026,
-      "citations": 3
     },
     {
       "title": "Optimizing blue–green infrastructure for sustainable urban cooling: nonlinear thresholds of internal attributes and built environments",
@@ -242,18 +210,35 @@
       "citations": 1
     },
     {
-      "title": "Multi-Scenario Simulation of the Impact of Land Use Change on the Ecosystem Service Value in the Suzhou-Wuxi-Changzhou Metropolitan Area, China",
+      "title": "Spatiotemporal non-stationarity and heterogeneity in atmospheric aerosol pollution regulation by subtropical urban green space: A GTNNWR-Based study in Shenzhen, China",
       "authors": [
-        "Bin Wang",
+        "Feng Yue",
+        "Zhuoxian Liu",
         "Chunguang Hu",
-        "Yushuo Zhang"
+        "Heng Zheng",
+        "Jinglin He"
       ],
       "role": "corresponding",
-      "journal": "Chinese Geographical Science",
-      "doi": "10.1007/s11769-023-1397-2",
-      "url": "https://doi.org/10.1007/s11769-023-1397-2",
-      "year": 2023,
-      "citations": 29
+      "journal": "Environmental Pollution",
+      "doi": "10.1016/j.envpol.2026.127674",
+      "url": "https://doi.org/10.1016/j.envpol.2026.127674",
+      "year": 2026,
+      "citations": 4
+    },
+    {
+      "title": "Decoding urban heat and cold cores: spatiotemporal evolution and multidimensional drivers in hyper-urbanized regions",
+      "authors": [
+        "Feng Yue",
+        "Chunguang Hu",
+        "Shunwei Chen",
+        "Hui Zeng"
+      ],
+      "role": "corresponding",
+      "journal": "Ecological Processes",
+      "doi": "10.1186/s13717-026-00724-2",
+      "url": "https://doi.org/10.1186/s13717-026-00724-2",
+      "year": 2026,
+      "citations": 3
     }
   ]
 }
