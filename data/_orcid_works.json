@@ -1,7 +1,7 @@
 {
   "orcid": "0009-0003-6832-3957",
   "source": "https://pub.orcid.org/v3.0/0009-0003-6832-3957/works",
-  "fetched_at": "2026-12-14T19:18:30Z",
+  "fetched_at": "2026-12-15T13:39:50Z",
   "count": 61,
   "items": [
     {
@@ -21,19 +21,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Wenqiang Wan",
-        "Xiaobin Jin",
-        "Houbao Fan",
-        "Pengshan Li",
-        "Miao Yang",
-        "Junjun Zhu",
-        "Kunyu Liang",
-        "Suchen Ying",
-        "Shilei Wang",
-        "Chunguang Hu",
-        "Yinkang Zhou"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -53,11 +41,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Chunguang Hu",
-        "Kaixin Li",
-        "Hui Zeng"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -77,9 +61,7 @@
       },
       "short_description": "",
       "kind": "non-article",
-      "authors": [
-        "Chunguang Hu"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -99,10 +81,7 @@
       },
       "short_description": "",
       "kind": "non-article",
-      "authors": [
-        "Chunguang Hu",
-        "Maomao Zhang"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -122,23 +101,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Jinyu Hu",
-        "Zhaowu Yu",
-        "Huiwen Zhang",
-        "Yuxia Hu",
-        "Yujia Zhang",
-        "Wenjun Yang",
-        "Wenjuan Ma",
-        "Mincong Wang",
-        "Yuxuan Wang",
-        "Chunguang Hu",
-        "Xin Li",
-        "Xinyu Zhang",
-        "Yuheng Mao",
-        "Xinya Wang",
-        "Zhuo Chen"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -158,16 +121,8 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Feng Yue",
-        "Heng Zheng",
-        "Chunguang Hu",
-        "Jinglin He",
-        "Muyi Li",
-        "Chengyuan Wang",
-        "Zhuoxian Liu"
-      ],
-      "abstract": "<jats:sec>\n                    <jats:title>Introduction</jats:title>\n                    <jats:p>Driven by the coupling of rapid urbanization and climate change, Urban Heat Island (UHI) risks have intensified across China. However, given the nation’s vast geographic expanse, the cooling services of Urban Forests (UF) exhibit significant spatial heterogeneity. Neglecting human-centric perspectives and environmental justice may exacerbate gaps in cooling services and lead to inequitable distribution of environmental benefits.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Methods</jats:title>\n                    <jats:p>This study investigates 368 Chinese cities using the GTNNWR model to quantify three core indicators: Cooling Efficiency (CE), Cooling Capacity (CC), and Cooling Benefit (CB). We systematically explore the spatiotemporal heterogeneity, driving mechanisms, and equity evolution of cooling services.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>The results indicate that: (1) UF demonstrate a pronounced cooling effect with an average CE of 3.61, implying that for every one-standard-unit increase in the UFCI, the LST decreases by 3.61°C; however, the average CC (0.55) and CB (0.33) remain relatively low (CC and CB are both dimensionless). (2) Driving mechanisms exhibit multidimensional differentiation: natural factors exert negative driving effects by regulating thermal baselines and vegetation growth, while socio-economic factors exert positive driving effects through anthropogenic heat emissions and land-use changes. (3) The Gini coefficient for cooling service equity is 0.844, categorized as highly unequal, though this inequality has gradually moderated in recent years.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Discussion</jats:title>\n                    <jats:p>To enhance urban thermal resilience and ensure a balanced supply of cooling services, this study proposes sustainable development strategies from the dual perspective of climate zones-forest forms, providing scientific support for differentiated urban thermal environment governance.</jats:p>\n                  </jats:sec>"
+      "authors": [],
+      "abstract": ""
     },
     {
       "put_code": 218519044,
@@ -187,15 +142,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Zhang, Xinyu",
-        "Hu, Jinyu",
-        "Xia, Tianyu",
-        "Mao, Yuheng",
-        "Li, Xin",
-        "Hu, Chunguang",
-        "Zhang, Jinguang"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -215,14 +162,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Feiyan Wu",
-        "Maomao Zhang",
-        "Chunguang Hu",
-        "Xufeng Cui",
-        "Pengtao Wang",
-        "Enqing Chen"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -242,12 +182,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Feng Yue",
-        "Chunguang Hu",
-        "Shunwei Chen",
-        "Hui Zeng"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -267,9 +202,7 @@
       },
       "short_description": "",
       "kind": "non-article",
-      "authors": [
-        "Chunguang Hu"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -289,16 +222,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Shufei Fu",
-        "Yishen Liao",
-        "Tiangui Lv",
-        "Qiao Zhao",
-        "Anying Chen",
-        "Menghan Yuan",
-        "Chunguang Hu",
-        "Houbao Fan"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -318,13 +242,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Weizheng Ye",
-        "Enqing Chen",
-        "Chunguang Hu",
-        "Cheng Zhang",
-        "Maomao Zhang"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -344,12 +262,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Anjian Song",
-        "Zhiyuan Zhang",
-        "Chunguang Hu",
-        "Luyao Wang"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -369,12 +282,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Feng Yue",
-        "Chunguang Hu",
-        "Shunwei Chen",
-        "Hui Zeng"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -394,14 +302,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Jing Cheng",
-        "Rentao Liu",
-        "Peng Wang",
-        "Wenzhi Zhao",
-        "Chunguang Hu",
-        "Houbao Fan"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -421,19 +322,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Wenjie Xu",
-        "Xin Li",
-        "Mengmeng Zhang",
-        "Yuxuan Zou",
-        "Xiaohuan Gu",
-        "Chunguang Hu",
-        "Jianqing Zhao",
-        "Zhaoyang Han",
-        "Demin Gao",
-        "Ting Yun",
-        "Zhou Gu"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -453,14 +342,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Jianqiao Zhang",
-        "Chunguang Hu",
-        "Kaixin Li",
-        "Wenfeng Gu",
-        "Fenfen Yang",
-        "Hui Zeng"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -480,10 +362,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Chunguang Hu",
-        "Hui Zeng"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -503,16 +382,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Chunguang Hu",
-        "Chunqiang Li",
-        "Houbao Fan",
-        "Xiaohuan Gu",
-        "Xin Li",
-        "Jinyu Hu",
-        "Peng Zeng",
-        "Jianqing Zhao"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -532,13 +402,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Feng Yue",
-        "Zhuoxian Liu",
-        "Chunguang Hu",
-        "Heng Zheng",
-        "Jinglin He"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -558,11 +422,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Chunguang Hu",
-        "Xinyi Yang",
-        "Hui Zeng"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -582,12 +442,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Anjian Song",
-        "Chunguang Hu",
-        "Yajuan Liang",
-        "Maomao Zhang"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -607,10 +462,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Chunguang Hu",
-        "Hui Zeng"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -630,10 +482,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Chunguang Hu",
-        "Hui Zeng"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -653,16 +502,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Houbao Fan",
-        "Xiaobin Jin",
-        "Junjun Zhu",
-        "Zhouyao Zhang",
-        "Chunguang Hu",
-        "Han Hu",
-        "Xiaoya Du",
-        "Yinkang Zhou"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -682,13 +522,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Kun Liang",
-        "Zhihong Cao",
-        "Sheng Tang",
-        "Chunguang Hu",
-        "Maomao Zhang"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -708,15 +542,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Jianqing Zhao",
-        "Chunguang Hu",
-        "Zhuoqi Li",
-        "Maomao Zhang",
-        "Houbao Fan",
-        "Kaili Li",
-        "Ruidi Yuan"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -736,13 +562,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Hongjia Zhu",
-        "Ao Wang",
-        "Pengtao Wang",
-        "Chunguang Hu",
-        "Maomao Zhang"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -762,12 +582,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Jiaxiang Wang",
-        "Zehao Cao",
-        "Tian Chen",
-        "Chunguang Hu"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -787,10 +602,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Chunguang Hu",
-        "Hui Zeng"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -811,11 +623,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Xiao, Zixuan",
-        "Hu, Chunguang",
-        "Ma, Jun"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -835,16 +643,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Chunguang Hu",
-        "Yuxuan Tao",
-        "Maomao Zhang",
-        "Houbao Fan",
-        "Nan Xu",
-        "Yucheng Sun",
-        "Ruidi Yuan",
-        "Jianqing Zhao"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -865,12 +664,8 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Gaoliu Huang",
-        "Shiming Feng",
-        "Chunguang Hu"
-      ],
-      "abstract": "<jats:p>The global ecological decline resulting from urban development presents a significant challenge for numerous regions striving to reconcile conservation efforts with developmental needs. This study explores the relationship between ecosystem service value (ESV) and habitat quality (HQ) under various scenarios to elucidate prospective development trajectories. This study utilized the PLUS model to simulate land use patterns in the Chengdu metropolitan area across four distinct development scenarios. Furthermore, it employed the equivalent factor method and the Invest model to quantify ESV and HQ values, and investigated the coupling coordination between ESV and HQ for each city using a coupling coordination model (CCM). The findings are as follows: (1) Between 2000 and 2020, land use in the Chengdu metropolitan area primarily expanded through the development of construction land. (2) Concurrently, ESV demonstrated a fluctuating trend characterized by an initial decline succeeded by an upsurge, culminating under the Development–Ecological Balance Scenario. Likewise, HQ displayed a similar fluctuating pattern with an initial decline succeeded by an increase, reaching its zenith under the Ecological Dominance Scenario. (3) The coupling coordination between ESV and HQ exhibited variability across cities and scenarios. Ultimately, this study offers a distinctive perspective on evaluating the interplay between urban development and conservation, providing valuable insights for promoting sustainable development in other regions.</jats:p>"
+      "authors": [],
+      "abstract": ""
     },
     {
       "put_code": 168748744,
@@ -890,15 +685,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Menghao Li",
-        "Miao Liu",
-        "Weiwei Zhang",
-        "Wenfeng Guo",
-        "Enqing Chen",
-        "Chunguang Hu",
-        "Maomao Zhang"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -919,11 +706,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Ruiqi Zhang",
-        "Chunguang Hu",
-        "Yucheng Sun"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -943,17 +726,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Maomao Zhang",
-        "İlker Yiğit",
-        "Fatih Adigüzel",
-        "Chunguang Hu",
-        "Enqing Chen",
-        "Ahmet Emrah Siyavuş",
-        "Necmettin Elmastaş",
-        "Mustafa Ustuner",
-        "Aşır Yüksel Kaya"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -973,15 +746,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Zidao Lu",
-        "Maomao Zhang",
-        "Chunguang Hu",
-        "Lianlong Ma",
-        "Enqing Chen",
-        "Cheng Zhang",
-        "Guozhen Xia"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -1002,14 +767,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Chunguang Hu",
-        "Maomao Zhang",
-        "Gaoliu Huang",
-        "Zhuoqi Li",
-        "Yucheng Sun",
-        "Jianqing Zhao"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -1027,13 +785,7 @@
       "external_ids": {},
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "孙玉成",
-        "胡纯广",
-        "张睿琪",
-        "谢宇薇",
-        "李卓起"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -1051,11 +803,7 @@
       "external_ids": {},
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "孙玉成",
-        "李卓起",
-        "胡纯广"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -1073,11 +821,7 @@
       "external_ids": {},
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "黄高流",
-        "王智勇",
-        "胡纯广"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -1099,12 +843,8 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Chunguang Hu",
-        "Gaoliu Huang",
-        "Zhiyong Wang"
-      ],
-      "abstract": "<jats:p>Global climate change and the process of urbanization have had a significant impact on land surface temperature (LST). This study selects the Chengdu metropolitan area in China as a typical research subject. Based on the seasonal heterogeneity and spatial distribution characteristics of LST, different types of potential influencing factors are selected for Principal Component Analysis (PCA) to determine the categories of these factors. Subsequently, a multiple linear regression analysis is conducted to explore the relationship between LST and the identified potential influencing factors during different seasons. The findings of this study suggest that the regions with high temperatures and secondary high temperatures in the Chengdu metropolitan area are primarily concentrated in Chengdu and its adjacent localities, exhibiting noticeable seasonal variations. In the summer, high-temperature zone and second high-temperature zone of the LST show a central aggregation pattern. In the transition season, the high-temperature zone of the LST presents a “large dispersion, small aggregation” pattern. In the winter, it presents a dispersed pattern. In terms of influencing factors, elevation, slope, wind speed, humidity, and surface vegetation cover related to natural geographical conditions have a significant impact on LST, reaching a peak during the transition season. Factors associated with social and economic conditions, such as population size, nighttime light index, and road density, have a pronounced effect on LST during the summer season. During winter, LST is mainly influenced by landscape pattern-related factors such as Shannon Diversity Index, Edge Density, Largest Patch Index, and Patch Density. This study not only assesses the seasonal and spatial characteristics of LST in the Chengdu metropolitan area but also provides valuable insights for formulating phased measures to mitigate the Urban Heat Island (UHI) in other regions.</jats:p>"
+      "authors": [],
+      "abstract": ""
     },
     {
       "put_code": 147350613,
@@ -1125,11 +865,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Bin Wang",
-        "Chunguang Hu",
-        "Yushuo Zhang"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -1147,10 +883,7 @@
       "external_ids": {},
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "张旭",
-        "胡纯广"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -1168,10 +901,7 @@
       "external_ids": {},
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "胡纯广",
-        "王智勇"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -1189,11 +919,7 @@
       "external_ids": {},
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "胡纯广",
-        "王智勇",
-        "黄高流"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -1211,10 +937,7 @@
       "external_ids": {},
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "胡纯广",
-        "王智勇"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -1236,14 +959,8 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Chunguang Hu",
-        "Ziyi Wang",
-        "Yu Wang",
-        "Dongqi Sun",
-        "Jingxiang Zhang"
-      ],
-      "abstract": "<jats:p>Rapid urbanization development and construction has seriously threatened the connectivity of habitat patches in cities and hindered the construction of ecological networks in highly urbanized areas. Among them, China is affected by early compressed urbanization, and the broken ecological space in cities and towns has attracted the extensive interest of researchers. To avoid the subjective randomness and single analysis of ecological space in urbanization areas, this paper takes the central urban area of Wuhan as the main research area. It comprehensively evaluates the ecological network space by combining the MSPA-MCR model. The main conclusions are as follows: (1) Identifying the ecological landscape types with important ecological significance in the study area: Core (88.29%), Islet (0.25%), Perf (0.63%), Edge (9.74%), Loop (0.22%), and Bridge (0.14%). Through the dPC landscape index, seven important ecological sources south of the middle reaches of the Yangtze River were identified. (2) According to the comprehensive factors of natural and human factors constructed by the MCR model, the minimum cumulative ecological resistance surface was established, with an average value of 2.65, a maximum value of 4.70, and a minimum value of 1.00, showing a trend that the ecological resistance values in the central and eastern parts are lower than those in the western part. (3) According to the standard deviation ellipse, the distribution direction of NE–SW in ecological sources was analyzed. The ecological sources distributed in the north were less, and the spatial distribution was scattered on the whole. The strong global positive correlation and local spatial aggregation characteristics of ecological resistance surface were evaluated according to spatial autocorrelation. Based on the gravity model, the interaction intensity of ecological corridors between source areas was evaluated, and the importance of ecological corridor protection and restoration was quantitatively analyzed. The research results provide scientific and reasonable references and a basis for ecological planning of Wuhan central city.</jats:p>"
+      "authors": [],
+      "abstract": ""
     },
     {
       "put_code": 133773823,
@@ -1264,13 +981,8 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Chunguang Hu",
-        "Zhiyong Wang",
-        "Gaoliu Huang",
-        "Yichen Ding"
-      ],
-      "abstract": "<jats:p>Ecological security is crucial for regional sustainable development; however, as modern urbanization highlights ecological security challenges, major challenges have arisen. In this paper, we take the ecological region around Taihu Lake, China, as a typical research site, extract important ecological sources and key nodes using morphological spatial pattern analysis (MSPA) and circuit theory, and propose a regulatory framework for the ecological security pattern (ESP) of the ecological region based on the spatial characteristics of sources, corridors, and nodes. We obtained the following results: (1) The ESP includes 20 ecological sources, 37 ecological corridors, 36 critical ecological protection nodes, and 24 key ecological restoration nodes. (2) Most ecological sources are large and concentrated in western Zhejiang and west of Taihu Lake, which are both important ecological sources and ecological resistance surfaces. (3) The ecological corridors spread east, west, and south from Taihu Lake, with high network connectivity. (4) Shanghai serves as the central node, with the Su-Xi-Chang town cluster and the Qiantang River town cluster serving as the extension axes for the ecological resistance hot-spot area. The center of the elliptical ecological resistance surface (standard deviation) lies in Suzhou City, located on the east shore of Taihu Lake. (5) Ecological nodes were mostly located in ecological corridors or junctions. A “four zones and one belt” pattern is suggested in order to make the land around Taihu Lake more connected and stable ecologically. This study can be used as a guide for building and improving an ecological safety network.</jats:p>"
+      "authors": [],
+      "abstract": ""
     },
     {
       "put_code": 133773828,
@@ -1291,12 +1003,8 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Bin Wang",
-        "Chunguang Hu",
-        "Jianxiong Li"
-      ],
-      "abstract": "<jats:p>The relationship between the tourism economy and the ecosystem service value (ESV) is crucial for sustainable regional development. This study takes southern Jiangsu as a research object. Firstly, the development level of the tourism economy and ecosystem service value in southern Jiangsu from 2000 to 2020 are evaluated with the entropy method, ecosystem service value is estimated and the dynamic degree of land use is computed. Secondly, the coupling coordination degree model is used to explore the coupling coordination degree between the two systems. Finally, the interaction mechanism between the tourism economy and ecosystem service function is elaborated. The result shows that: (1) There are disparities in the levels of a comprehensive tourism economy in different cities, and the overall development level of the tourism economy in southern Jiangsu shows a cyclical fluctuation pattern. (2) Spatial variation of ecosystem service value exists in different cities in southern Jiangsu, with an overall trend of increasing in the beginning followed by a decline. (3) The coupling coordination degree between the tourism economic system and ecosystem service functions in southern Jiangsu demonstrates an inverted U-shaped development pattern from 2000 to 2020, evolving from mild disorder to intermediate coordination and then back to mild disorder, and the development of two subsystems is unstable and imbalanced. Within the region, Nanjing, Suzhou and Zhenjiang have experienced a rise in coupling coordination degree followed by a decline. This study also reveals the coupling mechanism between ecological service functions and the tourism economic system, and provides suggestions for ecological preservation and sustainable development of tourism industry in southern Jiangsu. This research can be a reference for tourism and regional development in southern Jiangsu and the whole Yangtze Delta region.</jats:p>"
+      "authors": [],
+      "abstract": ""
     },
     {
       "put_code": 133773841,
@@ -1316,14 +1024,8 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Chunguang Hu",
-        "Ziyi Wang",
-        "Jiaming Li",
-        "Huan Liu",
-        "Dongqi Sun"
-      ],
-      "abstract": "<jats:p>Exploring the factors that drive the change of ecosystem services (ES) is very important for maintaining ES function and zoning ecological management, especially in the Sichuan Basin area with high spatial heterogeneity such as natural and socio-economic characteristics. Taking the Sichuan Basin in China as an example, the PCA-MGWR model was constructed to explore the temporal and spatial patterns of ES in the Sichuan Basin from 2000 to 2015. The potential driving factors including anthropogenic factors, geomorphological factors, climate factors, and vegetation factors would be analyzed by principal component analysis (PCA). To illustrate the impact of spatial dependence in the data, the multi-scale geographically weighted regression (MGWR) technology was selected to explore the spatial differentiation of the impact of these four dimensions on ES to reflect the local differences of ecosystem service driving mechanisms in more detail. The results showed that 1) from the perspective of time series evolution, carbon storage (CS) and soil conservation (SC) in ES in the Sichuan Basin showed an upward trend, while water yield (WY) showed a downward trend; from the perspective of spatial patterns, except the main urban areas of Chengdu and Chongqing, the CS service level of other regions was high; The spatial distribution characteristics of SC services were “low in the middle and high in the periphery”; the high value area of WY service was located in Northeast Sichuan. 2) Among natural factors, elevation (DEM), slope (SLO), NDVI, annual average temperature (TEM), and annual average precipitation (PRE) had a higher contribution rate to ES, while among socio-economic factors, GDP density (GDP), night light (LIG), and population density (POP) had a higher contribution rate to ES, while other factors had a lower contribution rate. 3) Combined with the PCA-MGWR model, we analyzed the comprehensive response and spatial differentiation of driving factors to ES in the Sichuan Basin and explained in detail the influence of anthropogenic factors, geomorphological factors, climatic factors, and vegetation factors and their spatial heterogeneity in ES. It is expected that the spatial differences in the impact degree of different indicators can be considered when formulating the countermeasures of ES in the Sichuan Basin, to provide theoretical support for the implementation of regional ecological management and control.</jats:p>"
+      "authors": [],
+      "abstract": ""
     },
     {
       "put_code": 133773845,
@@ -1344,11 +1046,8 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Chunguang Hu",
-        "He Li"
-      ],
-      "abstract": "<jats:p>The acceleration of urbanization has significantly impacted the changing regional thermal environment, leading to a series of ecological and environment-related problems. A scientific evaluation of the urban thermal security pattern (TSPurban) strongly benefits the planning and layout of sustainable development and the construction of comfortable human settlements. To analyze the characteristics of the TSPurban under cross-regional differences and provide targeted solutions to mitigate the urban heat island effect in later stages, the logical system research framework of the TSPurban based on the “construction–evaluation–optimization” model was explored using reverse thinking. This study selected the Wuhan metropolitan area in China as the research object. First, a morphological spatial pattern analysis (MSPA) model was used to extract the top 30 core heat island patches, and Conefor 2.6 software was used for connection analysis to evaluate their importance. Second, based on the characteristics of various land cover types, the friction (cost) map of surface urban heat island (SUHI) diffusion was simulated. The spatial attributes of the heat island resistance surface were examined using a standard deviation ellipse and hot spot analysis. Finally, this paper used circuit theory to find 56 low-cost heat island links (corridors) and circuit scape software to find widely distributed vital nodes. The optimization of the TSPurban network was then investigated using a reverse thinking process. Heat island patches, corridors, and vital nodes are among the crucial components of the TSPurban. By obstructing corridor links and disturbing important nodes, it is possible to appropriately and proficiently reduce the TSPurban network’s connection efficiency and stability, which will have a positive influence on regional climate mitigation and the heat island effect.</jats:p>"
+      "authors": [],
+      "abstract": ""
     },
     {
       "put_code": 133773848,
@@ -1369,14 +1068,8 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Ziyi Wang",
-        "Dongqi Sun",
-        "Chunguang Hu",
-        "Yu Wang",
-        "Jingxiang Zhang"
-      ],
-      "abstract": "<jats:p>Little is known about the seasonal heterogeneity of land surface temperature (LST) and the interaction relationship between potential drivers in Sichuan Basin, China. In this study, based on exploring the spatial heterogeneity of LST in Sichuan Basin, China, multi-source remote sensing data as potential drivers were selected and a Geo-detector model was applied to analyze the main drivers and the interactive relationship between drivers on LST during different seasons. The results showed that the high-temperature areas in Sichuan Basin in different seasons all appeared in the cities near the high mountains on the edge of the basin. This phenomenon was summarized as “sinking heat island” by us. From the driving factors, the biophysical parameters (DEM, SLOPE and NDVI) had the greatest impact on LST in each season, reaching the peak in the transition season. The climate parameters (WIND, HUM, PRE and TEM) and socioeconomic parameters (LIGHT, POP and ROAD) also had a certain impact on LST. The influence of a single landscape parameter (SHDI, PD, LPI, ED and LSI) on LST is limited. From the effect of factor interaction on LST, the interaction of biophysical parameters, climatic parameters and landscape parameters from summer to the transitional season was strengthened obviously, and it showed a downward trend in the winter; in contrast, the socioeconomic parameters showed the opposite characteristics, indicating that the interaction between human activities and other factors affected LST more obviously in the winter. The results of this study are not only valuable for understanding the spatial features of LST but also important for formulating mitigation strategies and sustainable development of urban heat island in Sichuan Basin.</jats:p>"
+      "authors": [],
+      "abstract": ""
     },
     {
       "put_code": 133773985,
@@ -1397,16 +1090,8 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Yichen Ding",
-        "Yaping Huang",
-        "Lairong Xie",
-        "Shiwei Lu",
-        "Leizhou Zhu",
-        "Chunguang Hu",
-        "Yidan Chen"
-      ],
-      "abstract": "<jats:p>Metropolitan areas in China are not only the core spatial carriers of urbanization development but also the main generators of land use carbon emission (LUCE). However, existing research lacks comparative studies on the differential patterns and impact factors of LUCE in different stages of metropolitan areas. Therefore, this paper deeply analyzes the spatial characteristics of LUCE and the coupling coordination degree (CCD) of the economy contributive coefficient (ECC) and ecological support coefficient (ESC) in three different stages of metropolitan areas in the Yangtze River Economic Belt (YREB), China. Moreover, quantitative modelling of the impact factors of LUCE in these different stages of metropolitan areas is furtherly revealed. Results show that: (1) The more mature stage of the metropolitan area, the higher the amount of LUCE, and the more districts or counties with high carbon emissions levels are clustered. (2) At the metropolitan area scale, the more mature the metropolitan area is and the lower the CCD between ECC and ESC is, while at the finer scale, more developed counties have lower CCD. (3) Resident population, per capita GDP, and urbanization rate have good explanatory effects on carbon emissions in these three metropolitan areas; however, except for the urbanization rate, which has a negative effect on LUCE in Nanchang metropolitan area (NMA), the other two factors have positive effects on LUCE in these three metropolitan areas. This study has important implications for different stages of metropolitan areas to formulate targeted LUCE reduction policies.</jats:p>"
+      "authors": [],
+      "abstract": ""
     },
     {
       "put_code": 180967285,
@@ -1425,13 +1110,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "胡纯广",
-        "王智勇",
-        "段名材",
-        "艾玉红",
-        "林颖"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -1451,12 +1130,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "王智勇",
-        "胡纯广",
-        "严慧慧",
-        "邱岚"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -1476,12 +1150,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "王智勇",
-        "胡纯广",
-        "张毅",
-        "刘合林"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -1503,13 +1172,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "Dongqi Sun",
-        "Chunguang Hu",
-        "Yu Wang",
-        "Ziyi Wang",
-        "Jingxiang Zhang"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -1529,11 +1192,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "杨国霞",
-        "尤海梅",
-        "胡纯广"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -1553,15 +1212,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "胡纯广",
-        "王仲智",
-        "杨光",
-        "邢力",
-        "杨韬",
-        "何一苇",
-        "李贺"
-      ],
+      "authors": [],
       "abstract": ""
     },
     {
@@ -1581,11 +1232,7 @@
       },
       "short_description": "",
       "kind": "article",
-      "authors": [
-        "胡纯广",
-        "史春云",
-        "于淑芹"
-      ],
+      "authors": [],
       "abstract": ""
     }
   ]
