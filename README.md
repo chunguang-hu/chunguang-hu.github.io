@@ -127,6 +127,8 @@ push 触发 deploy-gh-pages.yml
 
 > `sync-data.yml` 的提交信息**不能带 `[skip ci]`**，否则 GitHub 会跳过 push 触发的工作流，
 > 数据更新了但网站不会重新部署。这一处已在迁移时修正。
+>
+> 后台 `/admin/` 保存内容时同样是向 `data/**` 提交，因此会走同一条自动重建链路（详见 §5.1）。
 
 | 数据 | 来源 | 接口 | 频率 |
 |---|---|---|---|
@@ -224,11 +226,14 @@ academic-site/
 
 | 我想做的事 | 改哪里 |
 |---|---|
+| **不写代码维护代表作与动态** | **访问 `https://chunguang-hu.github.io/admin/`，用 GitHub 账号登录（见 §5.1）** |
 | 改姓名、头衔、单位、邮箱、社交链接 | `data/site.json` |
 | 改研究方向、项目、动态 | `data/site.json` |
 | 补录课程教学 | `data/site.json` 的 `teaching` 数组；留空时页面自动隐藏该板块 |
 | 修正或隐藏某个审稿期刊的显示名 | `data/review_journals_override.json` |
-| 设置代表性成果 / 隐藏征稿类条目 | `data/overrides.json` 的 `featured` / `hidden` |
+| 设置代表性成果（顺序 = 展示顺序） | `data/overrides.json` 的 `selected_items`（后台自动维护）；`selected`（DOI 列表）为兼容回退 |
+| 隐藏征稿类条目 | `data/overrides.json` 的 `hidden` |
+| 标注通讯作者论文 | `data/overrides.json` 的 `corresponding`（按 DOI 或标题） |
 | 给论文加中文标题、PDF、标签、备注 | `data/overrides.json` 的 `items`（按 DOI 索引） |
 | 补充 ORCID 未收录的成果 | `data/overrides.json` 的 `extra_items` |
 | 填 Google Scholar 官方引用数 | `data/scholar_manual.json` |
@@ -238,6 +243,37 @@ academic-site/
 | 改站点标题 / 描述 / 关键词 / 菜单 | `hugo.yaml` |
 | 改线上域名 | 无需改 `hugo.yaml`；由工作流自动注入。自定义域见 §1.5 |
 
+### 5.1 后台内容管理（GitHub 登录）
+
+入口：`https://chunguang-hu.github.io/admin/`（`static/admin/index.html`，纯静态页，不需要服务端）。
+
+**登录方式**：用自己的 GitHub 账号登录，凭据是一枚 **fine-grained personal access token**：
+Resource owner = `chunguang-hu`，只授权 `chunguang-hu.github.io` 一个仓库，权限
+`Contents: Read and write`。令牌只存在当前浏览器的 localStorage，不写入代码、仓库或服务器；
+后台调用 `GET /user` 校验登录名后，通过 GitHub Contents API 读写数据文件。
+
+之所以不用「邮箱 + 密码」，是因为纯静态站没有服务端，前端保存密码或校验密码都不安全；
+GitHub 本身就是本站的托管方与权限边界，直接用它做身份与审计最省事、也最可靠。
+若以后想要「点击授权」式的 GitHub OAuth 登录，需要额外部署一个持有 client_secret 的代理服务。
+
+**维护范围（无需改代码）**：
+
+| 后台操作 | 落到仓库的数据 |
+|---|---|
+| 挑选 / 添加 / 编辑 / 删除 / 调整顺序代表作 | `data/overrides.json` 的 `selected_items`（完整条目数组，顺序即展示顺序）与 `selected`（DOI 回退列表） |
+| 发布 / 编辑 / 删除 / 排序动态 News | `data/site.json` 的 `news`（`date` / `text` / `text_en`） |
+| 候选成果库 | `static/admin/candidates.json`，由 `scripts/build_data.py` 每次同步自动生成 |
+
+点「保存并发布」后，后台用 Contents API 提交到 `main`；push 命中 `deploy-gh-pages.yml` 的
+`paths: data/**`，GitHub Actions 约 1–2 分钟重建并发布，首页、论文页、CV 页面与下载文件同步更新。
+所有修改都有 GitHub commit 记录，可随时回滚。
+
+**权限控制**：GitHub 账号身份 + 仓库写权限（fine-grained token 限定单仓库）+ 后台登录名校验
+（仅站点所有者账号可进入）+ commit 审计。没有独立的后台账号/密码，也没有前端可绕过的鉴权逻辑。
+
+> 客观数据（全部论文、被引、h-index、审稿期刊、CV 履历）仍由 ORCID / OpenAlex 自动同步，
+> 每次同步会重新生成 `candidates.json`，但**不会覆盖**人工维护的 `selected_items` 与 `news`。
+
 ---
 
 ## 6. 已实现的功能
@@ -245,8 +281,11 @@ academic-site/
 - 页面：首页、个人简介、研究方向、论文与引用、项目、教学与学术服务、CV/下载、联系方式
 - 审稿期刊：ORCID peer-review 按 ISSN 聚合，首页标签云 + 学术服务页完整排行；无数据时整块自动隐藏
 - 视觉：主题配图（WebP）、内联矢量图标、衬线标题 + 无衬线正文、明暗双主题
-- 学术条目：按年份倒序分组、作者（本人加粗）、期刊、DOI、全文/PDF、被引徽标、类型标签、精选标记
+- 学术条目：作者（本人加粗）、期刊、DOI、全文/PDF、被引徽标、类型标签、精选标记
+- 代表作：首页「代表性成果」板块置顶 6 篇高影响力第一/通讯作者论文，并提供「代表作 / 最新发表」切换标签；
+  `First Author` / `Corresponding Author` 角色角标覆盖首页、论文页与 CV；论文页精选区与 CV/PDF 代表作区同步置顶
 - 交互：移动端汉堡菜单、成果关键词搜索、年份/类型筛选、回到顶部、滚动阴影
+- 后台：`/admin/` 用 GitHub 账号登录，可挑选/添加/编辑/删除/排序代表作与发布动态 News，保存即自动重建发布
 - SEO：canonical、description、Open Graph、Twitter Card、`sitemap.xml`、`robots.txt`、
   `schema.org` Person / ProfilePage JSON-LD、Google Scholar 兼容的 `citation_*` 元信息
 - 响应式 / 可访问性：≤760px 单列、深色模式、跳转主内容链接、aria 标签、语义化标题
