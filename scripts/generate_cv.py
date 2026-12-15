@@ -216,21 +216,43 @@ def main() -> int:
                  "Google Scholar metrics are maintained manually on the website.")
 
     articles = [i for i in pubs.get("items", []) if i.get("kind") == "article"]
-    pdf.heading(f"PUBLICATIONS ({len(articles)} journal/conference items; most recent 25 shown)")
-    for i, a in enumerate(articles[:25], start=1):
+    selected = pubs.get("selected") or [i for i in articles if i.get("selected")]
+    sel_ids = set(pubs.get("selected_ids") or [i.get("id") for i in selected])
+
+    def role_tag(item: dict) -> str:
+        role = item.get("role") or "coauthor"
+        if role in ("first", "both"):
+            return "[First Author]"
+        if role == "corresponding":
+            return "[Corresponding Author]"
+        return ""
+
+    def pub_entry(index: int, a: dict) -> None:
         authors = ", ".join(ascii_only(x) for x in (a.get("authors") or [])[:6])
         if len(a.get("authors") or []) > 6:
             authors += ", et al."
-        head = f"[{i}] {authors}. {ascii_only(a.get('title'))}."
+        tag = role_tag(a)
+        head = f"[{index}] {authors}. {ascii_only(a.get('title'))}." + (f" {tag}" if tag else "")
         pdf.para(head, size=9)
         tail = " ".join(x for x in [ascii_only(a.get("journal")), str(a.get("year") or ""),
                                     f"doi:{a.get('doi')}" if a.get("doi") else ""] if x)
         if tail:
             pdf.para("     " + tail, size=8.5, indent=10)
 
+    # 高影响力第一 / 通讯作者论文置顶，与网站首页和在线简历保持一致
+    pdf.heading(f"SELECTED PUBLICATIONS ({len(selected)} first/corresponding-author papers)")
+    pdf.para("Ordered by academic contribution and journal standing; author role is marked in brackets.", size=9)
+    for i, a in enumerate(selected, start=1):
+        pub_entry(i, a)
+
+    others = [a for a in articles if a.get("id") not in sel_ids]
+    pdf.heading(f"ADDITIONAL PUBLICATIONS ({len(others)} items; most recent 25 shown)")
+    for i, a in enumerate(others[:25], start=len(selected) + 1):
+        pub_entry(i, a)
+
     pdf.spacer(10)
     pdf.line(f"Auto-generated from ORCID / OpenAlex public data on {now_iso()}. "
-             f"Full list: https://chunguang-hu.pages.dev/publications/", size=8, color=(0.45, 0.5, 0.56))
+             f"Full list: https://chunguang-hu.github.io/publications/", size=8, color=(0.45, 0.5, 0.56))
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     data = pdf.build()

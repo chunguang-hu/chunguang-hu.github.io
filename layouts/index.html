@@ -68,13 +68,31 @@
     <p class="more-link"><a href="{{ "research/" | relLangURL }}">{{ T "more_research" }} <span aria-hidden="true">→</span></a></p>
   </section>
 
-  <section class="section is-tinted">
+  <section class="section is-tinted" id="selected-publications">
     <div class="section-head">
-      <p class="eyebrow">Publications</p>
+      <p class="eyebrow">Selected Publications</p>
       <h2>{{ T "sec_pubs" }}</h2>
       <p class="section-desc">{{ T "sec_pubs_desc" }}</p>
     </div>
-    {{ partial "publications.html" (dict "limit" (.Site.Params.homePublicationLimit | default 6) "toolbar" false) }}
+    <div class="pub-controls no-print">
+      <div class="pub-switch" role="tablist" aria-label="{{ T "tab_aria" }}">
+        <button class="pub-tab is-active" type="button" role="tab" id="tab-selected" aria-controls="pane-selected" aria-selected="true" data-pub-tab="selected">{{ T "tab_selected" }}</button>
+        <button class="pub-tab" type="button" role="tab" id="tab-recent" aria-controls="pane-recent" aria-selected="false" data-pub-tab="recent" tabindex="-1">{{ T "tab_recent" }}</button>
+      </div>
+      <div class="role-legend" aria-label="{{ T "role_legend_aria" }}">
+        <span class="badge badge-role badge-role-first">{{ T "role_first" }}</span>
+        <span class="badge badge-role badge-role-corr">{{ T "role_corr" }}</span>
+        <span class="role-legend-note">{{ T "role_legend_note" }}</span>
+      </div>
+    </div>
+    <div class="pub-pane" id="pane-selected" role="tabpanel" aria-labelledby="tab-selected">
+      {{ partial "selected-publications.html" (dict "id" "pub-list-selected") }}
+      <p class="source-note no-print">{{ T "selected_note" }}</p>
+    </div>
+    <div class="pub-pane" id="pane-recent" role="tabpanel" aria-labelledby="tab-recent" hidden>
+      {{ partial "publications.html" (dict "limit" (.Site.Params.homePublicationLimit | default 6) "toolbar" false) }}
+      <p class="source-note no-print">{{ T "recent_note" }}</p>
+    </div>
     <p class="more-link"><a href="{{ "publications/" | relLangURL }}">{{ T "more_pubs" (dict "total" site.Data.publications.total) }} <span aria-hidden="true">→</span></a></p>
   </section>
 

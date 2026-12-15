@@ -18,20 +18,82 @@
 from __future__ import annotations
 
 import json
+import math
+import re
 from pathlib import Path
 
 from .lib.common import (
-    DATA, DOWNLOADS, ensure_dirs, norm_doi, norm_title, now_iso,
+    DATA, DOWNLOADS, STATIC, ensure_dirs, norm_doi, norm_title, now_iso,
     read_json, stable_id, write_json,
 )
 
 OVERRIDES_TEMPLATE = {
     "hidden": [],
     "featured": [],
+    "selected": [],
+    "selected_items": [],
+    "corresponding": [],
     "items": {},
     "extra_items": [],
-    "notes": "按 DOI（小写）或标题作为 key。可用字段: title_zh, authors, featured, hidden, pdf_url, note, tags, year, journal",
+    "notes": "按 DOI（小写）或标题作为 key。可用字段: title_zh, authors, featured, hidden, role, pdf_url, note, tags, year, journal",
 }
+
+# 代表性成果的影响力权重：期刊层级为主，辅以单篇被引与年份近度。
+# 仅当 overrides.selected 未列满 6 篇时用于自动补足；人工指定顺序始终优先。
+JOURNAL_TIER = {
+    "remote sensing of environment": 6.0,
+    "landscape and urban planning": 6.0,
+    "environmental science & technology": 5.5,
+    "nature sustainability": 6.0,
+    "sustainable cities and society": 4.8,
+    "environmental impact assessment review": 4.8,
+    "land use policy": 4.5,
+    "energy and buildings": 4.3,
+    "urban forestry & urban greening": 4.3,
+    "environmental pollution": 4.2,
+    "cities": 4.2,
+    "building and environment": 4.0,
+    "journal of cleaner production": 3.8,
+    "urban climate": 3.4,
+    "science of the total environment": 3.8,
+    "ecological indicators": 3.4,
+    "remote sensing": 3.0,
+    "land": 2.8,
+    "sustainability": 2.6,
+}
+SELF_NORMS = {"chunguanghu", "huchunguang"}
+SELECTED_LIMIT = 6
+LEAD_ROLES = ("first", "corresponding", "both")
+
+
+def _norm_name(name: str) -> str:
+    return re.sub(r"[^a-z]", "", str(name or "").lower())
+
+
+def _self_index(authors: list) -> int | None:
+    """与模板加粗逻辑一致：归一化后精确匹配本人姓名的两种顺序。"""
+    for i, a in enumerate(authors or []):
+        if _norm_name(a) in SELF_NORMS:
+            return i
+    return None
+
+
+def _journal_tier(journal: str) -> float:
+    j = str(journal or "").lower()
+    return max((w for k, w in JOURNAL_TIER.items() if k in j), default=0.0)
+
+
+def _impact(item: dict) -> float:
+    """代表作自动排序分数：期刊层级 + 被引（对数）+ 年份近度 + 主导角色加成。"""
+    cites = item.get("citations") or 0
+    year = item.get("year") or 0
+    role = item.get("role") or "coauthor"
+    return (
+        _journal_tier(item.get("journal")) * 3.0
+        + math.log1p(max(cites, 0)) * 2.0
+        + max(0, year - 2018) * 0.35
+        + {"both": 3.0, "first": 2.0, "corresponding": 2.0}.get(role, 0.0)
+    )
 SITE_TEMPLATE = {
     "name": "Chunguang Hu",
     "tagline": "城市热环境与可持续城市研究",
@@ -145,6 +207,25 @@ def write_bibtex(items: list[dict]) -> None:
     print(f"  -> {(DOWNLOADS / 'publications.bib').relative_to(DATA.parent)}")
 
 
+def write_candidates(items: list[dict]) -> None:
+    """后台「从成果库挑选」用的候选清单（随 ORCID 同步自动更新）。"""
+    out = []
+    for it in items:
+        out.append({
+            "id": it.get("id"),
+            "doi": it.get("doi") or "",
+            "title": it.get("title") or "",
+            "authors": it.get("authors") or [],
+            "journal": it.get("journal") or "",
+            "year": it.get("year"),
+            "role": it.get("role") or "coauthor",
+            "citations": it.get("citations"),
+            "url": it.get("doi_url") or it.get("url") or "",
+        })
+    write_json(STATIC / "admin" / "candidates.json",
+               {"generated_at": now_iso(), "total": len(out), "items": out})
+
+
 def main() -> int:
     ensure_dirs()
     _ensure_manual_files()
@@ -158,6 +239,10 @@ def main() -> int:
 
     hidden = set(norm_doi(x) or norm_title(x) for x in (ov.get("hidden") or []))
     featured = set(norm_doi(x) or norm_title(x) for x in (ov.get("featured") or []))
+    # 代表作展示顺序（人工指定优先）与通讯作者认定（ORCID/OpenAlex 不提供该字段）
+    selected_order = [norm_doi(x) or norm_title(x) for x in (ov.get("selected") or [])]
+    corr_keys = set(norm_doi(x) or norm_title(x) for x in (ov.get("corresponding") or []))
+    corr_keys.update(norm_doi(x) or norm_title(x) for x in (openalex.get("corresponding_dois") or []))
     per_doi = openalex.get("per_doi_citations") or {}
 
     # Scholar 导入：按 DOI，其次按标题归一匹配
@@ -201,7 +286,7 @@ def main() -> int:
         }
         # 人工覆盖（含按标题或 DOI 索引）
         patch = ov.get("items", {}).get(doi) or ov.get("items", {}).get(title) or {}
-        for k in ("title_zh", "authors", "pdf_url", "note", "tags", "year", "journal", "kind", "featured", "hidden"):
+        for k in ("title_zh", "authors", "pdf_url", "note", "tags", "year", "journal", "kind", "featured", "hidden", "role"):
             if k in patch:
                 item[k] = patch[k]
         if item["featured"] or key in featured:
@@ -224,6 +309,65 @@ def main() -> int:
     # 如需展示某条，可在 overrides.items 里把它的 kind 覆盖为 "article"。
     visible = [i for i in items if not i.get("hidden") and i.get("kind") == "article"]
 
+    # 作者角色：本人归一化精确匹配 + ORCID 作者顺序 + 人工通讯作者认定。
+    # role = first / corresponding / both / coauthor，供首页、论文页、CV 与 PDF 复用。
+    for it in visible:
+        authors = it.get("authors") or []
+        idx = _self_index(authors)
+        key = norm_doi(it.get("doi")) or norm_title(it.get("title"))
+        manual = it.get("role")
+        if manual in ("first", "corresponding", "both", "coauthor"):
+            it["role"] = manual
+            continue
+        is_first = idx == 0
+        is_corr = key in corr_keys
+        it["role"] = ("both" if is_first and is_corr
+                      else "first" if is_first
+                      else "corresponding" if is_corr
+                      else "coauthor")
+        it["author_position"] = (idx + 1) if idx is not None else 0
+
+    # 代表性成果：先按 overrides.selected 的人工顺序取，再用影响力评分从
+    # 第一/通讯作者论文中补足。年份倒序只用于「最新发表」标签，不再决定首页置顶内容。
+    by_key = {}
+    for it in visible:
+        by_key.setdefault(norm_doi(it.get("doi")) or norm_title(it.get("title")), it)
+    selected: list[dict] = []
+    manual = ov.get("selected_items") or []
+    if manual:
+        # 后台维护的完整清单优先：代表作的顺序与字段完全由人工决定，不受年份倒序影响。
+        # 已在 ORCID 成果库中的条目继承自动同步字段；纯自定义条目补进全量清单。
+        for idx, m in enumerate(manual):
+            key = norm_doi(m.get("doi")) or norm_title(m.get("title"))
+            base = dict(by_key.get(key) or {})
+            for k, v in m.items():
+                if v is not None and v != "":
+                    base[k] = v
+            base.setdefault("id", stable_id(key))
+            base.setdefault("kind", "article")
+            base.setdefault("type_label", "期刊论文")
+            base.setdefault("role", "first")
+            base.setdefault("authors", [])
+            base["selected"] = True
+            base["selected_order"] = idx
+            if key not in by_key:
+                visible.append(base)
+                by_key[key] = base
+            selected.append(base)
+    else:
+        seen: set[str] = set()
+        for k in selected_order:
+            it = by_key.get(k)
+            if it and it["id"] not in seen:
+                selected.append(it)
+                seen.add(it["id"])
+        if len(selected) < SELECTED_LIMIT:
+            pool = [i for i in visible if i.get("role") in LEAD_ROLES and i["id"] not in seen]
+            pool.sort(key=lambda x: (-_impact(x), -(x.get("year") or 0), x.get("title") or ""))
+            selected.extend(pool[:SELECTED_LIMIT - len(selected)])
+        for it in selected:
+            it["selected"] = True
+
     # 预分组：避免在 Hugo 模板里对混合类型做排序，渲染更可靠
     by_year: dict[str, list[dict]] = {}
     for it in visible:
@@ -245,6 +389,13 @@ def main() -> int:
         "types": types,
         "groups": groups,
         "items": visible,
+        "selected": selected,
+        "selected_ids": [i["id"] for i in selected],
+        "selected_count": len(selected),
+        "role_counts": {
+            r: sum(1 for i in visible if i.get("role") == r)
+            for r in ("first", "corresponding", "both", "coauthor")
+        },
     }
     write_json(DATA / "publications.json", pub_payload)
 
@@ -319,6 +470,7 @@ def main() -> int:
     write_json(DATA / "timeline.json", timeline)
 
     write_bibtex(visible)
+    write_candidates(visible)
     print(f"[build_data] 完成：{pub_payload['total']} 条展示成果"
           f"（正式论文 {pub_payload['articles']} 条）")
     return 0

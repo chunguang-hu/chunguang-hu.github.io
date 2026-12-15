@@ -91,9 +91,26 @@
 
     <section class="cv-block">
       <h2>{{ T "cv_selected" }}</h2>
+      <p class="source-note cv-lead-note">{{ T "cv_selected_desc" }}</p>
       <ol class="cv-pubs">
-        {{- range first 10 (where site.Data.publications.items "kind" "article") }}
-        <li>{{ delimit (.authors | default (slice)) ", " }}. <em>{{ .title }}</em>. {{ with .journal }}{{ . }}, {{ end }}{{ .year }}.{{ with .doi }} doi:{{ . }}{{ end }}</li>
+        {{- $r := "" -}}
+        {{- range site.Data.publications.selected }}
+        {{- $r = .role | default "coauthor" }}
+        <li>{{ delimit (.authors | default (slice)) ", " }}. <em>{{ .title }}</em>. {{ with .journal }}{{ . }}, {{ end }}{{ .year }}.{{ with .doi }} doi:{{ . }}{{ end }}
+          {{- if or (eq $r "first") (eq $r "both") }}<span class="cv-role cv-role-first">[{{ T "role_first" }}]</span>{{ end -}}
+          {{- if or (eq $r "corresponding") (eq $r "both") }}<span class="cv-role cv-role-corr">[{{ T "role_corr" }}]</span>{{ end -}}
+        </li>
+        {{- end }}
+        {{- $n := 0 -}}
+        {{- range where site.Data.publications.items "kind" "article" -}}
+          {{- if and (lt $n 4) (not (in site.Data.publications.selected_ids .id)) (in (slice "first" "corresponding" "both") (.role | default "coauthor")) -}}
+            {{- $n = add $n 1 -}}
+            {{- $r = .role | default "coauthor" }}
+        <li>{{ delimit (.authors | default (slice)) ", " }}. <em>{{ .title }}</em>. {{ with .journal }}{{ . }}, {{ end }}{{ .year }}.{{ with .doi }} doi:{{ . }}{{ end }}
+          {{- if or (eq $r "first") (eq $r "both") }}<span class="cv-role cv-role-first">[{{ T "role_first" }}]</span>{{ end -}}
+          {{- if or (eq $r "corresponding") (eq $r "both") }}<span class="cv-role cv-role-corr">[{{ T "role_corr" }}]</span>{{ end -}}
+        </li>
+          {{- end -}}
         {{- end }}
       </ol>
       <p class="source-note">{{ T "cv_pubs_note" (dict "total" site.Data.publications.articles) }}<a href="{{ "publications/" | relLangURL }}">{{ T "btn_publications" }}</a>{{ T "dot" }}</p>

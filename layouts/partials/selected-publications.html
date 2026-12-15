@@ -1,0 +1,12 @@
+{{- /* 代表性成果：顺序由 build_data.py 按 overrides.selected 人工指定 + 影响力评分预计算，模板只负责渲染 */ -}}
+{{- $sel := site.Data.publications.selected -}}
+{{- $limit := .limit | default 0 -}}
+{{- $id := .id | default "pub-list-selected" -}}
+{{- if and $limit (gt $limit 0) }}{{ $sel = first $limit $sel }}{{ end -}}
+{{- if $sel -}}
+<ul class="pub-list pub-list-selected" id="{{ $id }}">
+  {{- range $sel }}{{ partial "publication-item.html" . }}{{- end -}}
+</ul>
+{{- else -}}
+<p class="pub-empty">{{ T "pubs_empty" }}</p>
+{{- end -}}

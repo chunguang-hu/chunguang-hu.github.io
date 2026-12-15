@@ -40,6 +40,45 @@
     window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
   });
 
+  // 首页「代表作 / 最新发表」切换：两组列表均由 Hugo 预渲染，无 JS 时代表作仍可见
+  (function () {
+    var tabs = Array.prototype.slice.call(document.querySelectorAll("[data-pub-tab]"));
+    if (!tabs.length) return;
+    var panes = {
+      selected: document.getElementById("pane-selected"),
+      recent: document.getElementById("pane-recent")
+    };
+    function activate(name) {
+      if (!panes[name]) return;
+      tabs.forEach(function (t) {
+        var on = t.getAttribute("data-pub-tab") === name;
+        t.classList.toggle("is-active", on);
+        t.setAttribute("aria-selected", on ? "true" : "false");
+        t.tabIndex = on ? 0 : -1;
+      });
+      Object.keys(panes).forEach(function (k) {
+        if (panes[k]) panes[k].hidden = k !== name;
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () {
+        var name = t.getAttribute("data-pub-tab");
+        activate(name);
+        try {
+          history.replaceState(null, "", name === "recent" ? "#recent" : location.pathname + location.search);
+        } catch (e) { /* 某些嵌入环境禁用 history，忽略即可 */ }
+      });
+      t.addEventListener("keydown", function (e) {
+        if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+        e.preventDefault();
+        var next = tabs[(i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length];
+        next.focus();
+        activate(next.getAttribute("data-pub-tab"));
+      });
+    });
+    if (location.hash === "#recent") activate("recent");
+  })();
+
   var input = document.getElementById("pub-search");
   var yearSel = document.getElementById("pub-year");
   var typeSel = document.getElementById("pub-type");

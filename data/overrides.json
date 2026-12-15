@@ -1,7 +1,111 @@
 {
   "hidden": [],
   "featured": [],
+  "selected": [
+    "10.1016/j.landurbplan.2026.105725",
+    "10.1016/j.rse.2026.115311",
+    "10.1016/j.eiar.2025.107895",
+    "10.1016/j.scs.2024.105916",
+    "10.1016/j.enbuild.2026.118156",
+    "10.1016/j.ufug.2026.129413"
+  ],
+  "corresponding": [
+    "10.3390/land14010153",
+    "10.3390/su16093741"
+  ],
   "items": {},
   "extra_items": [],
-  "notes": "按 DOI（小写）或标题作为 key。可用字段: title_zh, authors, featured, hidden, pdf_url, note, tags, year, journal"
+  "notes": "items / selected_items 按 DOI（小写）或标题作为 key。selected_items 为后台维护的代表作完整清单（顺序即展示顺序），未设置时回退到 selected（DOI 列表）+ 自动影响力补足；corresponding 为通讯作者论文的 DOI 或标题（ORCID/OpenAlex 不提供通讯作者字段，按作者列表末位保守认定，如与实际不符请删除对应项）；items 可用字段: title_zh, authors, featured, hidden, role, pdf_url, note, tags, year, journal。后台 /admin/ 可直接维护 selected_items 与 site.json 的 news，无需修改代码。",
+  "selected_items": [
+    {
+      "doi": "10.1016/j.landurbplan.2026.105725",
+      "title": "Unveiling urban heat exposure risk networks: a network analysis approach for mitigating thermal discomfort",
+      "authors": [
+        "Chunguang Hu",
+        "Hui Zeng"
+      ],
+      "journal": "Landscape and Urban Planning",
+      "year": 2026,
+      "role": "first",
+      "citations": 14,
+      "url": "https://doi.org/10.1016/j.landurbplan.2026.105725"
+    },
+    {
+      "doi": "10.1016/j.rse.2026.115311",
+      "title": "A parameterization-based framework for quantifying the cooling effects of urban blue–green spaces: Comparative evaluation with buffer and Gaussian models",
+      "authors": [
+        "Chunguang Hu",
+        "Kaixin Li",
+        "Hui Zeng"
+      ],
+      "journal": "Remote Sensing of Environment",
+      "year": 2026,
+      "role": "first",
+      "citations": 15,
+      "url": "https://doi.org/10.1016/j.rse.2026.115311"
+    },
+    {
+      "doi": "10.1016/j.eiar.2025.107895",
+      "title": "Decoding spatial patterns of urban thermal comfort: Explainable machine learning reveals drivers of thermal perception",
+      "authors": [
+        "Chunguang Hu",
+        "Hui Zeng"
+      ],
+      "journal": "Environmental Impact Assessment Review",
+      "year": 2025,
+      "role": "first",
+      "citations": 62,
+      "url": "https://doi.org/10.1016/j.eiar.2025.107895"
+    },
+    {
+      "doi": "10.1016/j.scs.2024.105916",
+      "title": "Tracking the impact of the land cover change on the spatial-temporal distribution of the thermal comfort: Insights from the Qinhuai River Basin, China",
+      "authors": [
+        "Chunguang Hu",
+        "Maomao Zhang",
+        "Gaoliu Huang",
+        "Zhuoqi Li",
+        "Yucheng Sun",
+        "Jianqing Zhao"
+      ],
+      "journal": "Sustainable Cities and Society",
+      "year": 2024,
+      "role": "first",
+      "citations": 100,
+      "url": "https://doi.org/10.1016/j.scs.2024.105916"
+    },
+    {
+      "doi": "10.1016/j.enbuild.2026.118156",
+      "title": "Spatially heterogeneous impacts of 2D/3D urban form on thermal comfort: insights from urban functional zones",
+      "authors": [
+        "Chunguang Hu",
+        "Chunqiang Li",
+        "Houbao Fan",
+        "Xiaohuan Gu",
+        "Xin Li",
+        "Jinyu Hu",
+        "Peng Zeng",
+        "Jianqing Zhao"
+      ],
+      "journal": "Energy and Buildings",
+      "year": 2026,
+      "role": "first",
+      "citations": 0,
+      "url": "https://doi.org/10.1016/j.enbuild.2026.118156"
+    },
+    {
+      "doi": "10.1016/j.ufug.2026.129413",
+      "title": "Unraveling multifactorial drivers of urban phenology through precise quantification with high-spatiotemporal NDVI fusion",
+      "authors": [
+        "Chunguang Hu",
+        "Xinyi Yang",
+        "Hui Zeng"
+      ],
+      "journal": "Urban Forestry & Urban Greening",
+      "year": 2026,
+      "role": "first",
+      "citations": 2,
+      "url": "https://doi.org/10.1016/j.ufug.2026.129413"
+    }
+  ]
 }

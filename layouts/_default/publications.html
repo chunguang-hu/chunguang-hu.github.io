@@ -25,6 +25,10 @@
   <p class="source-note">{{ T "cite_source" | safeHTML }}</p>
   {{- end -}}
 
+  <h2>{{ T "pubs_selected" }} <span class="source-note" style="display:inline">{{ T "pubs_selected_count" (dict "count" site.Data.publications.selected_count) }}</span></h2>
+  <p class="section-desc">{{ T "pubs_selected_desc" }}</p>
+  {{ partial "selected-publications.html" (dict "id" "pub-list-highlight") }}
+
   <h2>{{ T "pubs_all" }} <span class="source-note" style="display:inline">{{ T "pubs_total" (dict "total" site.Data.publications.total) }}</span></h2>
   {{ partial "publications.html" (dict "toolbar" true) }}
 

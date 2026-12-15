@@ -65,6 +65,12 @@ def fetch_all_works(author_ids: list[str]) -> list[dict]:
             doi = norm_doi(w.get("doi"))
             key = doi or (w.get("id") or "").rsplit("/", 1)[-1]
             cited = w.get("cited_by_count") or 0
+            # OpenAlex 在 authorships 中标注 is_corresponding，用于识别通讯作者论文
+            is_corr = any(
+                (a.get("author") or {}).get("id", "").rsplit("/", 1)[-1] in author_ids
+                and a.get("is_corresponding")
+                for a in (w.get("authorships") or [])
+            )
             # 同一 DOI 出现在多个作者档案时，取最大的被引数，不重复累加
             if key not in collected or cited > collected[key]["cited_by_count"]:
                 collected[key] = {
@@ -75,7 +81,10 @@ def fetch_all_works(author_ids: list[str]) -> list[dict]:
                     "cited_by_count": cited,
                     "type": w.get("type"),
                     "openalex_id": w.get("id"),
+                    "corresponding": is_corr,
                 }
+            elif is_corr:
+                collected[key]["corresponding"] = True
         cursor = (data.get("meta") or {}).get("next_cursor")
         page += 1
         if page > 20:
@@ -170,6 +179,7 @@ def main() -> int:
             "max_citations": max(citations) if citations else 0,
             "citations_by_year": sorted(by_year.values(), key=lambda r: r["year"]),
             "per_doi_citations": per_doi,
+            "corresponding_dois": [w["doi"] for w in works if w.get("doi") and w.get("corresponding")],
             "works": sorted(works, key=lambda w: (-(w.get("year") or 0), w.get("title") or "")),
         }
     except RuntimeError as exc:

@@ -2,11 +2,14 @@
 {{- $profile := site.Data.profile -}}
 {{- $selfA := $profile.full_name | default "Chunguang Hu" | lower | replaceRE "[^a-z]" "" -}}
 {{- $selfB := printf "%s %s" ($profile.family_name | default "Hu") ($profile.given_name | default "Chunguang") | lower | replaceRE "[^a-z]" "" -}}
-{{- $search := printf "%s %s %s %s %s" (.title | default "") (.title_zh | default "")
-    (.journal | default "") (delimit (.authors | default (slice)) " ") (delimit (.tags | default (slice)) " ") -}}
-<li class="pub-item"
+{{- $role := .role | default "coauthor" -}}
+{{- $search := printf "%s %s %s %s %s %s" (.title | default "") (.title_zh | default "")
+    (.journal | default "") (delimit (.authors | default (slice)) " ") (delimit (.tags | default (slice)) " ")
+    (cond (eq $role "first") "first author 第一作者" (cond (eq $role "corresponding") "corresponding author 通讯作者" "")) -}}
+<li class="pub-item{{ if ne $role "coauthor" }} pub-item-lead{{ end }}"
     data-year="{{ .year | default (T "pub_year_unknown") }}"
     data-type="{{ .type_label | default "" }}"
+    data-role="{{ $role }}"
     data-search="{{ $search | lower }}">
   <div>
     {{- if and .title_zh (ne site.Language.Lang "en") }}<p class="pub-title-zh">{{ .title_zh }}</p>{{ end -}}
@@ -39,7 +42,9 @@
     </div>
   </div>
   <div class="pub-badges">
-    {{- if .featured }}<span class="badge badge-star">{{ T "pub_featured" }}</span>{{ end -}}
+    {{- if or (eq $role "first") (eq $role "both") }}<span class="badge badge-role badge-role-first" title="{{ T "role_first_title" }}">{{ T "role_first" }}</span>{{ end -}}
+    {{- if or (eq $role "corresponding") (eq $role "both") }}<span class="badge badge-role badge-role-corr" title="{{ T "role_corr_title" }}">{{ T "role_corr" }}</span>{{ end -}}
+    {{- if or .featured .selected }}<span class="badge badge-star">{{ T "pub_featured" }}</span>{{ end -}}
     {{- if ne .citations nil -}}
     <span class="badge badge-cite" title="{{ T "pub_source_title" (dict "source" (.citations_source | default (T "source_auto"))) }}">{{ .citations }} {{ T "cite_unit" }}</span>
     {{- end -}}

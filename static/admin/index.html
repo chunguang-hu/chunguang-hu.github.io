@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>内容管理 · Chunguang Hu 学术主页</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="../css/main.css">
+<style>
+  body { background: var(--bg-soft); }
+  .admin-head { background: var(--bg-card); border-bottom: 1px solid var(--line); }
+  .admin-head .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding-block: 14px; }
+  .admin-head h1 { font-size: 1.15rem; margin: 0; }
+  .admin-head .spacer { flex: 1; }
+  .admin-head a { font-size: .86rem; }
+  .admin-wrap { max-width: 980px; margin: 0 auto; padding: 26px 20px 70px; }
+  .panel { background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; margin-bottom: 20px; box-shadow: var(--shadow-sm); }
+  .panel h2 { font-size: 1.15rem; margin: 0 0 .5rem; }
+  .panel h3 { font-size: .98rem; margin: 1.4rem 0 .6rem; }
+  .hint { color: var(--text-2); font-size: .86rem; line-height: 1.7; }
+  .hint code { font-family: var(--mono); font-size: .82rem; background: var(--bg-inset); padding: 1px 5px; border-radius: 4px; }
+  label { display: block; font-size: .84rem; font-weight: 600; margin: 12px 0 5px; }
+  input[type=text], input[type=password], input[type=number], select, textarea {
+    font: inherit; font-size: .88rem; width: 100%; box-sizing: border-box;
+    padding: 9px 11px; border: 1px solid var(--line); border-radius: var(--radius-sm);
+    background: var(--bg); color: var(--text);
+  }
+  textarea { min-height: 74px; resize: vertical; }
+  .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 14px; }
+  .form-grid .full { grid-column: 1 / -1; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 18px; }
+  .btn { cursor: pointer; font: inherit; font-size: .86rem; }
+  .btn[disabled] { opacity: .55; cursor: not-allowed; }
+  .status { margin-top: 14px; padding: 10px 13px; border-radius: var(--radius-sm); font-size: .86rem; display: none; }
+  .status.show { display: block; }
+  .status.ok { background: var(--sage-soft); color: var(--sage); }
+  .status.err { background: var(--warm-soft); color: var(--warm); }
+  .status.info { background: var(--accent-soft); color: var(--accent-ink); }
+  .tabs { display: flex; gap: 6px; margin-bottom: 18px; border-bottom: 1px solid var(--line); }
+  .tabs button { font: inherit; font-size: .9rem; font-weight: 600; cursor: pointer; padding: 9px 16px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: var(--text-2); }
+  .tabs button.is-active { color: var(--accent); border-bottom-color: var(--accent); }
+  .item-row { display: flex; gap: 10px; align-items: flex-start; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .item-row:last-child { border-bottom: 0; }
+  .item-main { flex: 1; min-width: 0; }
+  .item-main .t { font-weight: 600; font-size: .9rem; overflow-wrap: anywhere; }
+  .item-main .m { color: var(--text-2); font-size: .8rem; margin-top: 3px; overflow-wrap: anywhere; }
+  .item-ops { display: flex; flex-wrap: wrap; gap: 5px; justify-content: flex-end; }
+  .btn-xs { font: inherit; font-size: .76rem; padding: 4px 9px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--bg); color: var(--text-2); cursor: pointer; white-space: nowrap; }
+  .btn-xs:hover { border-color: var(--accent); color: var(--accent); }
+  .btn-xs.danger:hover { border-color: var(--warm); color: var(--warm); }
+  .role-chip { display: inline-block; font-size: .7rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); color: var(--bg); background: var(--accent); margin-right: 6px; }
+  .role-chip.corr { background: var(--warm); }
+  .role-chip.plain { background: var(--bg-soft); color: var(--text-2); }
+  .candidates { max-height: 320px; overflow-y: auto; border: 1px solid var(--line); border-radius: var(--radius-sm); margin-top: 10px; }
+  .cand { display: flex; gap: 9px; align-items: flex-start; padding: 9px 11px; border-bottom: 1px solid var(--line); font-size: .82rem; }
+  .cand:last-child { border-bottom: 0; }
+  .cand input { margin-top: 3px; flex: none; }
+  .cand .ct { font-weight: 600; overflow-wrap: anywhere; }
+  .cand .cm { color: var(--text-2); font-size: .76rem; margin-top: 2px; }
+  details { margin-top: 14px; }
+  summary { cursor: pointer; font-size: .86rem; color: var(--accent); }
+  .order-num { color: var(--text-3); font-variant-numeric: tabular-nums; font-size: .8rem; min-width: 22px; }
+  @media (max-width: 640px) {
+    .form-grid { grid-template-columns: minmax(0, 1fr); }
+    .item-row { flex-wrap: wrap; }
+    .item-ops { justify-content: flex-start; }
+  }
+</style>
+</head>
+<body>
+<header class="admin-head">
+  <div class="wrap">
+    <h1>内容管理</h1>
+    <span class="spacer"></span>
+    <span id="who" class="hint"></span>
+    <a href="../">查看网站 ↗</a>
+    <button class="btn-xs" id="logout" hidden>退出登录</button>
+  </div>
+</header>
+
+<div class="admin-wrap">
+
+  <!-- 登录 -->
+  <section class="panel" id="login-view">
+    <h2>使用 GitHub 账号登录</h2>
+    <p class="hint">
+      本站后台不设独立账号密码，直接用你自己的 GitHub 身份登录：填写一枚
+      <strong>fine-grained personal access token</strong>（仅授予
+      <code>chunguang-hu/chunguang-hu.github.io</code> 仓库的 <code>Contents: read &amp; write</code> 权限）。
+      令牌只保存在当前浏览器，不会写进网站代码、仓库或服务器；所有内容改动都由 GitHub 提交记录审计，
+      并自动触发站点重新构建与发布。
+    </p>
+    <form id="login-form">
+      <label for="token">GitHub 个人访问令牌</label>
+      <input type="password" id="token" autocomplete="off" placeholder="github_pat_… 或 ghp_…" required>
+      <div class="actions">
+        <button class="btn btn-primary" type="submit" id="login-btn">登录</button>
+        <span class="hint">登录后即可维护「代表性成果」与「动态 News」，无需修改代码。</span>
+      </div>
+    </form>
+    <details>
+      <summary>如何创建只读/只写本仓库的令牌</summary>
+      <p class="hint">
+        GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token：
+        Resource owner 选 <code>chunguang-hu</code>，Repository access 选 <strong>Only select repositories</strong> 并指定
+        <code>chunguang-hu.github.io</code>，Permissions → Repository permissions → <strong>Contents: Read and write</strong>。
+        生成后把令牌粘贴到上方即可。建议设置较短有效期，到期后在后台换一枚重新登录。
+      </p>
+    </details>
+    <div class="status" id="login-status"></div>
+  </section>
+
+  <!-- 管理 -->
+  <section id="admin-view" hidden>
+    <div class="panel">
+      <h2>网站内容</h2>
+      <p class="hint">
+        左侧顺序即首页展示顺序。所有修改先存在本页草稿中，点击「保存并发布」才会提交到 GitHub 仓库的
+        <code>data/overrides.json</code> 与 <code>data/site.json</code>；随后 GitHub Actions 约 1–2 分钟自动重建，
+        首页、论文页、CV 与下载文件会一起更新。
+      </p>
+      <div class="actions">
+        <button class="btn btn-primary" id="save-all">保存并发布</button>
+        <button class="btn" id="reload">放弃修改并重新加载</button>
+        <span class="hint" id="dirty-note"></span>
+      </div>
+      <div class="status" id="save-status"></div>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button class="is-active" data-tab="pubs" role="tab">代表性成果</button>
+      <button data-tab="news" role="tab">动态 News</button>
+    </div>
+
+    <!-- 代表性成果 -->
+    <div class="panel" id="tab-pubs">
+      <h2>代表性成果清单 <span class="hint" id="pub-count"></span></h2>
+      <p class="hint">置顶展示在首页「代表作」标签与论文页精选区；第一作者 / 通讯作者角标由「角色」字段决定。</p>
+      <div id="pub-list"></div>
+
+      <h3>从成果库挑选</h3>
+      <p class="hint">成果库由 ORCID / OpenAlex 自动同步生成（<code>candidates.json</code>），勾选后即可加入代表作清单。</p>
+      <input type="text" id="cand-search" placeholder="搜索标题、作者、期刊…">
+      <div class="candidates" id="cand-list"><p class="hint" style="padding:12px">加载中…</p></div>
+      <div class="actions">
+        <select id="cand-role" style="width:auto">
+          <option value="keep">角色：沿用成果库标注</option>
+          <option value="first">角色：第一作者</option>
+          <option value="corresponding">角色：通讯作者</option>
+          <option value="both">角色：一作兼通讯</option>
+        </select>
+        <button class="btn" id="cand-add">加入选中成果</button>
+        <button class="btn" id="pub-new">手动添加自定义成果</button>
+      </div>
+
+      <h3 id="pub-form-title" hidden>编辑成果</h3>
+      <form id="pub-form" hidden>
+        <div class="form-grid">
+          <div class="full"><label for="f-title">标题 *</label><input type="text" id="f-title" required></div>
+          <div class="full"><label for="f-title_zh">中文标题（可选）</label><input type="text" id="f-title_zh"></div>
+          <div class="full"><label for="f-authors">作者（英文逗号分隔）</label><textarea id="f-authors" placeholder="Chunguang Hu, Hui Zeng"></textarea></div>
+          <div><label for="f-journal">期刊 / 出处</label><input type="text" id="f-journal"></div>
+          <div><label for="f-year">年份</label><input type="number" id="f-year" min="1900" max="2100"></div>
+          <div><label for="f-doi">DOI</label><input type="text" id="f-doi"></div>
+          <div><label for="f-url">全文链接</label><input type="text" id="f-url"></div>
+          <div><label for="f-role">本人角色</label><select id="f-role">
+            <option value="first">第一作者 (First Author)</option>
+            <option value="corresponding">通讯作者 (Corresponding Author)</option>
+            <option value="both">一作兼通讯</option>
+            <option value="coauthor">合作作者（不显示角标）</option>
+          </select></div>
+          <div><label for="f-citations">被引次数（可选）</label><input type="number" id="f-citations" min="0"></div>
+          <div class="full"><label for="f-note">备注（可选）</label><input type="text" id="f-note"></div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" type="submit">保存到草稿</button>
+          <button class="btn" type="button" id="pub-form-cancel">取消</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- News -->
+    <div class="panel" id="tab-news" hidden>
+      <h2>动态 News <span class="hint" id="news-count"></span></h2>
+      <p class="hint">中英文内容分别填写；英文站点优先显示英文内容，缺省时回退到中文。</p>
+      <div id="news-list"></div>
+      <h3 id="news-form-title">发布新动态</h3>
+      <form id="news-form">
+        <div class="form-grid">
+          <div><label for="n-date">日期 / 年份</label><input type="text" id="n-date" placeholder="2026"></div>
+          <div><label for="n-text_en">英文内容（可选）</label><input type="text" id="n-text_en"></div>
+          <div class="full"><label for="n-text">中文内容 *</label><textarea id="n-text" required></textarea></div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" type="submit">保存到草稿</button>
+          <button class="btn" type="button" id="news-form-cancel" hidden>取消编辑</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  var OWNER = "chunguang-hu";
+  var REPO = "chunguang-hu.github.io";
+  var BRANCH = "main";
+  var EXPECTED_LOGIN = "chunguang-hu";
+  var TOKEN_KEY = "wb_admin_github_token";
+  var API = "https://api.github.com";
+
+  var token = localStorage.getItem(TOKEN_KEY) || "";
+  var state = { pubs: [], news: [], overrides: null, site: null, candidates: [] };
+  var editPub = -1, editNews = -1, dirty = false;
+
+  var $ = function (id) { return document.getElementById(id); };
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function status(el, msg, kind) {
+    el.textContent = msg;
+    el.className = "status show " + (kind || "info");
+  }
+  function clearStatus(el) { el.className = "status"; el.textContent = ""; }
+  function markDirty() {
+    dirty = true;
+    $("dirty-note").textContent = "● 有未发布的修改";
+  }
+  function b64encode(str) {
+    var bytes = new TextEncoder().encode(str), bin = "";
+    bytes.forEach(function (b) { bin += String.fromCharCode(b); });
+    return btoa(bin);
+  }
+  function b64decode(str) {
+    var bin = atob(String(str).replace(/\s/g, ""));
+    var bytes = Uint8Array.from(bin, function (c) { return c.charCodeAt(0); });
+    return new TextDecoder().decode(bytes);
+  }
+  function api(path, options) {
+    var opts = options || {};
+    var headers = {
+      "Accept": "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28",
+      "Authorization": "Bearer " + token
+    };
+    if (opts.body) headers["Content-Type"] = "application/json";
+    return fetch(API + path, {
+      method: opts.method || "GET",
+      headers: headers,
+      body: opts.body ? JSON.stringify(opts.body) : undefined
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (j) {
+        return { ok: r.ok, status: r.status, data: j };
+      });
+    });
+  }
+  function apiError(r, fallback) {
+    if (r.status === 401) return "令牌无效或已过期，请重新登录（401）。";
+    if (r.status === 403) return "当前令牌没有该仓库的写入权限，或触发了 GitHub 频率限制（403）。";
+    if (r.status === 404) return "找不到仓库或文件，请检查令牌的仓库范围（404）。";
+    if (r.status === 409) return "仓库内容已被其它提交更新，请点「放弃修改并重新加载」后重试（409）。";
+    return (r.data && r.data.message ? r.data.message : (fallback || "请求失败")) + "（" + r.status + "）";
+  }
+  function roleLabel(role) {
+    return { first: "第一作者", corresponding: "通讯作者", both: "一作兼通讯", coauthor: "合作作者" }[role] || "合作作者";
+  }
+  function pubKey(p) { return (p.doi || "").toLowerCase().trim() || (p.title || "").toLowerCase().trim(); }
+
+  // ---------- 登录 ----------
+  function showLoggedOut() {
+    $("login-view").hidden = false;
+    $("admin-view").hidden = true;
+    $("who").textContent = "";
+    $("logout").hidden = true;
+  }
+  async function login(tok, silent) {
+    token = tok;
+    var r;
+    try {
+      r = await api("/user");
+    } catch (e) {
+      if (!silent) status($("login-status"), "网络异常，无法连接 GitHub API，请检查网络后重试。", "err");
+      return false;
+    }
+    if (!r.ok) {
+      if (!silent) status($("login-status"), apiError(r, "登录失败"), "err");
+      return false;
+    }
+    var loginName = (r.data && r.data.login) || "";
+    if (loginName.toLowerCase() !== EXPECTED_LOGIN.toLowerCase()) {
+      if (!silent) status($("login-status"), "当前令牌属于 " + loginName + "，不是站点所有者账号，拒绝进入后台。", "err");
+      return false;
+    }
+    localStorage.setItem(TOKEN_KEY, token);
+    $("who").textContent = "已登录 GitHub：" + loginName;
+    $("logout").hidden = false;
+    $("login-view").hidden = true;
+    $("admin-view").hidden = false;
+    clearStatus($("login-status"));
+    await loadAll();
+    return true;
+  }
+  $("login-form").addEventListener("submit", async function (e) {
+    e.preventDefault();
+    var btn = $("login-btn");
+    btn.disabled = true;
+    status($("login-status"), "正在验证 GitHub 身份…", "info");
+    await login($("token").value.trim(), false);
+    $("token").value = "";
+    btn.disabled = false;
+  });
+  $("logout").addEventListener("click", function () {
+    localStorage.removeItem(TOKEN_KEY);
+    token = "";
+    showLoggedOut();
+    status($("login-status"), "已退出登录。", "info");
+  });
+
+  // ---------- 读取 ----------
+  async function getFile(path) {
+    var r = await api("/repos/" + OWNER + "/" + REPO + "/contents/" + path + "?ref=" + BRANCH);
+    if (!r.ok) throw new Error(apiError(r, "读取 " + path + " 失败"));
+    return { sha: r.data.sha, json: JSON.parse(b64decode(r.data.content)) };
+  }
+  async function loadAll() {
+    status($("save-status"), "正在加载仓库内容…", "info");
+    try {
+      var ov = await getFile("data/overrides.json");
+      var st = await getFile("data/site.json");
+      state.overrides = ov.json;
+      state.site = st.json;
+      state.pubs = (ov.json.selected_items || []).map(function (p) { return Object.assign({}, p); });
+      state.news = (st.json.news || []).map(function (n) { return Object.assign({}, n); });
+      dirty = false;
+      $("dirty-note").textContent = "";
+      renderPubs(); renderNews();
+      status($("save-status"), "已加载：代表作 " + state.pubs.length + " 篇，动态 " + state.news.length + " 条。", "ok");
+    } catch (e) {
+      status($("save-status"), e.message || "加载失败", "err");
+    }
+    try {
+      var c = await fetch("candidates.json", { cache: "no-store" });
+      state.candidates = (await c.json()).items || [];
+      renderCandidates();
+    } catch (e) {
+      $("cand-list").innerHTML = '<p class="hint" style="padding:12px">候选成果库未加载，仍可手动添加自定义成果。</p>';
+    }
+  }
+  $("reload").addEventListener("click", function () { if (!dirty || confirm("放弃当前未发布的修改？")) loadAll(); });
+
+  // ---------- 代表作 ----------
+  function renderPubs() {
+    $("pub-count").textContent = "共 " + state.pubs.length + " 篇（建议 5–6 篇）";
+    var box = $("pub-list");
+    if (!state.pubs.length) { box.innerHTML = '<p class="hint">清单为空，可从下方成果库挑选或手动添加。</p>'; return; }
+    box.innerHTML = state.pubs.map(function (p, i) {
+      var role = p.role || "first";
+      var chip = '<span class="role-chip' + (role === "corresponding" ? " corr" : (role === "coauthor" ? " plain" : "")) + '">' + esc(roleLabel(role)) + "</span>";
+      var meta = [p.journal, p.year, p.citations != null ? p.citations + " 次被引" : "", p.doi ? "doi:" + p.doi : ""].filter(Boolean).join(" · ");
+      return '<div class="item-row"><span class="order-num">' + (i + 1) + '</span><div class="item-main">' +
+        '<div class="t">' + chip + esc(p.title || "（无标题）") + "</div>" +
+        '<div class="m">' + esc(meta) + "</div></div>" +
+        '<div class="item-ops">' +
+        '<button class="btn-xs" data-act="up" data-i="' + i + '">↑ 上移</button>' +
+        '<button class="btn-xs" data-act="down" data-i="' + i + '">↓ 下移</button>' +
+        '<button class="btn-xs" data-act="edit" data-i="' + i + '">编辑</button>' +
+        '<button class="btn-xs danger" data-act="del" data-i="' + i + '">删除</button>' +
+        "</div></div>";
+    }).join("");
+  }
+  $("pub-list").addEventListener("click", function (e) {
+    var b = e.target.closest("[data-act]");
+    if (!b) return;
+    var i = parseInt(b.dataset.i, 10), act = b.dataset.act;
+    if (act === "up" && i > 0) { var t = state.pubs[i - 1]; state.pubs[i - 1] = state.pubs[i]; state.pubs[i] = t; }
+    else if (act === "down" && i < state.pubs.length - 1) { var t2 = state.pubs[i + 1]; state.pubs[i + 1] = state.pubs[i]; state.pubs[i] = t2; }
+    else if (act === "edit") { openPubForm(i); return; }
+    else if (act === "del") { if (!confirm("从代表作清单中删除「" + (state.pubs[i].title || "") + "」？\n（只影响置顶展示，不会删除成果库中的论文）")) return; state.pubs.splice(i, 1); }
+    else return;
+    markDirty(); renderPubs();
+  });
+  function openPubForm(i) {
+    editPub = i;
+    var p = i >= 0 ? state.pubs[i] : {};
+    $("pub-form-title").textContent = i >= 0 ? "编辑成果" : "手动添加自定义成果";
+    $("f-title").value = p.title || "";
+    $("f-title_zh").value = p.title_zh || "";
+    $("f-authors").value = Array.isArray(p.authors) ? p.authors.join(", ") : (p.authors || "");
+    $("f-journal").value = p.journal || "";
+    $("f-year").value = p.year || "";
+    $("f-doi").value = p.doi || "";
+    $("f-url").value = p.url || "";
+    $("f-role").value = p.role || "first";
+    $("f-citations").value = p.citations == null ? "" : p.citations;
+    $("f-note").value = p.note || "";
+    $("pub-form").hidden = false;
+    $("pub-form-title").hidden = false;
+    $("f-title").focus();
+  }
+  $("pub-new").addEventListener("click", function () { openPubForm(-1); });
+  $("pub-form-cancel").addEventListener("click", function () { $("pub-form").hidden = true; editPub = -1; });
+  $("pub-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var p = {
+      title: $("f-title").value.trim(),
+      authors: $("f-authors").value.split(",").map(function (x) { return x.trim(); }).filter(Boolean),
+      role: $("f-role").value
+    };
+    if (!p.title) return;
+    [["title_zh", "f-title_zh"], ["journal", "f-journal"], ["doi", "f-doi"], ["url", "f-url"], ["note", "f-note"]].forEach(function (pair) {
+      var v = $(pair[1]).value.trim(); if (v) p[pair[0]] = v;
+    });
+    var y = parseInt($("f-year").value, 10); if (y) p.year = y;
+    var c = parseInt($("f-citations").value, 10); if (!isNaN(c) && $("f-citations").value !== "") p.citations = c;
+    if (editPub >= 0) state.pubs[editPub] = p; else state.pubs.push(p);
+    $("pub-form").hidden = true; editPub = -1;
+    $("pub-form").reset();
+    markDirty(); renderPubs();
+    status($("save-status"), "已更新草稿，点「保存并发布」提交到 GitHub。", "info");
+  });
+
+  // ---------- 候选成果库 ----------
+  function renderCandidates() {
+    var q = ($("cand-search").value || "").toLowerCase();
+    var used = {};
+    state.pubs.forEach(function (p) { used[pubKey(p)] = true; });
+    var list = state.candidates.filter(function (c) {
+      if (!q) return true;
+      return ((c.title || "") + " " + (c.journal || "") + " " + (c.authors || []).join(" ")).toLowerCase().indexOf(q) !== -1;
+    });
+    if (!list.length) { $("cand-list").innerHTML = '<p class="hint" style="padding:12px">没有匹配的成果。</p>'; return; }
+    $("cand-list").innerHTML = list.map(function (c, i) {
+      var key = pubKey(c);
+      return '<label class="cand"><input type="checkbox" value="' + esc(key) + '"' + (used[key] ? " disabled" : "") + '>' +
+        '<span><span class="ct">' + esc(c.title) + '</span>' +
+        '<span class="cm">' + esc([c.journal, c.year, roleLabel(c.role), c.citations != null ? c.citations + " 次被引" : "", used[key] ? "已在代表作清单" : ""].filter(Boolean).join(" · ")) + "</span></span></label>";
+    }).join("");
+  }
+  $("cand-search").addEventListener("input", renderCandidates);
+  $("cand-add").addEventListener("click", function () {
+    var picked = Array.prototype.slice.call($("cand-list").querySelectorAll("input:checked"));
+    if (!picked.length) { status($("save-status"), "请先勾选要加入的成果。", "err"); return; }
+    var overrideRole = $("cand-role").value;
+    var byKey = {}; state.candidates.forEach(function (c) { byKey[pubKey(c)] = c; });
+    var added = 0;
+    picked.forEach(function (box) {
+      var c = byKey[box.value]; if (!c) return;
+      var p = {
+        doi: c.doi || "", title: c.title || "", authors: c.authors || [],
+        journal: c.journal || "", year: c.year || undefined,
+        role: overrideRole === "keep" ? (c.role === "coauthor" ? "first" : c.role) : overrideRole,
+        url: c.url || ""
+      };
+      if (c.citations != null) p.citations = c.citations;
+      state.pubs.push(p); added++;
+    });
+    markDirty(); renderPubs(); renderCandidates();
+    status($("save-status"), "已加入 " + added + " 篇到草稿，点「保存并发布」提交。", "info");
+  });
+
+  // ---------- News ----------
+  function renderNews() {
+    $("news-count").textContent = "共 " + state.news.length + " 条";
+    var box = $("news-list");
+    if (!state.news.length) { box.innerHTML = '<p class="hint">暂无动态，可在下方发布。</p>'; return; }
+    box.innerHTML = state.news.map(function (n, i) {
+      return '<div class="item-row"><span class="order-num">' + (i + 1) + '</span><div class="item-main">' +
+        '<div class="t">' + esc(n.text || "") + "</div>" +
+        '<div class="m">' + esc([n.date, n.text_en].filter(Boolean).join(" · ")) + "</div></div>" +
+        '<div class="item-ops">' +
+        '<button class="btn-xs" data-act="up" data-i="' + i + '">↑</button>' +
+        '<button class="btn-xs" data-act="down" data-i="' + i + '">↓</button>' +
+        '<button class="btn-xs" data-act="edit" data-i="' + i + '">编辑</button>' +
+        '<button class="btn-xs danger" data-act="del" data-i="' + i + '">删除</button>' +
+        "</div></div>";
+    }).join("");
+  }
+  $("news-list").addEventListener("click", function (e) {
+    var b = e.target.closest("[data-act]"); if (!b) return;
+    var i = parseInt(b.dataset.i, 10), act = b.dataset.act;
+    if (act === "up" && i > 0) { var t = state.news[i - 1]; state.news[i - 1] = state.news[i]; state.news[i] = t; }
+    else if (act === "down" && i < state.news.length - 1) { var t2 = state.news[i + 1]; state.news[i + 1] = state.news[i]; state.news[i] = t2; }
+    else if (act === "edit") {
+      editNews = i; var n = state.news[i];
+      $("news-form-title").textContent = "编辑动态";
+      $("n-date").value = n.date || ""; $("n-text").value = n.text || ""; $("n-text_en").value = n.text_en || "";
+      $("news-form-cancel").hidden = false;
+      $("n-text").focus(); return;
+    }
+    else if (act === "del") { if (!confirm("删除这条动态？")) return; state.news.splice(i, 1); }
+    else return;
+    markDirty(); renderNews();
+  });
+  $("news-form-cancel").addEventListener("click", function () {
+    editNews = -1; $("news-form").reset(); $("news-form-title").textContent = "发布新动态"; $("news-form-cancel").hidden = true;
+  });
+  $("news-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var n = { date: $("n-date").value.trim(), text: $("n-text").value.trim(), text_en: $("n-text_en").value.trim() };
+    if (!n.text) return;
+    if (editNews >= 0) state.news[editNews] = n; else state.news.push(n);
+    editNews = -1; $("news-form").reset(); $("news-form-title").textContent = "发布新动态"; $("news-form-cancel").hidden = true;
+    markDirty(); renderNews();
+    status($("save-status"), "已更新草稿，点「保存并发布」提交到 GitHub。", "info");
+  });
+
+  // ---------- 标签切换 ----------
+  Array.prototype.forEach.call(document.querySelectorAll("[data-tab]"), function (b) {
+    b.addEventListener("click", function () {
+      Array.prototype.forEach.call(document.querySelectorAll("[data-tab]"), function (x) { x.classList.toggle("is-active", x === b); });
+      $("tab-pubs").hidden = b.dataset.tab !== "pubs";
+      $("tab-news").hidden = b.dataset.tab !== "news";
+    });
+  });
+
+  // ---------- 保存并发布 ----------
+  function cleanPub(p) {
+    var out = {};
+    Object.keys(p).forEach(function (k) {
+      var v = p[k];
+      if (v == null || v === "" || (Array.isArray(v) && !v.length)) return;
+      out[k] = v;
+    });
+    if (!out.role) out.role = "first";
+    return out;
+  }
+  async function putFile(path, sha, obj, message) {
+    var body = { message: message, content: b64encode(JSON.stringify(obj, null, 2) + "\n"), branch: BRANCH };
+    if (sha) body.sha = sha;
+    var r = await api("/repos/" + OWNER + "/" + REPO + "/contents/" + path, { method: "PUT", body: body });
+    if (!r.ok) throw new Error(apiError(r, "提交 " + path + " 失败"));
+    return r.data;
+  }
+  $("save-all").addEventListener("click", async function () {
+    var btn = this;
+    if (!dirty) { status($("save-status"), "没有待发布的修改。", "info"); return; }
+    btn.disabled = true;
+    status($("save-status"), "正在提交到 GitHub…", "info");
+    try {
+      var ov = await getFile("data/overrides.json");
+      var st = await getFile("data/site.json");
+      var pubs = state.pubs.map(cleanPub);
+      var nextOv = Object.assign({}, ov.json, {
+        selected_items: pubs,
+        selected: pubs.map(function (p) { return p.doi || p.title; }).filter(Boolean)
+      });
+      var nextSite = Object.assign({}, st.json, { news: state.news });
+      var msg = "chore(content): 后台更新代表性成果与动态";
+      var results = [];
+      if (JSON.stringify(nextOv) !== JSON.stringify(ov.json)) results.push(await putFile("data/overrides.json", ov.sha, nextOv, msg));
+      if (JSON.stringify(nextSite) !== JSON.stringify(st.json)) results.push(await putFile("data/site.json", st.sha, nextSite, msg));
+      state.overrides = nextOv; state.site = nextSite;
+      dirty = false; $("dirty-note").textContent = "";
+      var link = results.length && results[0].content && results[0].content.html_url;
+      status($("save-status"), "已提交 " + results.length + " 个文件。GitHub Actions 将在约 1–2 分钟内自动重建并发布站点。" +
+        (link ? " 查看：" + link : ""), "ok");
+    } catch (e) {
+      status($("save-status"), e.message || "保存失败", "err");
+    } finally {
+      btn.disabled = false;
+    }
+  });
+
+  // 启动：已有令牌则静默恢复会话
+  showLoggedOut();
+  if (token) { login(token, true).then(function (ok) { if (!ok) localStorage.removeItem(TOKEN_KEY); }); }
+})();
+</script>
+</body>
+</html>
