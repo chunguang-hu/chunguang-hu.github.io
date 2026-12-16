@@ -121,7 +121,6 @@
       "image": "images/pubs/10-1016-j-ufug-2026-129413.jpg"
     },
     {
-      "doi": "10.1016/j.enbuild.2026.118156",
       "title": "Spatially heterogeneous impacts of 2D/3D urban form on thermal comfort: insights from urban functional zones",
       "authors": [
         "Chunguang Hu",
@@ -133,14 +132,15 @@
         "Peng Zeng",
         "Jianqing Zhao"
       ],
-      "journal": "Energy and Buildings",
-      "year": 2026,
       "role": "first",
+      "journal": "Energy and Buildings",
+      "doi": "10.1016/j.enbuild.2026.118156",
       "url": "https://doi.org/10.1016/j.enbuild.2026.118156",
-      "citations": 0
+      "year": 2026,
+      "citations": 0,
+      "image": "images/pubs/10-1016-j-enbuild-2026-118156.jpg"
     },
     {
-      "doi": "10.1016/j.enbuild.2025.116220",
       "title": "Unveiling the impact of 2D/3D urban morphology on thermal comfort across urban-rural gradients using machine learning",
       "authors": [
         "Chunguang Hu",
@@ -152,11 +152,13 @@
         "Ruidi Yuan",
         "Jianqing Zhao"
       ],
-      "journal": "Energy and Buildings",
-      "year": 2025,
       "role": "first",
+      "journal": "Energy and Buildings",
+      "doi": "10.1016/j.enbuild.2025.116220",
       "url": "https://doi.org/10.1016/j.enbuild.2025.116220",
-      "citations": 36
+      "year": 2025,
+      "citations": 36,
+      "image": "images/pubs/10-1016-j-enbuild-2025-116220.jpg"
     },
     {
       "title": "Investigating the quantitative impact of the vegetation indices on the urban thermal comfort based on machine learning: A case study of the Qinhuai River Basin, China",
@@ -174,7 +176,8 @@
       "doi": "10.1016/j.scs.2025.106357",
       "url": "https://doi.org/10.1016/j.scs.2025.106357",
       "year": 2025,
-      "citations": 56
+      "citations": 56,
+      "image": "images/pubs/10-1016-j-scs-2025-106357.jpg"
     },
     {
       "title": "Identification and tracking of heat and cold cores in highly urbanized areas: spatiotemporal characteristics and evolutionary patterns",
@@ -189,7 +192,8 @@
       "doi": "10.1080/17538947.2026.2616889",
       "url": "https://doi.org/10.1080/17538947.2026.2616889",
       "year": 2026,
-      "citations": 15
+      "citations": 15,
+      "image": "images/pubs/10-1080-17538947-2026-2616889.jpg"
     },
     {
       "title": "Optimizing blue–green infrastructure for sustainable urban cooling: nonlinear thresholds of internal attributes and built environments",
@@ -289,7 +293,9 @@
     "10.1016/j.scs.2024.105916": "first",
     "10.1016/j.scs.2025.106402": "first",
     "10.1016/j.cities.2026.107727": "first",
-    "10.1016/j.ufug.2026.129413": "first"
+    "10.1016/j.ufug.2026.129413": "first",
+    "10.1016/j.enbuild.2026.118156": "first",
+    "10.1016/j.enbuild.2025.116220": "first"
   },
   "home_review_journals": [
     "2210-6707",
