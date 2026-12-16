@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:08:17Z",
+  "generated_at": "2026-12-16T07:12:42Z",
   "orcid": "0009-0003-6832-3957",
   "total": 58,
   "articles": 58,
@@ -4315,6 +4315,7 @@
       "author_position": 2,
       "auto_role": "corresponding",
       "role": "corresponding",
+      "image": "images/pubs/10-1080-13504509-2026-2698121.jpg",
       "selected": true,
       "selected_order": 11
     },
@@ -4349,6 +4350,7 @@
       "author_position": 3,
       "auto_role": "corresponding",
       "role": "corresponding",
+      "image": "images/pubs/10-1016-j-envpol-2026-127674.jpg",
       "selected": true,
       "selected_order": 12
     },
@@ -4382,6 +4384,7 @@
       "author_position": 2,
       "auto_role": "corresponding",
       "role": "corresponding",
+      "image": "images/pubs/10-1186-s13717-026-00724-2.jpg",
       "selected": true,
       "selected_order": 13
     },
@@ -4414,6 +4417,7 @@
       "author_position": 2,
       "auto_role": "corresponding",
       "role": "corresponding",
+      "image": "images/pubs/10-1007-s11769-023-1397-2.jpg",
       "selected": true,
       "selected_order": 14
     }
