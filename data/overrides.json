@@ -93,30 +93,32 @@
       "image": "images/pubs/10-1016-j-scs-2025-106402.jpg"
     },
     {
-      "doi": "10.1016/j.cities.2026.107727",
       "title": "Regulating thermal comfort via 2D and 3D urban morphology heterogeneity: Evidence from Beijing's local climate zones",
       "authors": [
         "Chunguang Hu",
         "Hui Zeng"
       ],
-      "journal": "Cities",
-      "year": 2026,
       "role": "first",
-      "url": "https://doi.org/10.1016/j.cities.2026.107727"
+      "journal": "Cities",
+      "doi": "10.1016/j.cities.2026.107727",
+      "url": "https://doi.org/10.1016/j.cities.2026.107727",
+      "year": 2026,
+      "image": "images/pubs/10-1016-j-cities-2026-107727.jpg"
     },
     {
-      "doi": "10.1016/j.ufug.2026.129413",
       "title": "Unraveling multifactorial drivers of urban phenology through precise quantification with high-spatiotemporal NDVI fusion",
       "authors": [
         "Chunguang Hu",
         "Xinyi Yang",
         "Hui Zeng"
       ],
-      "journal": "Urban Forestry & Urban Greening",
-      "year": 2026,
       "role": "first",
+      "journal": "Urban Forestry & Urban Greening",
+      "doi": "10.1016/j.ufug.2026.129413",
+      "url": "https://doi.org/10.1016/j.ufug.2026.129413",
+      "year": 2026,
       "citations": 2,
-      "url": "https://doi.org/10.1016/j.ufug.2026.129413"
+      "image": "images/pubs/10-1016-j-ufug-2026-129413.jpg"
     },
     {
       "doi": "10.1016/j.enbuild.2026.118156",
@@ -285,7 +287,9 @@
     "武汉市绿地系统格局对城市热岛效应的影响": "first",
     "10.1016/j.landurbplan.2026.105725": "first",
     "10.1016/j.scs.2024.105916": "first",
-    "10.1016/j.scs.2025.106402": "first"
+    "10.1016/j.scs.2025.106402": "first",
+    "10.1016/j.cities.2026.107727": "first",
+    "10.1016/j.ufug.2026.129413": "first"
   },
   "home_review_journals": [
     "2210-6707",
