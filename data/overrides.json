@@ -15,8 +15,7 @@
     "10.1080/17538947.2026.2616889",
     "10.1080/13504509.2026.2698121",
     "10.1016/j.envpol.2026.127674",
-    "10.1186/s13717-026-00724-2",
-    "10.1007/s11769-023-1397-2"
+    "10.1186/s13717-026-00724-2"
   ],
   "selected_items": [
     {
@@ -233,24 +232,9 @@
       "url": "https://doi.org/10.1186/s13717-026-00724-2",
       "year": 2026,
       "citations": 3
-    },
-    {
-      "doi": "10.1007/s11769-023-1397-2",
-      "title": "Multi-Scenario Simulation of the Impact of Land Use Change on the Ecosystem Service Value in the Suzhou-Wuxi-Changzhou Metropolitan Area, China",
-      "authors": [
-        "Bin Wang",
-        "Chunguang Hu",
-        "Yushuo Zhang"
-      ],
-      "journal": "Chinese Geographical Science",
-      "year": 2023,
-      "role": "corresponding",
-      "url": "https://doi.org/10.1007/s11769-023-1397-2",
-      "citations": 29
     }
   ],
   "corresponding": [
-    "10.3390/land14010153",
     "10.3390/su16093741",
     "10.1016/j.scs.2025.106357",
     "10.1080/17538947.2026.2616889",
@@ -264,7 +248,6 @@
     "10.3389/fenvs.2026.1938446"
   ],
   "role_overrides": {
-    "10.3390/land14010153": "corresponding",
     "10.3390/su16093741": "corresponding",
     "10.1016/j.scs.2025.106357": "corresponding",
     "10.1080/17538947.2026.2616889": "corresponding",
@@ -280,7 +263,8 @@
     "10.1016/j.apr.2025.102880": "corresponding",
     "10.3389/fenvs.2026.1938446": "corresponding",
     "武汉城市圈城镇化与生态系统健康耦合协调的空间特征与优化策略研究": "first",
-    "武汉市土地利用演化仿真模拟及优化策略研究": "first"
+    "武汉市土地利用演化仿真模拟及优化策略研究": "first",
+    "10.3390/land14010153": "coauthor"
   },
   "items": {},
   "extra_items": [],
