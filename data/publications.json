@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:59:17Z",
+  "generated_at": "2026-12-16T03:10:59Z",
   "orcid": "0009-0003-6832-3957",
   "total": 58,
   "articles": 58,
@@ -171,8 +171,8 @@
           "tags": [],
           "source": "ORCID",
           "author_position": 3,
-          "auto_role": "coauthor",
-          "role": "coauthor"
+          "auto_role": "corresponding",
+          "role": "corresponding"
         },
         {
           "id": "4524ccd457a54240",
@@ -644,8 +644,8 @@
           "tags": [],
           "source": "ORCID",
           "author_position": 2,
-          "auto_role": "coauthor",
-          "role": "coauthor"
+          "auto_role": "corresponding",
+          "role": "corresponding"
         },
         {
           "id": "47647c031036de4f",
@@ -1306,8 +1306,8 @@
           "tags": [],
           "source": "ORCID",
           "author_position": 2,
-          "auto_role": "coauthor",
-          "role": "coauthor"
+          "auto_role": "corresponding",
+          "role": "corresponding"
         },
         {
           "id": "454d787585e4f1a4",
@@ -1363,7 +1363,7 @@
           "source": "ORCID",
           "author_position": 0,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "first"
         },
         {
           "id": "224df2c9faeea016",
@@ -1392,7 +1392,7 @@
           "source": "ORCID",
           "author_position": 0,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "first"
         },
         {
           "id": "86d3a0d445da72f1",
@@ -1515,8 +1515,8 @@
           "tags": [],
           "source": "ORCID",
           "author_position": 2,
-          "auto_role": "coauthor",
-          "role": "coauthor"
+          "auto_role": "corresponding",
+          "role": "corresponding"
         },
         {
           "id": "27a7cad8c0f69001",
@@ -1841,7 +1841,7 @@
           "source": "ORCID",
           "author_position": 0,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "first"
         },
         {
           "id": "448c6e7dc5e5ab02",
@@ -1870,7 +1870,7 @@
           "source": "ORCID",
           "author_position": 0,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "first"
         }
       ]
     }
@@ -2013,8 +2013,8 @@
       "tags": [],
       "source": "ORCID",
       "author_position": 3,
-      "auto_role": "coauthor",
-      "role": "coauthor"
+      "auto_role": "corresponding",
+      "role": "corresponding"
     },
     {
       "id": "4524ccd457a54240",
@@ -2486,8 +2486,8 @@
       "tags": [],
       "source": "ORCID",
       "author_position": 2,
-      "auto_role": "coauthor",
-      "role": "coauthor"
+      "auto_role": "corresponding",
+      "role": "corresponding"
     },
     {
       "id": "47647c031036de4f",
@@ -3130,8 +3130,8 @@
       "tags": [],
       "source": "ORCID",
       "author_position": 2,
-      "auto_role": "coauthor",
-      "role": "coauthor"
+      "auto_role": "corresponding",
+      "role": "corresponding"
     },
     {
       "id": "454d787585e4f1a4",
@@ -3187,7 +3187,7 @@
       "source": "ORCID",
       "author_position": 0,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "first"
     },
     {
       "id": "224df2c9faeea016",
@@ -3216,7 +3216,7 @@
       "source": "ORCID",
       "author_position": 0,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "first"
     },
     {
       "id": "86d3a0d445da72f1",
@@ -3333,8 +3333,8 @@
       "tags": [],
       "source": "ORCID",
       "author_position": 2,
-      "auto_role": "coauthor",
-      "role": "coauthor"
+      "auto_role": "corresponding",
+      "role": "corresponding"
     },
     {
       "id": "27a7cad8c0f69001",
@@ -3641,7 +3641,7 @@
       "source": "ORCID",
       "author_position": 0,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "first"
     },
     {
       "id": "448c6e7dc5e5ab02",
@@ -3670,7 +3670,7 @@
       "source": "ORCID",
       "author_position": 0,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "first"
     }
   ],
   "selected": [
@@ -4147,9 +4147,9 @@
   ],
   "selected_count": 14,
   "role_counts": {
-    "first": 14,
-    "corresponding": 7,
+    "first": 18,
+    "corresponding": 11,
     "both": 0,
-    "coauthor": 37
+    "coauthor": 29
   }
 }
