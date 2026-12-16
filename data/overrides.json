@@ -34,31 +34,33 @@
       "image": "images/pubs/10-1016-j-landurbplan-2026-105725.jpg"
     },
     {
-      "doi": "10.1016/j.rse.2026.115311",
       "title": "A parameterization-based framework for quantifying the cooling effects of urban blue–green spaces: Comparative evaluation with buffer and Gaussian models",
       "authors": [
         "Chunguang Hu",
         "Kaixin Li",
         "Hui Zeng"
       ],
-      "journal": "Remote Sensing of Environment",
-      "year": 2026,
       "role": "first",
+      "journal": "Remote Sensing of Environment",
+      "doi": "10.1016/j.rse.2026.115311",
+      "url": "https://doi.org/10.1016/j.rse.2026.115311",
+      "year": 2026,
       "citations": 15,
-      "url": "https://doi.org/10.1016/j.rse.2026.115311"
+      "image": "images/pubs/10-1016-j-rse-2026-115311.jpg"
     },
     {
-      "doi": "10.1016/j.eiar.2025.107895",
       "title": "Decoding spatial patterns of urban thermal comfort: Explainable machine learning reveals drivers of thermal perception",
       "authors": [
         "Chunguang Hu",
         "Hui Zeng"
       ],
-      "journal": "Environmental Impact Assessment Review",
-      "year": 2025,
       "role": "first",
+      "journal": "Environmental Impact Assessment Review",
+      "doi": "10.1016/j.eiar.2025.107895",
+      "url": "https://doi.org/10.1016/j.eiar.2025.107895",
+      "year": 2025,
       "citations": 62,
-      "url": "https://doi.org/10.1016/j.eiar.2025.107895"
+      "image": "images/pubs/10-1016-j-eiar-2025-107895.jpg"
     },
     {
       "title": "Tracking the impact of the land cover change on the spatial-temporal distribution of the thermal comfort: Insights from the Qinhuai River Basin, China",
@@ -295,7 +297,9 @@
     "10.1016/j.cities.2026.107727": "first",
     "10.1016/j.ufug.2026.129413": "first",
     "10.1016/j.enbuild.2026.118156": "first",
-    "10.1016/j.enbuild.2025.116220": "first"
+    "10.1016/j.enbuild.2025.116220": "first",
+    "10.1016/j.rse.2026.115311": "first",
+    "10.1016/j.eiar.2025.107895": "first"
   },
   "home_review_journals": [
     "2210-6707",
