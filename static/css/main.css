@@ -368,31 +368,15 @@ a.lang-opt:hover { background: var(--bg-soft); color: var(--text); text-decorati
 .pub-thumb {
   position: relative; display: block; overflow: hidden; border-radius: var(--radius-sm);
   border: 1px solid var(--line); background: var(--bg-inset); cursor: zoom-in;
+  transition: border-color .2s var(--ease), box-shadow .2s var(--ease);
 }
 .pub-thumb img {
   display: block; width: 100%; height: auto; aspect-ratio: 4 / 3;
-  object-fit: cover; transition: transform .25s var(--ease);
+  object-fit: cover; transition: transform .28s var(--ease);
 }
-.pub-thumb::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(to top, rgba(7, 18, 26, .48), rgba(7, 18, 26, 0) 55%);
-  opacity: 0; transition: opacity .2s var(--ease);
-}
-.pub-thumb-zoom {
-  position: absolute; right: 6px; bottom: 6px; z-index: 1;
-  display: inline-flex; align-items: center; justify-content: center;
-  width: 24px; height: 24px; border-radius: 50%; pointer-events: none;
-  background: rgba(7, 18, 26, .74); color: #fff;
-  opacity: 0; transform: translateY(3px);
-  transition: opacity .2s var(--ease), transform .2s var(--ease);
-}
-.pub-thumb-zoom svg { width: 14px; height: 14px; }
+/* 悬停只用轻微放大 + 边框提亮暗示可点开（不放角标，保持配图干净）；点击后由 main.js 打开灯箱 */
 .pub-thumb:hover img, .pub-thumb:focus-visible img { transform: scale(1.04); }
-.pub-thumb:hover::after, .pub-thumb:focus-visible::after { opacity: 1; }
-.pub-thumb:hover .pub-thumb-zoom, .pub-thumb:focus-visible .pub-thumb-zoom { opacity: 1; transform: none; }
-@media (hover: none) {
-  .pub-thumb-zoom { opacity: 1; transform: none; }
-}
+.pub-thumb:hover, .pub-thumb:focus-visible { border-color: var(--line-strong); box-shadow: var(--shadow-sm); }
 .pub-expand { margin: 1rem 0 .4rem; }
 .pub-expand-btn {
   display: inline-flex; align-items: center; gap: 6px; list-style: none;
