@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:38:36Z",
+  "generated_at": "2026-12-16T06:40:55Z",
   "orcid": "0009-0003-6832-3957",
   "total": 58,
   "articles": 58,
@@ -3967,7 +3967,6 @@
       "author_position": 1,
       "auto_role": "first",
       "role": "first",
-      "image": "images/pubs/10-1016-j-rse-2026-115311.jpg",
       "selected": true,
       "selected_order": 1
     },
@@ -3999,7 +3998,6 @@
       "author_position": 1,
       "auto_role": "first",
       "role": "first",
-      "image": "images/pubs/10-1016-j-eiar-2025-107895.jpg",
       "selected": true,
       "selected_order": 2
     },
@@ -4035,6 +4033,7 @@
       "author_position": 1,
       "auto_role": "first",
       "role": "first",
+      "image": "images/pubs/10-1016-j-scs-2024-105916.jpg",
       "selected": true,
       "selected_order": 3
     },
@@ -4066,6 +4065,7 @@
       "author_position": 1,
       "auto_role": "first",
       "role": "first",
+      "image": "images/pubs/10-1016-j-scs-2025-106402.jpg",
       "selected": true,
       "selected_order": 4
     },
