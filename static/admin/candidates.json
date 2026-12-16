@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:13:27Z",
+  "generated_at": "2026-12-16T03:40:36Z",
   "total": 58,
   "items": [
     {
@@ -584,8 +584,8 @@
       ],
       "journal": "Sustainability",
       "year": 2024,
-      "role": "corresponding",
-      "auto_role": "corresponding",
+      "role": "coauthor",
+      "auto_role": "coauthor",
       "author_position": 3,
       "citations": 13,
       "url": "https://doi.org/10.3390/su16093741"
