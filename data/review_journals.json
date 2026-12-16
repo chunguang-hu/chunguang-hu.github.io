@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:22:31Z",
+  "generated_at": "2026-12-16T07:33:15Z",
   "available": true,
   "total_reviews": 316,
   "journal_count": 63,
@@ -1037,7 +1037,15 @@
     "0360-1323",
     "0959-6526",
     "2212-0955",
-    "1569-8432"
+    "1569-8432",
+    "1574-9541",
+    "0965-8564",
+    "1943-7226",
+    "1947-5713",
+    "0169-2046",
+    "0264-2751",
+    "0924-2716",
+    "2666-6839"
   ],
   "featured_items": [
     {
@@ -1138,6 +1146,135 @@
       "resolved": true,
       "initials": "IJA",
       "share": 5
+    },
+    {
+      "issn": "1574-9541",
+      "name": "Ecological Informatics",
+      "publisher": "Elsevier, Inc.",
+      "reviews": 12,
+      "first_year": 2025,
+      "last_year": 2026,
+      "years": [
+        2025,
+        2026
+      ],
+      "url": "",
+      "resolved_by": "Crossref",
+      "resolved": true,
+      "initials": "ECI",
+      "share": 19
+    },
+    {
+      "issn": "0965-8564",
+      "name": "Transportation Research Part A Policy and Practice",
+      "publisher": "Elsevier, Inc.",
+      "reviews": 2,
+      "first_year": 2026,
+      "last_year": 2026,
+      "years": [
+        2026
+      ],
+      "url": "",
+      "resolved_by": "Crossref",
+      "resolved": true,
+      "initials": "TRP",
+      "share": 3
+    },
+    {
+      "issn": "1943-7226",
+      "name": "GIScience & Remote Sensing",
+      "publisher": "",
+      "reviews": 2,
+      "first_year": 2026,
+      "last_year": 2026,
+      "years": [
+        2026
+      ],
+      "url": "",
+      "resolved_by": "Crossref",
+      "resolved": true,
+      "initials": "GRS",
+      "share": 3
+    },
+    {
+      "issn": "1947-5713",
+      "name": "Geomatics Natural Hazards and Risk",
+      "publisher": "",
+      "reviews": 2,
+      "first_year": 2025,
+      "last_year": 2025,
+      "years": [
+        2025
+      ],
+      "url": "",
+      "resolved_by": "Crossref",
+      "resolved": true,
+      "initials": "GNH",
+      "share": 3
+    },
+    {
+      "issn": "0169-2046",
+      "name": "Landscape and Urban Planning",
+      "publisher": "Elsevier, Inc.",
+      "reviews": 1,
+      "first_year": 2026,
+      "last_year": 2026,
+      "years": [
+        2026
+      ],
+      "url": "",
+      "resolved_by": "Crossref",
+      "resolved": true,
+      "initials": "LUP",
+      "share": 2
+    },
+    {
+      "issn": "0264-2751",
+      "name": "Cities",
+      "publisher": "Elsevier, Inc.",
+      "reviews": 1,
+      "first_year": 2026,
+      "last_year": 2026,
+      "years": [
+        2026
+      ],
+      "url": "",
+      "resolved_by": "Crossref",
+      "resolved": true,
+      "initials": "C",
+      "share": 2
+    },
+    {
+      "issn": "0924-2716",
+      "name": "ISPRS Journal of Photogrammetry and Remote Sensing",
+      "publisher": "Elsevier, Inc.",
+      "reviews": 1,
+      "first_year": 2026,
+      "last_year": 2026,
+      "years": [
+        2026
+      ],
+      "url": "",
+      "resolved_by": "Crossref",
+      "resolved": true,
+      "initials": "IJP",
+      "share": 2
+    },
+    {
+      "issn": "2666-6839",
+      "name": "Geography and Sustainability",
+      "publisher": "Elsevier, Inc.",
+      "reviews": 1,
+      "first_year": 2026,
+      "last_year": 2026,
+      "years": [
+        2026
+      ],
+      "url": "",
+      "resolved_by": "Crossref",
+      "resolved": true,
+      "initials": "GS",
+      "share": 2
     }
   ],
   "source": "ORCID 公共 API（peer-review 记录）+ Crossref / OpenAlex 期刊名解析",
