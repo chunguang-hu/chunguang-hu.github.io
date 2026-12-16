@@ -20,17 +20,18 @@
   ],
   "selected_items": [
     {
-      "doi": "10.1016/j.landurbplan.2026.105725",
       "title": "Unveiling urban heat exposure risk networks: a network analysis approach for mitigating thermal discomfort",
       "authors": [
         "Chunguang Hu",
         "Hui Zeng"
       ],
-      "journal": "Landscape and Urban Planning",
-      "year": 2026,
       "role": "first",
+      "journal": "Landscape and Urban Planning",
+      "doi": "10.1016/j.landurbplan.2026.105725",
+      "url": "https://doi.org/10.1016/j.landurbplan.2026.105725",
+      "year": 2026,
       "citations": 14,
-      "url": "https://doi.org/10.1016/j.landurbplan.2026.105725"
+      "image": "images/pubs/10-1016-j-landurbplan-2026-105725.jpg"
     },
     {
       "doi": "10.1016/j.rse.2026.115311",
@@ -279,7 +280,8 @@
     "武汉城市圈城镇化与生态系统健康耦合协调的空间特征与优化策略研究": "first",
     "武汉市土地利用演化仿真模拟及优化策略研究": "first",
     "10.3390/land14010153": "coauthor",
-    "武汉市绿地系统格局对城市热岛效应的影响": "first"
+    "武汉市绿地系统格局对城市热岛效应的影响": "first",
+    "10.1016/j.landurbplan.2026.105725": "first"
   },
   "home_review_journals": [
     "2210-6707",
