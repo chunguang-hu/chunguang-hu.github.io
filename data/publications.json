@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:10:59Z",
+  "generated_at": "2026-12-16T03:12:13Z",
   "orcid": "0009-0003-6832-3957",
   "total": 58,
   "articles": 58,
@@ -4127,6 +4127,37 @@
       "role": "corresponding",
       "selected": true,
       "selected_order": 13
+    },
+    {
+      "id": "4c876d09685b1a9f",
+      "doi": "10.1007/s11769-023-1397-2",
+      "title": "Multi-Scenario Simulation of the Impact of Land Use Change on the Ecosystem Service Value in the Suzhou-Wuxi-Changzhou Metropolitan Area, China",
+      "title_zh": "",
+      "authors": [
+        "Bin Wang",
+        "Chunguang Hu",
+        "Yushuo Zhang"
+      ],
+      "year": 2023,
+      "journal": "Chinese Geographical Science",
+      "type": "journal-article",
+      "type_label": "期刊论文",
+      "kind": "article",
+      "url": "https://doi.org/10.1007/s11769-023-1397-2",
+      "doi_url": "https://doi.org/10.1007/s11769-023-1397-2",
+      "pdf_url": "",
+      "citations": 29,
+      "citations_source": "OpenAlex",
+      "featured": false,
+      "hidden": false,
+      "note": "",
+      "tags": [],
+      "source": "ORCID",
+      "author_position": 2,
+      "auto_role": "corresponding",
+      "role": "corresponding",
+      "selected": true,
+      "selected_order": 14
     }
   ],
   "selected_ids": [
@@ -4143,9 +4174,10 @@
     "291624d26982ba80",
     "2f673805536e24b8",
     "04883cb9e6180fab",
-    "ea08854281c3647b"
+    "ea08854281c3647b",
+    "4c876d09685b1a9f"
   ],
-  "selected_count": 14,
+  "selected_count": 15,
   "role_counts": {
     "first": 18,
     "corresponding": 11,
