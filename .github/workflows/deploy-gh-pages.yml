@@ -23,7 +23,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -58,6 +58,41 @@ jobs:
       - name: 配置 Pages
         id: pages
         uses: actions/configure-pages@v5
+
+      # 后台（/admin/）只提交 data/overrides.json 与 data/site.json。
+      # 首页、论文页、CV 真正读取的是由 build_data 从这些配置 + ORCID/OpenAlex 缓存
+      # 合并生成的 data/publications.json 等文件，因此每次部署前必须重新生成，
+      # 否则后台修改不会生效。脚本仅用标准库、无网络请求。
+      - name: 设置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 按后台配置重新生成数据与 CV
+        run: |
+          python -m scripts.build_data
+          python -m scripts.generate_cv
+
+      - name: 将生成结果写回仓库
+        run: |
+          python -m scripts.stage_generated
+          git config user.name  "academic-content-bot"
+          git config user.email "academic-content-bot@users.noreply.github.com"
+          git add data/ static/downloads/ static/admin/
+          if git diff --cached --quiet; then
+            echo "生成结果与仓库一致，无需提交"
+            exit 0
+          fi
+          git commit -m "chore(content): 按后台配置重新生成数据与 CV [skip ci]"
+          for i in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push; then
+              echo "已写回生成结果"
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep 3
+          done
+          echo "::warning::写回生成结果失败（可能有并发提交），本次部署仍使用最新生成结果"
 
       - name: 构建站点
         env:

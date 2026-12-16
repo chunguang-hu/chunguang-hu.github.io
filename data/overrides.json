@@ -17,13 +17,6 @@
     "10.1016/j.envpol.2026.127674",
     "10.1186/s13717-026-00724-2"
   ],
-  "corresponding": [
-    "10.3390/land14010153",
-    "10.3390/su16093741"
-  ],
-  "items": {},
-  "extra_items": [],
-  "notes": "items / selected_items 按 DOI（小写）或标题作为 key。selected_items 为后台维护的代表作完整清单（顺序即展示顺序），未设置时回退到 selected（DOI 列表）+ 自动影响力补足；corresponding 为通讯作者论文的 DOI 或标题（ORCID/OpenAlex 不提供通讯作者字段，按作者列表末位保守认定，如与实际不符请删除对应项）；items 可用字段: title_zh, authors, featured, hidden, role, pdf_url, note, tags, year, journal。后台 /admin/ 可直接维护 selected_items 与 site.json 的 news，无需修改代码。",
   "selected_items": [
     {
       "doi": "10.1016/j.landurbplan.2026.105725",
@@ -240,5 +233,26 @@
       "year": 2026,
       "citations": 3
     }
-  ]
+  ],
+  "corresponding": [
+    "10.3390/land14010153",
+    "10.3390/su16093741",
+    "10.1016/j.scs.2025.106357",
+    "10.1080/17538947.2026.2616889",
+    "10.1080/13504509.2026.2698121",
+    "10.1016/j.envpol.2026.127674",
+    "10.1186/s13717-026-00724-2"
+  ],
+  "role_overrides": {
+    "10.3390/land14010153": "corresponding",
+    "10.3390/su16093741": "corresponding",
+    "10.1016/j.scs.2025.106357": "corresponding",
+    "10.1080/17538947.2026.2616889": "corresponding",
+    "10.1080/13504509.2026.2698121": "corresponding",
+    "10.1016/j.envpol.2026.127674": "corresponding",
+    "10.1186/s13717-026-00724-2": "corresponding"
+  },
+  "items": {},
+  "extra_items": [],
+  "notes": "按 DOI（小写）或标题作为 key。role_overrides 是后台「全部成果与角色」维护的本人角色覆盖（first / corresponding / both / coauthor），对首页、论文页、CV、PDF 全站生效；selected_items 为后台维护的代表作完整清单（顺序即展示顺序）；items 可用字段: title_zh, authors, featured, hidden, role, pdf_url, note, tags, year, journal。后台 /admin/ 可直接维护代表作、角色与 site.json 的 news，无需修改代码。"
 }

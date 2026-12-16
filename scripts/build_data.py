@@ -33,9 +33,10 @@ OVERRIDES_TEMPLATE = {
     "selected": [],
     "selected_items": [],
     "corresponding": [],
+    "role_overrides": {},
     "items": {},
     "extra_items": [],
-    "notes": "按 DOI（小写）或标题作为 key。可用字段: title_zh, authors, featured, hidden, role, pdf_url, note, tags, year, journal",
+    "notes": "按 DOI（小写）或标题作为 key。role_overrides 是后台「全部成果与角色」维护的本人角色覆盖（first / corresponding / both / coauthor），对首页、论文页、CV、PDF 全站生效；selected_items 为后台维护的代表作完整清单（顺序即展示顺序），未设置时回退到 selected（DOI 列表）+ 自动影响力补足；items 可用字段: title_zh, authors, featured, hidden, role, pdf_url, note, tags, year, journal。后台 /admin/ 可直接维护代表作、角色与 site.json 的 news，无需修改代码。",
 }
 
 # 代表性成果的影响力权重：期刊层级为主，辅以单篇被引与年份近度。
@@ -219,6 +220,8 @@ def write_candidates(items: list[dict]) -> None:
             "journal": it.get("journal") or "",
             "year": it.get("year"),
             "role": it.get("role") or "coauthor",
+            "auto_role": it.get("auto_role") or it.get("role") or "coauthor",
+            "author_position": it.get("author_position") or 0,
             "citations": it.get("citations"),
             "url": it.get("doi_url") or it.get("url") or "",
         })
@@ -243,7 +246,20 @@ def main() -> int:
     selected_order = [norm_doi(x) or norm_title(x) for x in (ov.get("selected") or [])]
     corr_keys = set(norm_doi(x) or norm_title(x) for x in (ov.get("corresponding") or []))
     corr_keys.update(norm_doi(x) or norm_title(x) for x in (openalex.get("corresponding_dois") or []))
+    # 后台「全部成果与角色」维护的显式角色（优先级最高，统一作用于全站）
+    role_overrides: dict[str, str] = {}
+    for k, v in (ov.get("role_overrides") or {}).items():
+        if v in ("first", "corresponding", "both", "coauthor"):
+            kk = norm_doi(k) or norm_title(k)
+            if kk:
+                role_overrides[kk] = v
     per_doi = openalex.get("per_doi_citations") or {}
+
+    def _role_override(it: dict) -> str | None:
+        for k in (norm_doi(it.get("doi")), norm_title(it.get("title"))):
+            if k and k in role_overrides:
+                return role_overrides[k]
+        return None
 
     # Scholar 导入：按 DOI，其次按标题归一匹配
     sch_by_doi = {i["doi"]: i for i in scholar.get("items", []) if i.get("doi")}
@@ -309,23 +325,27 @@ def main() -> int:
     # 如需展示某条，可在 overrides.items 里把它的 kind 覆盖为 "article"。
     visible = [i for i in items if not i.get("hidden") and i.get("kind") == "article"]
 
-    # 作者角色：本人归一化精确匹配 + ORCID 作者顺序 + 人工通讯作者认定。
-    # role = first / corresponding / both / coauthor，供首页、论文页、CV 与 PDF 复用。
+    # 作者角色：统一按优先级判定，供首页、论文页、CV 与 PDF 复用。
+    # 1) overrides.role_overrides（后台「全部成果与角色」显式指定）
+    # 2) overrides.items[key].role（旧的人工条目录入）、extra_items 自带 role
+    # 3) 自动：作者位次第一 + overrides.corresponding / OpenAlex 通讯标记 → first / corresponding / both
+    # 4) 其余为 coauthor
     for it in visible:
         authors = it.get("authors") or []
         idx = _self_index(authors)
+        it["author_position"] = (idx + 1) if idx is not None else 0
         key = norm_doi(it.get("doi")) or norm_title(it.get("title"))
-        manual = it.get("role")
-        if manual in ("first", "corresponding", "both", "coauthor"):
-            it["role"] = manual
-            continue
+        manual = _role_override(it)
+        if manual is None and it.get("role") in ("first", "corresponding", "both", "coauthor"):
+            manual = it["role"]
         is_first = idx == 0
         is_corr = key in corr_keys
-        it["role"] = ("both" if is_first and is_corr
-                      else "first" if is_first
-                      else "corresponding" if is_corr
-                      else "coauthor")
-        it["author_position"] = (idx + 1) if idx is not None else 0
+        auto = ("both" if is_first and is_corr
+                else "first" if is_first
+                else "corresponding" if is_corr
+                else "coauthor")
+        it["auto_role"] = auto
+        it["role"] = manual if manual is not None else auto
 
     # 代表性成果：先按 overrides.selected 的人工顺序取，再用影响力评分从
     # 第一/通讯作者论文中补足。年份倒序只用于「最新发表」标签，不再决定首页置顶内容。
@@ -339,18 +359,26 @@ def main() -> int:
         # 已在 ORCID 成果库中的条目继承自动同步字段；纯自定义条目补进全量清单。
         for idx, m in enumerate(manual):
             key = norm_doi(m.get("doi")) or norm_title(m.get("title"))
-            base = dict(by_key.get(key) or {})
+            lib = by_key.get(key)
+            base = dict(lib) if lib else {}
             for k, v in m.items():
-                if v is not None and v != "":
-                    base[k] = v
+                if v is None or v == "":
+                    continue
+                # 成果库已有条目：角色以统一判定结果为准，避免两处设置不一致
+                if lib and k == "role":
+                    continue
+                base[k] = v
+            if lib:
+                base["role"] = lib.get("role") or "coauthor"
             base.setdefault("id", stable_id(key))
             base.setdefault("kind", "article")
             base.setdefault("type_label", "期刊论文")
-            base.setdefault("role", "first")
             base.setdefault("authors", [])
+            if not lib:
+                base.setdefault("role", "first")
             base["selected"] = True
             base["selected_order"] = idx
-            if key not in by_key:
+            if not lib:
                 visible.append(base)
                 by_key[key] = base
             selected.append(base)

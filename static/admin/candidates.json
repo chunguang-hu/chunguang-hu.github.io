@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:16:14Z",
+  "generated_at": "2026-12-16T02:59:17Z",
   "total": 58,
   "items": [
     {
@@ -22,6 +22,8 @@
       "journal": "Land Use Policy",
       "year": 2027,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 10,
       "citations": null,
       "url": "https://doi.org/10.1016/j.landusepol.2026.108409"
     },
@@ -37,6 +39,8 @@
       "journal": "Remote Sensing of Environment",
       "year": 2026,
       "role": "first",
+      "auto_role": "first",
+      "author_position": 1,
       "citations": 15,
       "url": "https://doi.org/10.1016/j.rse.2026.115311"
     },
@@ -64,6 +68,8 @@
       "journal": "Environmental Science & Technology",
       "year": 2026,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 10,
       "citations": 0,
       "url": "https://doi.org/10.1021/acs.est.6c09652"
     },
@@ -83,6 +89,8 @@
       "journal": "Frontiers in Environmental Science",
       "year": 2026,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 3,
       "citations": 0,
       "url": "https://doi.org/10.3389/fenvs.2026.1938446"
     },
@@ -102,6 +110,8 @@
       "journal": "Environmental Impact Assessment Review",
       "year": 2026,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 6,
       "citations": 30,
       "url": "https://doi.org/10.1016/j.eiar.2026.108401"
     },
@@ -120,6 +130,8 @@
       "journal": "Advances in Space Research",
       "year": 2026,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 3,
       "citations": null,
       "url": "https://doi.org/10.1016/j.asr.2025.09.061"
     },
@@ -135,7 +147,9 @@
       ],
       "journal": "Ecological Processes",
       "year": 2026,
-      "role": "coauthor",
+      "role": "corresponding",
+      "auto_role": "corresponding",
+      "author_position": 2,
       "citations": 3,
       "url": "https://doi.org/10.1186/s13717-026-00724-2"
     },
@@ -156,6 +170,8 @@
       "journal": "Environment, Development and Sustainability",
       "year": 2026,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 7,
       "citations": null,
       "url": "https://doi.org/10.1007/s10668-026-07320-6"
     },
@@ -173,6 +189,8 @@
       "journal": "Advances in Space Research",
       "year": 2026,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 3,
       "citations": 2,
       "url": "https://doi.org/10.1016/j.asr.2026.08.039"
     },
@@ -189,6 +207,8 @@
       "journal": "Building and Environment",
       "year": 2026,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 3,
       "citations": null,
       "url": "https://doi.org/10.1016/j.buildenv.2025.114126"
     },
@@ -204,7 +224,9 @@
       ],
       "journal": "International Journal of Digital Earth",
       "year": 2026,
-      "role": "coauthor",
+      "role": "corresponding",
+      "auto_role": "corresponding",
+      "author_position": 2,
       "citations": 15,
       "url": "https://doi.org/10.1080/17538947.2026.2616889"
     },
@@ -223,6 +245,8 @@
       "journal": "Urban Climate",
       "year": 2026,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 5,
       "citations": null,
       "url": "https://doi.org/10.1016/j.uclim.2026.102928"
     },
@@ -246,6 +270,8 @@
       "journal": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
       "year": 2026,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 6,
       "citations": 0,
       "url": "https://doi.org/10.1109/jstars.2026.3739890"
     },
@@ -263,7 +289,9 @@
       ],
       "journal": "International Journal of Sustainable Development &  World Ecology",
       "year": 2026,
-      "role": "coauthor",
+      "role": "corresponding",
+      "auto_role": "corresponding",
+      "author_position": 2,
       "citations": 1,
       "url": "https://doi.org/10.1080/13504509.2026.2698121"
     },
@@ -278,6 +306,8 @@
       "journal": "Cities",
       "year": 2026,
       "role": "first",
+      "auto_role": "first",
+      "author_position": 1,
       "citations": null,
       "url": "https://doi.org/10.1016/j.cities.2026.107727"
     },
@@ -298,6 +328,8 @@
       "journal": "Energy and Buildings",
       "year": 2026,
       "role": "first",
+      "auto_role": "first",
+      "author_position": 1,
       "citations": 0,
       "url": "https://doi.org/10.1016/j.enbuild.2026.118156"
     },
@@ -314,7 +346,9 @@
       ],
       "journal": "Environmental Pollution",
       "year": 2026,
-      "role": "coauthor",
+      "role": "corresponding",
+      "auto_role": "corresponding",
+      "author_position": 3,
       "citations": 4,
       "url": "https://doi.org/10.1016/j.envpol.2026.127674"
     },
@@ -330,6 +364,8 @@
       "journal": "Urban Forestry & Urban Greening",
       "year": 2026,
       "role": "first",
+      "auto_role": "first",
+      "author_position": 1,
       "citations": 2,
       "url": "https://doi.org/10.1016/j.ufug.2026.129413"
     },
@@ -346,6 +382,8 @@
       "journal": "Atmospheric Pollution Research",
       "year": 2026,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 2,
       "citations": 1,
       "url": "https://doi.org/10.1016/j.apr.2025.102880"
     },
@@ -360,6 +398,8 @@
       "journal": "Landscape and Urban Planning",
       "year": 2026,
       "role": "first",
+      "auto_role": "first",
+      "author_position": 1,
       "citations": 14,
       "url": "https://doi.org/10.1016/j.landurbplan.2026.105725"
     },
@@ -374,6 +414,8 @@
       "journal": "Environmental Impact Assessment Review",
       "year": 2025,
       "role": "first",
+      "auto_role": "first",
+      "author_position": 1,
       "citations": 62,
       "url": "https://doi.org/10.1016/j.eiar.2025.107895"
     },
@@ -394,6 +436,8 @@
       "journal": "Sustainable Cities and Society",
       "year": 2025,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 5,
       "citations": 16,
       "url": "https://doi.org/10.1016/j.scs.2025.106865"
     },
@@ -411,6 +455,8 @@
       "journal": "Sustainability",
       "year": 2025,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 4,
       "citations": 35,
       "url": "https://doi.org/10.3390/su17031085"
     },
@@ -429,7 +475,9 @@
       ],
       "journal": "Sustainable Cities and Society",
       "year": 2025,
-      "role": "coauthor",
+      "role": "corresponding",
+      "auto_role": "corresponding",
+      "author_position": 2,
       "citations": 56,
       "url": "https://doi.org/10.1016/j.scs.2025.106357"
     },
@@ -447,6 +495,8 @@
       "journal": "Land",
       "year": 2025,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 4,
       "citations": 43,
       "url": "https://doi.org/10.3390/land14030598"
     },
@@ -463,6 +513,8 @@
       "journal": "Land",
       "year": 2025,
       "role": "corresponding",
+      "auto_role": "corresponding",
+      "author_position": 4,
       "citations": 5,
       "url": "https://doi.org/10.3390/land14010153"
     },
@@ -477,6 +529,8 @@
       "journal": "Sustainable Cities and Society",
       "year": 2025,
       "role": "first",
+      "auto_role": "first",
+      "author_position": 1,
       "citations": 43,
       "url": "https://doi.org/10.1016/j.scs.2025.106402"
     },
@@ -492,6 +546,8 @@
       "journal": "Proceedings of International Geoscience and Remote Sensing Symposium (IGARSS)",
       "year": 2025,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 2,
       "citations": 1,
       "url": "https://doi.org/10.1109/igarss55030.2025.11243605"
     },
@@ -512,6 +568,8 @@
       "journal": "Energy and Buildings",
       "year": 2025,
       "role": "first",
+      "auto_role": "first",
+      "author_position": 1,
       "citations": 36,
       "url": "https://doi.org/10.1016/j.enbuild.2025.116220"
     },
@@ -527,6 +585,8 @@
       "journal": "Sustainability",
       "year": 2024,
       "role": "corresponding",
+      "auto_role": "corresponding",
+      "author_position": 3,
       "citations": 13,
       "url": "https://doi.org/10.3390/su16093741"
     },
@@ -546,6 +606,8 @@
       "journal": "Applied Sciences",
       "year": 2024,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 6,
       "citations": 7,
       "url": "https://doi.org/10.3390/app14198873"
     },
@@ -561,6 +623,8 @@
       "journal": "Sustainability",
       "year": 2024,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 2,
       "citations": 8,
       "url": "https://doi.org/10.3390/su16187952"
     },
@@ -582,6 +646,8 @@
       "journal": "Atmosphere",
       "year": 2024,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 4,
       "citations": 124,
       "url": "https://doi.org/10.3390/atmos15111375"
     },
@@ -601,6 +667,8 @@
       "journal": "Land",
       "year": 2024,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 3,
       "citations": 58,
       "url": "https://doi.org/10.3390/land13111909"
     },
@@ -619,6 +687,8 @@
       "journal": "Sustainable Cities and Society",
       "year": 2024,
       "role": "first",
+      "auto_role": "first",
+      "author_position": 1,
       "citations": 100,
       "url": "https://doi.org/10.1016/j.scs.2024.105916"
     },
@@ -636,6 +706,8 @@
       "journal": "美丽中国，共建共治共享——2024中国城市规划年会论文集（19山地城乡规划）",
       "year": 2024,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 0,
       "citations": null,
       "url": ""
     },
@@ -651,6 +723,8 @@
       "journal": "美丽中国，共建共治共享——2024中国城市规划年会论文集（09城市生态规划）",
       "year": 2024,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 0,
       "citations": null,
       "url": ""
     },
@@ -666,6 +740,8 @@
       "journal": "美丽中国，共建共治共享——2024中国城市规划年会论文集（09城市生态规划）",
       "year": 2024,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 0,
       "citations": null,
       "url": ""
     },
@@ -681,6 +757,8 @@
       "journal": "Frontiers in Earth Science",
       "year": 2023,
       "role": "first",
+      "auto_role": "first",
+      "author_position": 1,
       "citations": 30,
       "url": "https://doi.org/10.3389/feart.2023.1226795"
     },
@@ -696,6 +774,8 @@
       "journal": "Chinese Geographical Science",
       "year": 2023,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 2,
       "citations": 29,
       "url": "https://doi.org/10.1007/s11769-023-1397-2"
     },
@@ -710,6 +790,8 @@
       "journal": "人民城市，规划赋能——2023中国城市规划年会论文集（05城市规划新技术应用）",
       "year": 2023,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 0,
       "citations": null,
       "url": ""
     },
@@ -724,6 +806,8 @@
       "journal": "人民城市，规划赋能——2022中国城市规划年会论文集（08城市生态规划）",
       "year": 2023,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 0,
       "citations": null,
       "url": ""
     },
@@ -739,6 +823,8 @@
       "journal": "人民城市，规划赋能——2023中国城市规划年会论文集（05城市规划新技术应用）",
       "year": 2023,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 0,
       "citations": null,
       "url": ""
     },
@@ -753,6 +839,8 @@
       "journal": "人民城市，规划赋能——2023中国城市规划年会论文集（08城市生态规划）",
       "year": 2023,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 0,
       "citations": null,
       "url": ""
     },
@@ -770,6 +858,8 @@
       "journal": "Land",
       "year": 2022,
       "role": "first",
+      "auto_role": "first",
+      "author_position": 1,
       "citations": 129,
       "url": "https://doi.org/10.3390/land11020213"
     },
@@ -786,6 +876,8 @@
       "journal": "International Journal of Environmental Research and Public Health",
       "year": 2022,
       "role": "first",
+      "auto_role": "first",
+      "author_position": 1,
       "citations": 34,
       "url": "https://doi.org/10.3390/ijerph192316184"
     },
@@ -801,6 +893,8 @@
       "journal": "International Journal of Environmental Research and Public Health",
       "year": 2022,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 2,
       "citations": 19,
       "url": "https://doi.org/10.3390/ijerph192316136"
     },
@@ -818,6 +912,8 @@
       "journal": "Frontiers in Environmental Science",
       "year": 2022,
       "role": "first",
+      "auto_role": "first",
+      "author_position": 1,
       "citations": 29,
       "url": "https://doi.org/10.3389/fenvs.2022.927818"
     },
@@ -832,6 +928,8 @@
       "journal": "Remote Sensing",
       "year": 2022,
       "role": "first",
+      "auto_role": "first",
+      "author_position": 1,
       "citations": 34,
       "url": "https://doi.org/10.3390/rs14236036"
     },
@@ -849,6 +947,8 @@
       "journal": "Remote Sensing",
       "year": 2022,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 3,
       "citations": 44,
       "url": "https://doi.org/10.3390/rs14051292"
     },
@@ -868,6 +968,8 @@
       "journal": "Land",
       "year": 2022,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 6,
       "citations": 8,
       "url": "https://doi.org/10.3390/land11101835"
     },
@@ -885,6 +987,8 @@
       "journal": "规划师",
       "year": 2022,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 0,
       "citations": null,
       "url": ""
     },
@@ -901,6 +1005,8 @@
       "journal": "规划师",
       "year": 2022,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 0,
       "citations": null,
       "url": ""
     },
@@ -917,6 +1023,8 @@
       "journal": "规划师",
       "year": 2022,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 0,
       "citations": null,
       "url": ""
     },
@@ -934,6 +1042,8 @@
       "journal": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
       "year": 2021,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 2,
       "citations": 41,
       "url": "https://doi.org/10.1109/jstars.2021.3105586"
     },
@@ -949,6 +1059,8 @@
       "journal": "城市问题",
       "year": 2020,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 0,
       "citations": null,
       "url": "https://doi.org/10.13239/j.bjsshkxy.cswt.200703"
     },
@@ -968,6 +1080,8 @@
       "journal": "资源与产业",
       "year": 2019,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 0,
       "citations": null,
       "url": "https://doi.org/10.13776/j.cnki.resourcesindustries.20191206.005"
     },
@@ -983,6 +1097,8 @@
       "journal": "江苏师范大学学报(自然科学版)",
       "year": 2019,
       "role": "coauthor",
+      "auto_role": "coauthor",
+      "author_position": 0,
       "citations": null,
       "url": ""
     }

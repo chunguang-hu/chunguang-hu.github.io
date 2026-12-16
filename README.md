@@ -233,7 +233,7 @@ academic-site/
 | 修正或隐藏某个审稿期刊的显示名 | `data/review_journals_override.json` |
 | 设置代表性成果（顺序 = 展示顺序） | `data/overrides.json` 的 `selected_items`（后台自动维护）；`selected`（DOI 列表）为兼容回退 |
 | 隐藏征稿类条目 | `data/overrides.json` 的 `hidden` |
-| 标注通讯作者论文 | `data/overrides.json` 的 `corresponding`（按 DOI 或标题） |
+| 标注第一 / 通讯作者（全站统一生效） | `data/overrides.json` 的 `role_overrides`（后台「全部成果与角色」自动维护）；`corresponding` 为兼容派生列表 |
 | 给论文加中文标题、PDF、标签、备注 | `data/overrides.json` 的 `items`（按 DOI 索引） |
 | 补充 ORCID 未收录的成果 | `data/overrides.json` 的 `extra_items` |
 | 填 Google Scholar 官方引用数 | `data/scholar_manual.json` |
@@ -261,12 +261,19 @@ GitHub 本身就是本站的托管方与权限边界，直接用它做身份与�
 | 后台操作 | 落到仓库的数据 |
 |---|---|
 | 挑选 / 添加 / 编辑 / 删除 / 调整顺序代表作 | `data/overrides.json` 的 `selected_items`（完整条目数组，顺序即展示顺序）与 `selected`（DOI 回退列表） |
+| **逐篇指定全部成果的本人角色（第一作者 / 通讯作者 / 一作兼通讯 / 合作作者 / 自动）** | `data/overrides.json` 的 `role_overrides`（`corresponding` 由它派生，兼容旧读取方） |
 | 发布 / 编辑 / 删除 / 排序动态 News | `data/site.json` 的 `news`（`date` / `text` / `text_en`） |
-| 候选成果库 | `static/admin/candidates.json`，由 `scripts/build_data.py` 每次同步自动生成 |
+| 候选成果库 / 生成数据 | `static/admin/candidates.json` 等由 `scripts/build_data.py` 自动生成；后台**不直接改**这些文件 |
 
-点「保存并发布」后，后台用 Contents API 提交到 `main`；push 命中 `deploy-gh-pages.yml` 的
-`paths: data/**`，GitHub Actions 约 1–2 分钟重建并发布，首页、论文页、CV 页面与下载文件同步更新。
-所有修改都有 GitHub commit 记录，可随时回滚。
+**发布链路（关键）**：后台只提交 `data/overrides.json` 与 `data/site.json`。命中 `deploy-gh-pages.yml` 后，
+工作流会先安装 Python 并运行 `python -m scripts.build_data` 与 `python -m scripts.generate_cv`，把人工配置
+合并进 `data/publications.json`（首页 / 论文页 / CV / BibTeX 实际读取的文件）、角色角标、候选库与 CV PDF，
+再把有实际变化的生成文件写回仓库（仅时间戳变化会被 `scripts/stage_generated.py` 忽略），最后用 `hugo` 构建部署。
+因此约 **2–3 分钟**后全站（含下载的 CV PDF）同步更新；若浏览器仍见旧内容请强制刷新。
+
+**通讯作者说明**：ORCID 不提供通讯作者字段，OpenAlex 的 `is_corresponding` 覆盖也不完整，因此后台
+「全部成果与角色」标签页以 ORCID 作者位次自动判定第一作者，通讯作者由你逐篇指定（`role_overrides`）。
+旧版 `corresponding` 里预填的两篇（Land 2025、Sustainability 2024）曾按末位作者保守猜测，请核实后保留或改回「自动」。
 
 **权限控制**：GitHub 账号身份 + 仓库写权限（fine-grained token 限定单仓库）+ 后台登录名校验
 （仅站点所有者账号可进入）+ commit 审计。没有独立的后台账号/密码，也没有前端可绕过的鉴权逻辑。
@@ -282,14 +289,14 @@ GitHub 本身就是本站的托管方与权限边界，直接用它做身份与�
 - 审稿期刊：ORCID peer-review 按 ISSN 聚合，首页标签云 + 学术服务页完整排行；无数据时整块自动隐藏
 - 视觉：主题配图（WebP）、内联矢量图标、衬线标题 + 无衬线正文、明暗双主题
 - 学术条目：作者（本人加粗）、期刊、DOI、全文/PDF、被引徽标、类型标签、精选标记
-- 代表作：首页「代表性成果」板块置顶 6 篇高影响力第一/通讯作者论文，并提供「代表作 / 最新发表」切换标签；
+- 代表作：首页「代表性成果」板块按后台维护的清单顺序置顶展示代表作，并提供「代表作 / 最新发表」切换标签；
   `First Author` / `Corresponding Author` 角色角标覆盖首页、论文页与 CV；论文页精选区与 CV/PDF 代表作区同步置顶
 - 交互：移动端汉堡菜单、成果关键词搜索、年份/类型筛选、回到顶部、滚动阴影
-- 后台：`/admin/` 用 GitHub 账号登录，可挑选/添加/编辑/删除/排序代表作与发布动态 News，保存即自动重建发布
+- 后台：`/admin/` 用 GitHub 账号登录，可挑选/添加/编辑/删除/排序代表作、逐篇维护全部成果的本人角色与发布动态 News，保存即自动重建发布
 - SEO：canonical、description、Open Graph、Twitter Card、`sitemap.xml`、`robots.txt`、
   `schema.org` Person / ProfilePage JSON-LD、Google Scholar 兼容的 `citation_*` 元信息
 - 响应式 / 可访问性：≤760px 单列、深色模式、跳转主内容链接、aria 标签、语义化标题
-- 下载：自动生成的 CV PDF（3 页）与全量 BibTeX；打印样式可直接另存为 PDF
+- 下载：自动生成的 CV PDF 与全量 BibTeX；打印样式可直接另存为 PDF
 
 ---
 

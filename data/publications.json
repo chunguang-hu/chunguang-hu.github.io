@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:16:14Z",
+  "generated_at": "2026-12-16T02:59:17Z",
   "orcid": "0009-0003-6832-3957",
   "total": 58,
   "articles": 58,
@@ -61,8 +61,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 10
+          "author_position": 10,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         }
       ]
     },
@@ -95,8 +96,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "first",
-          "author_position": 1
+          "author_position": 1,
+          "auto_role": "first",
+          "role": "first"
         },
         {
           "id": "7ce15db7038c4c95",
@@ -135,8 +137,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 10
+          "author_position": 10,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "aadeb9dbfdcea5b1",
@@ -167,8 +170,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 3
+          "author_position": 3,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "4524ccd457a54240",
@@ -199,8 +203,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 6
+          "author_position": 6,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "477b90b0657afc80",
@@ -230,8 +235,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 3
+          "author_position": 3,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "ea08854281c3647b",
@@ -259,8 +265,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 2
+          "author_position": 2,
+          "auto_role": "corresponding",
+          "role": "corresponding"
         },
         {
           "id": "4e4e1add18cf6bd7",
@@ -292,8 +299,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 7
+          "author_position": 7,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "76d8d86f3337718f",
@@ -322,8 +330,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 3
+          "author_position": 3,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "b9ab5833cf4861b1",
@@ -351,8 +360,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 3
+          "author_position": 3,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "291624d26982ba80",
@@ -380,8 +390,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 2
+          "author_position": 2,
+          "auto_role": "corresponding",
+          "role": "corresponding"
         },
         {
           "id": "a6cd4582896caec1",
@@ -411,8 +422,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 5
+          "author_position": 5,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "be33d1f8407573a7",
@@ -447,8 +459,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 6
+          "author_position": 6,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "2f673805536e24b8",
@@ -478,8 +491,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 2
+          "author_position": 2,
+          "auto_role": "corresponding",
+          "role": "corresponding"
         },
         {
           "id": "0bdc64a9f35e5180",
@@ -505,8 +519,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "first",
-          "author_position": 1
+          "author_position": 1,
+          "auto_role": "first",
+          "role": "first"
         },
         {
           "id": "97d5aa1b5c2ec9ed",
@@ -538,8 +553,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "first",
-          "author_position": 1
+          "author_position": 1,
+          "auto_role": "first",
+          "role": "first"
         },
         {
           "id": "04883cb9e6180fab",
@@ -568,8 +584,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 3
+          "author_position": 3,
+          "auto_role": "corresponding",
+          "role": "corresponding"
         },
         {
           "id": "e08e469c26856d07",
@@ -596,8 +613,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "first",
-          "author_position": 1
+          "author_position": 1,
+          "auto_role": "first",
+          "role": "first"
         },
         {
           "id": "0443c0bcbb1e6222",
@@ -625,8 +643,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 2
+          "author_position": 2,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "47647c031036de4f",
@@ -652,8 +671,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "first",
-          "author_position": 1
+          "author_position": 1,
+          "auto_role": "first",
+          "role": "first"
         }
       ]
     },
@@ -685,8 +705,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "first",
-          "author_position": 1
+          "author_position": 1,
+          "auto_role": "first",
+          "role": "first"
         },
         {
           "id": "280c505041e090cb",
@@ -718,8 +739,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 5
+          "author_position": 5,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "ce5f039bbf577bca",
@@ -748,8 +770,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 4
+          "author_position": 4,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "b2346d8826b0fa0d",
@@ -780,8 +803,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 2
+          "author_position": 2,
+          "auto_role": "corresponding",
+          "role": "corresponding"
         },
         {
           "id": "462f70c3b3b288dc",
@@ -810,8 +834,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 4
+          "author_position": 4,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "6e899bc4c9681069",
@@ -839,8 +864,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "corresponding",
-          "author_position": 4
+          "author_position": 4,
+          "auto_role": "corresponding",
+          "role": "corresponding"
         },
         {
           "id": "df4dc11018465257",
@@ -866,8 +892,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "first",
-          "author_position": 1
+          "author_position": 1,
+          "auto_role": "first",
+          "role": "first"
         },
         {
           "id": "7998699a2d73900c",
@@ -894,8 +921,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 2
+          "author_position": 2,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "fcc55bbeec9e28f8",
@@ -927,8 +955,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "first",
-          "author_position": 1
+          "author_position": 1,
+          "auto_role": "first",
+          "role": "first"
         }
       ]
     },
@@ -961,8 +990,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "corresponding",
-          "author_position": 3
+          "author_position": 3,
+          "auto_role": "corresponding",
+          "role": "corresponding"
         },
         {
           "id": "0f150aea60432364",
@@ -993,8 +1023,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 6
+          "author_position": 6,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "ec52df4e2cf33381",
@@ -1021,8 +1052,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 2
+          "author_position": 2,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "f91c65f7f61052c7",
@@ -1055,8 +1087,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 4
+          "author_position": 4,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "6bee39bd732cd387",
@@ -1087,8 +1120,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 3
+          "author_position": 3,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "bb1ec4238f33ffbc",
@@ -1118,8 +1152,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "first",
-          "author_position": 1
+          "author_position": 1,
+          "auto_role": "first",
+          "role": "first"
         },
         {
           "id": "2a2026d0d1de6ebf",
@@ -1148,8 +1183,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 0
+          "author_position": 0,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "d6a10f6cab2618b9",
@@ -1176,8 +1212,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 0
+          "author_position": 0,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "1c0cb16ec77849e9",
@@ -1204,8 +1241,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 0
+          "author_position": 0,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         }
       ]
     },
@@ -1238,8 +1276,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "first",
-          "author_position": 1
+          "author_position": 1,
+          "auto_role": "first",
+          "role": "first"
         },
         {
           "id": "4c876d09685b1a9f",
@@ -1266,8 +1305,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 2
+          "author_position": 2,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "454d787585e4f1a4",
@@ -1293,8 +1333,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 0
+          "author_position": 0,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "7f38118c84cede45",
@@ -1320,8 +1361,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 0
+          "author_position": 0,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "224df2c9faeea016",
@@ -1348,8 +1390,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 0
+          "author_position": 0,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "86d3a0d445da72f1",
@@ -1375,8 +1418,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 0
+          "author_position": 0,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         }
       ]
     },
@@ -1411,8 +1455,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "first",
-          "author_position": 1
+          "author_position": 1,
+          "auto_role": "first",
+          "role": "first"
         },
         {
           "id": "f62aaeefad71f7b1",
@@ -1440,8 +1485,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "first",
-          "author_position": 1
+          "author_position": 1,
+          "auto_role": "first",
+          "role": "first"
         },
         {
           "id": "da8629cfd3b5e58d",
@@ -1468,8 +1514,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 2
+          "author_position": 2,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "27a7cad8c0f69001",
@@ -1498,8 +1545,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "first",
-          "author_position": 1
+          "author_position": 1,
+          "auto_role": "first",
+          "role": "first"
         },
         {
           "id": "2f234727482eefc9",
@@ -1525,8 +1573,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "first",
-          "author_position": 1
+          "author_position": 1,
+          "auto_role": "first",
+          "role": "first"
         },
         {
           "id": "3d87256aeab5bfb7",
@@ -1555,8 +1604,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 3
+          "author_position": 3,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "a5b21eac8ac3c15d",
@@ -1587,8 +1637,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 6
+          "author_position": 6,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "fe26b1e3d1dc77cc",
@@ -1617,8 +1668,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 0
+          "author_position": 0,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "bbdaf25686cddecf",
@@ -1646,8 +1698,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 0
+          "author_position": 0,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "65866fbf4ef6cdfd",
@@ -1675,8 +1728,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 0
+          "author_position": 0,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         }
       ]
     },
@@ -1711,8 +1765,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 2
+          "author_position": 2,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         }
       ]
     },
@@ -1745,8 +1800,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 0
+          "author_position": 0,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         }
       ]
     },
@@ -1783,8 +1839,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 0
+          "author_position": 0,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         },
         {
           "id": "448c6e7dc5e5ab02",
@@ -1811,8 +1868,9 @@
           "note": "",
           "tags": [],
           "source": "ORCID",
-          "role": "coauthor",
-          "author_position": 0
+          "author_position": 0,
+          "auto_role": "coauthor",
+          "role": "coauthor"
         }
       ]
     }
@@ -1851,8 +1909,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 10
+      "author_position": 10,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "0e81de039fc99670",
@@ -1879,8 +1938,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
-      "author_position": 1
+      "author_position": 1,
+      "auto_role": "first",
+      "role": "first"
     },
     {
       "id": "7ce15db7038c4c95",
@@ -1919,8 +1979,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 10
+      "author_position": 10,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "aadeb9dbfdcea5b1",
@@ -1951,8 +2012,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 3
+      "author_position": 3,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "4524ccd457a54240",
@@ -1983,8 +2045,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 6
+      "author_position": 6,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "477b90b0657afc80",
@@ -2014,8 +2077,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 3
+      "author_position": 3,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "ea08854281c3647b",
@@ -2043,8 +2107,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 2
+      "author_position": 2,
+      "auto_role": "corresponding",
+      "role": "corresponding"
     },
     {
       "id": "4e4e1add18cf6bd7",
@@ -2076,8 +2141,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 7
+      "author_position": 7,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "76d8d86f3337718f",
@@ -2106,8 +2172,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 3
+      "author_position": 3,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "b9ab5833cf4861b1",
@@ -2135,8 +2202,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 3
+      "author_position": 3,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "291624d26982ba80",
@@ -2164,8 +2232,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 2
+      "author_position": 2,
+      "auto_role": "corresponding",
+      "role": "corresponding"
     },
     {
       "id": "a6cd4582896caec1",
@@ -2195,8 +2264,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 5
+      "author_position": 5,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "be33d1f8407573a7",
@@ -2231,8 +2301,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 6
+      "author_position": 6,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "2f673805536e24b8",
@@ -2262,8 +2333,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 2
+      "author_position": 2,
+      "auto_role": "corresponding",
+      "role": "corresponding"
     },
     {
       "id": "0bdc64a9f35e5180",
@@ -2289,8 +2361,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
-      "author_position": 1
+      "author_position": 1,
+      "auto_role": "first",
+      "role": "first"
     },
     {
       "id": "97d5aa1b5c2ec9ed",
@@ -2322,8 +2395,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
-      "author_position": 1
+      "author_position": 1,
+      "auto_role": "first",
+      "role": "first"
     },
     {
       "id": "04883cb9e6180fab",
@@ -2352,8 +2426,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 3
+      "author_position": 3,
+      "auto_role": "corresponding",
+      "role": "corresponding"
     },
     {
       "id": "e08e469c26856d07",
@@ -2380,8 +2455,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
-      "author_position": 1
+      "author_position": 1,
+      "auto_role": "first",
+      "role": "first"
     },
     {
       "id": "0443c0bcbb1e6222",
@@ -2409,8 +2485,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 2
+      "author_position": 2,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "47647c031036de4f",
@@ -2436,8 +2513,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
-      "author_position": 1
+      "author_position": 1,
+      "auto_role": "first",
+      "role": "first"
     },
     {
       "id": "1a33d759434e5536",
@@ -2463,8 +2541,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
-      "author_position": 1
+      "author_position": 1,
+      "auto_role": "first",
+      "role": "first"
     },
     {
       "id": "280c505041e090cb",
@@ -2496,8 +2575,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 5
+      "author_position": 5,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "ce5f039bbf577bca",
@@ -2526,8 +2606,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 4
+      "author_position": 4,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "b2346d8826b0fa0d",
@@ -2558,8 +2639,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 2
+      "author_position": 2,
+      "auto_role": "corresponding",
+      "role": "corresponding"
     },
     {
       "id": "462f70c3b3b288dc",
@@ -2588,8 +2670,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 4
+      "author_position": 4,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "6e899bc4c9681069",
@@ -2617,8 +2700,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "corresponding",
-      "author_position": 4
+      "author_position": 4,
+      "auto_role": "corresponding",
+      "role": "corresponding"
     },
     {
       "id": "df4dc11018465257",
@@ -2644,8 +2728,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
-      "author_position": 1
+      "author_position": 1,
+      "auto_role": "first",
+      "role": "first"
     },
     {
       "id": "7998699a2d73900c",
@@ -2672,8 +2757,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 2
+      "author_position": 2,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "fcc55bbeec9e28f8",
@@ -2705,8 +2791,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
-      "author_position": 1
+      "author_position": 1,
+      "auto_role": "first",
+      "role": "first"
     },
     {
       "id": "03f7bc2ceaa0af23",
@@ -2733,8 +2820,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "corresponding",
-      "author_position": 3
+      "author_position": 3,
+      "auto_role": "corresponding",
+      "role": "corresponding"
     },
     {
       "id": "0f150aea60432364",
@@ -2765,8 +2853,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 6
+      "author_position": 6,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "ec52df4e2cf33381",
@@ -2793,8 +2882,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 2
+      "author_position": 2,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "f91c65f7f61052c7",
@@ -2827,8 +2917,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 4
+      "author_position": 4,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "6bee39bd732cd387",
@@ -2859,8 +2950,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 3
+      "author_position": 3,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "bb1ec4238f33ffbc",
@@ -2890,8 +2982,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
-      "author_position": 1
+      "author_position": 1,
+      "auto_role": "first",
+      "role": "first"
     },
     {
       "id": "2a2026d0d1de6ebf",
@@ -2920,8 +3013,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 0
+      "author_position": 0,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "d6a10f6cab2618b9",
@@ -2948,8 +3042,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 0
+      "author_position": 0,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "1c0cb16ec77849e9",
@@ -2976,8 +3071,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 0
+      "author_position": 0,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "25858b7b1201d7b8",
@@ -3004,8 +3100,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
-      "author_position": 1
+      "author_position": 1,
+      "auto_role": "first",
+      "role": "first"
     },
     {
       "id": "4c876d09685b1a9f",
@@ -3032,8 +3129,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 2
+      "author_position": 2,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "454d787585e4f1a4",
@@ -3059,8 +3157,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 0
+      "author_position": 0,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "7f38118c84cede45",
@@ -3086,8 +3185,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 0
+      "author_position": 0,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "224df2c9faeea016",
@@ -3114,8 +3214,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 0
+      "author_position": 0,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "86d3a0d445da72f1",
@@ -3141,8 +3242,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 0
+      "author_position": 0,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "a7812286451223aa",
@@ -3171,8 +3273,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
-      "author_position": 1
+      "author_position": 1,
+      "auto_role": "first",
+      "role": "first"
     },
     {
       "id": "f62aaeefad71f7b1",
@@ -3200,8 +3303,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
-      "author_position": 1
+      "author_position": 1,
+      "auto_role": "first",
+      "role": "first"
     },
     {
       "id": "da8629cfd3b5e58d",
@@ -3228,8 +3332,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 2
+      "author_position": 2,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "27a7cad8c0f69001",
@@ -3258,8 +3363,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
-      "author_position": 1
+      "author_position": 1,
+      "auto_role": "first",
+      "role": "first"
     },
     {
       "id": "2f234727482eefc9",
@@ -3285,8 +3391,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
-      "author_position": 1
+      "author_position": 1,
+      "auto_role": "first",
+      "role": "first"
     },
     {
       "id": "3d87256aeab5bfb7",
@@ -3315,8 +3422,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 3
+      "author_position": 3,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "a5b21eac8ac3c15d",
@@ -3347,8 +3455,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 6
+      "author_position": 6,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "fe26b1e3d1dc77cc",
@@ -3377,8 +3486,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 0
+      "author_position": 0,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "bbdaf25686cddecf",
@@ -3406,8 +3516,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 0
+      "author_position": 0,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "65866fbf4ef6cdfd",
@@ -3435,8 +3546,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 0
+      "author_position": 0,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "51a9acc15b20c07d",
@@ -3465,8 +3577,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 2
+      "author_position": 2,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "16e9b8577373cc02",
@@ -3493,8 +3606,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 0
+      "author_position": 0,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "9f0946b13133b50a",
@@ -3525,8 +3639,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 0
+      "author_position": 0,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     },
     {
       "id": "448c6e7dc5e5ab02",
@@ -3553,8 +3668,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "coauthor",
-      "author_position": 0
+      "author_position": 0,
+      "auto_role": "coauthor",
+      "role": "coauthor"
     }
   ],
   "selected": [
@@ -3582,8 +3698,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
       "author_position": 1,
+      "auto_role": "first",
+      "role": "first",
       "selected": true,
       "selected_order": 0
     },
@@ -3612,8 +3729,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
       "author_position": 1,
+      "auto_role": "first",
+      "role": "first",
       "selected": true,
       "selected_order": 1
     },
@@ -3641,8 +3759,9 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
       "author_position": 1,
+      "auto_role": "first",
+      "role": "first",
       "selected": true,
       "selected_order": 2
     },
@@ -3674,10 +3793,102 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
       "author_position": 1,
+      "auto_role": "first",
+      "role": "first",
       "selected": true,
       "selected_order": 3
+    },
+    {
+      "id": "df4dc11018465257",
+      "doi": "10.1016/j.scs.2025.106402",
+      "title": "The landscape pattern characteristics of urban built-up land significantly influence urban thermal comfort: Evidence from large cities in China",
+      "title_zh": "",
+      "authors": [
+        "Chunguang Hu",
+        "Hui Zeng"
+      ],
+      "year": 2025,
+      "journal": "Sustainable Cities and Society",
+      "type": "journal-article",
+      "type_label": "期刊论文",
+      "kind": "article",
+      "url": "https://doi.org/10.1016/j.scs.2025.106402",
+      "doi_url": "https://doi.org/10.1016/j.scs.2025.106402",
+      "pdf_url": "",
+      "citations": 43,
+      "citations_source": "OpenAlex",
+      "featured": false,
+      "hidden": false,
+      "note": "",
+      "tags": [],
+      "source": "ORCID",
+      "author_position": 1,
+      "auto_role": "first",
+      "role": "first",
+      "selected": true,
+      "selected_order": 4
+    },
+    {
+      "id": "0bdc64a9f35e5180",
+      "doi": "10.1016/j.cities.2026.107727",
+      "title": "Regulating thermal comfort via 2D and 3D urban morphology heterogeneity: Evidence from Beijing's local climate zones",
+      "title_zh": "",
+      "authors": [
+        "Chunguang Hu",
+        "Hui Zeng"
+      ],
+      "year": 2026,
+      "journal": "Cities",
+      "type": "journal-article",
+      "type_label": "期刊论文",
+      "kind": "article",
+      "url": "https://doi.org/10.1016/j.cities.2026.107727",
+      "doi_url": "https://doi.org/10.1016/j.cities.2026.107727",
+      "pdf_url": "",
+      "citations": null,
+      "citations_source": null,
+      "featured": false,
+      "hidden": false,
+      "note": "",
+      "tags": [],
+      "source": "ORCID",
+      "author_position": 1,
+      "auto_role": "first",
+      "role": "first",
+      "selected": true,
+      "selected_order": 5
+    },
+    {
+      "id": "e08e469c26856d07",
+      "doi": "10.1016/j.ufug.2026.129413",
+      "title": "Unraveling multifactorial drivers of urban phenology through precise quantification with high-spatiotemporal NDVI fusion",
+      "title_zh": "",
+      "authors": [
+        "Chunguang Hu",
+        "Xinyi Yang",
+        "Hui Zeng"
+      ],
+      "year": 2026,
+      "journal": "Urban Forestry & Urban Greening",
+      "type": "journal-article",
+      "type_label": "期刊论文",
+      "kind": "article",
+      "url": "https://doi.org/10.1016/j.ufug.2026.129413",
+      "doi_url": "https://doi.org/10.1016/j.ufug.2026.129413",
+      "pdf_url": "",
+      "citations": 2,
+      "citations_source": "OpenAlex",
+      "featured": false,
+      "hidden": false,
+      "note": "",
+      "tags": [],
+      "source": "ORCID",
+      "author_position": 1,
+      "auto_role": "first",
+      "role": "first",
+      "selected": true,
+      "selected_order": 6
     },
     {
       "id": "97d5aa1b5c2ec9ed",
@@ -3709,40 +3920,213 @@
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
       "author_position": 1,
+      "auto_role": "first",
+      "role": "first",
       "selected": true,
-      "selected_order": 4
+      "selected_order": 7
     },
     {
-      "id": "e08e469c26856d07",
-      "doi": "10.1016/j.ufug.2026.129413",
-      "title": "Unraveling multifactorial drivers of urban phenology through precise quantification with high-spatiotemporal NDVI fusion",
+      "id": "fcc55bbeec9e28f8",
+      "doi": "10.1016/j.enbuild.2025.116220",
+      "title": "Unveiling the impact of 2D/3D urban morphology on thermal comfort across urban-rural gradients using machine learning",
       "title_zh": "",
       "authors": [
         "Chunguang Hu",
-        "Xinyi Yang",
-        "Hui Zeng"
+        "Yuxuan Tao",
+        "Maomao Zhang",
+        "Houbao Fan",
+        "Nan Xu",
+        "Yucheng Sun",
+        "Ruidi Yuan",
+        "Jianqing Zhao"
       ],
-      "year": 2026,
-      "journal": "Urban Forestry & Urban Greening",
+      "year": 2025,
+      "journal": "Energy and Buildings",
       "type": "journal-article",
       "type_label": "期刊论文",
       "kind": "article",
-      "url": "https://doi.org/10.1016/j.ufug.2026.129413",
-      "doi_url": "https://doi.org/10.1016/j.ufug.2026.129413",
+      "url": "https://doi.org/10.1016/j.enbuild.2025.116220",
+      "doi_url": "https://doi.org/10.1016/j.enbuild.2025.116220",
       "pdf_url": "",
-      "citations": 2,
+      "citations": 36,
       "citations_source": "OpenAlex",
       "featured": false,
       "hidden": false,
       "note": "",
       "tags": [],
       "source": "ORCID",
-      "role": "first",
       "author_position": 1,
+      "auto_role": "first",
+      "role": "first",
       "selected": true,
-      "selected_order": 5
+      "selected_order": 8
+    },
+    {
+      "id": "b2346d8826b0fa0d",
+      "doi": "10.1016/j.scs.2025.106357",
+      "title": "Investigating the quantitative impact of the vegetation indices on the urban thermal comfort based on machine learning: A case study of the Qinhuai River Basin, China",
+      "title_zh": "",
+      "authors": [
+        "Jianqing Zhao",
+        "Chunguang Hu",
+        "Zhuoqi Li",
+        "Maomao Zhang",
+        "Houbao Fan",
+        "Kaili Li",
+        "Ruidi Yuan"
+      ],
+      "year": 2025,
+      "journal": "Sustainable Cities and Society",
+      "type": "journal-article",
+      "type_label": "期刊论文",
+      "kind": "article",
+      "url": "https://doi.org/10.1016/j.scs.2025.106357",
+      "doi_url": "https://doi.org/10.1016/j.scs.2025.106357",
+      "pdf_url": "",
+      "citations": 56,
+      "citations_source": "OpenAlex",
+      "featured": false,
+      "hidden": false,
+      "note": "",
+      "tags": [],
+      "source": "ORCID",
+      "author_position": 2,
+      "auto_role": "corresponding",
+      "role": "corresponding",
+      "selected": true,
+      "selected_order": 9
+    },
+    {
+      "id": "291624d26982ba80",
+      "doi": "10.1080/17538947.2026.2616889",
+      "title": "Identification and tracking of heat and cold cores in highly urbanized areas: spatiotemporal characteristics and evolutionary patterns",
+      "title_zh": "",
+      "authors": [
+        "Feng Yue",
+        "Chunguang Hu",
+        "Shunwei Chen",
+        "Hui Zeng"
+      ],
+      "year": 2026,
+      "journal": "International Journal of Digital Earth",
+      "type": "journal-article",
+      "type_label": "期刊论文",
+      "kind": "article",
+      "url": "https://doi.org/10.1080/17538947.2026.2616889",
+      "doi_url": "https://doi.org/10.1080/17538947.2026.2616889",
+      "pdf_url": "",
+      "citations": 15,
+      "citations_source": "OpenAlex",
+      "featured": false,
+      "hidden": false,
+      "note": "",
+      "tags": [],
+      "source": "ORCID",
+      "author_position": 2,
+      "auto_role": "corresponding",
+      "role": "corresponding",
+      "selected": true,
+      "selected_order": 10
+    },
+    {
+      "id": "2f673805536e24b8",
+      "doi": "10.1080/13504509.2026.2698121",
+      "title": "Optimizing blue–green infrastructure for sustainable urban cooling: nonlinear thresholds of internal attributes and built environments",
+      "title_zh": "",
+      "authors": [
+        "Jianqiao Zhang",
+        "Chunguang Hu",
+        "Kaixin Li",
+        "Wenfeng Gu",
+        "Fenfen Yang",
+        "Hui Zeng"
+      ],
+      "year": 2026,
+      "journal": "International Journal of Sustainable Development &  World Ecology",
+      "type": "journal-article",
+      "type_label": "期刊论文",
+      "kind": "article",
+      "url": "https://doi.org/10.1080/13504509.2026.2698121",
+      "doi_url": "https://doi.org/10.1080/13504509.2026.2698121",
+      "pdf_url": "",
+      "citations": 1,
+      "citations_source": "OpenAlex",
+      "featured": false,
+      "hidden": false,
+      "note": "",
+      "tags": [],
+      "source": "ORCID",
+      "author_position": 2,
+      "auto_role": "corresponding",
+      "role": "corresponding",
+      "selected": true,
+      "selected_order": 11
+    },
+    {
+      "id": "04883cb9e6180fab",
+      "doi": "10.1016/j.envpol.2026.127674",
+      "title": "Spatiotemporal non-stationarity and heterogeneity in atmospheric aerosol pollution regulation by subtropical urban green space: A GTNNWR-Based study in Shenzhen, China",
+      "title_zh": "",
+      "authors": [
+        "Feng Yue",
+        "Zhuoxian Liu",
+        "Chunguang Hu",
+        "Heng Zheng",
+        "Jinglin He"
+      ],
+      "year": 2026,
+      "journal": "Environmental Pollution",
+      "type": "journal-article",
+      "type_label": "期刊论文",
+      "kind": "article",
+      "url": "https://doi.org/10.1016/j.envpol.2026.127674",
+      "doi_url": "https://doi.org/10.1016/j.envpol.2026.127674",
+      "pdf_url": "",
+      "citations": 4,
+      "citations_source": "OpenAlex",
+      "featured": false,
+      "hidden": false,
+      "note": "",
+      "tags": [],
+      "source": "ORCID",
+      "author_position": 3,
+      "auto_role": "corresponding",
+      "role": "corresponding",
+      "selected": true,
+      "selected_order": 12
+    },
+    {
+      "id": "ea08854281c3647b",
+      "doi": "10.1186/s13717-026-00724-2",
+      "title": "Decoding urban heat and cold cores: spatiotemporal evolution and multidimensional drivers in hyper-urbanized regions",
+      "title_zh": "",
+      "authors": [
+        "Feng Yue",
+        "Chunguang Hu",
+        "Shunwei Chen",
+        "Hui Zeng"
+      ],
+      "year": 2026,
+      "journal": "Ecological Processes",
+      "type": "journal-article",
+      "type_label": "期刊论文",
+      "kind": "article",
+      "url": "https://doi.org/10.1186/s13717-026-00724-2",
+      "doi_url": "https://doi.org/10.1186/s13717-026-00724-2",
+      "pdf_url": "",
+      "citations": 3,
+      "citations_source": "OpenAlex",
+      "featured": false,
+      "hidden": false,
+      "note": "",
+      "tags": [],
+      "source": "ORCID",
+      "author_position": 2,
+      "auto_role": "corresponding",
+      "role": "corresponding",
+      "selected": true,
+      "selected_order": 13
     }
   ],
   "selected_ids": [
@@ -3750,14 +4134,22 @@
     "0e81de039fc99670",
     "1a33d759434e5536",
     "bb1ec4238f33ffbc",
+    "df4dc11018465257",
+    "0bdc64a9f35e5180",
+    "e08e469c26856d07",
     "97d5aa1b5c2ec9ed",
-    "e08e469c26856d07"
+    "fcc55bbeec9e28f8",
+    "b2346d8826b0fa0d",
+    "291624d26982ba80",
+    "2f673805536e24b8",
+    "04883cb9e6180fab",
+    "ea08854281c3647b"
   ],
-  "selected_count": 6,
+  "selected_count": 14,
   "role_counts": {
     "first": 14,
-    "corresponding": 2,
+    "corresponding": 7,
     "both": 0,
-    "coauthor": 42
+    "coauthor": 37
   }
 }

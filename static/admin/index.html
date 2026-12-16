@@ -57,6 +57,8 @@
   .cand input { margin-top: 3px; flex: none; }
   .cand .ct { font-weight: 600; overflow-wrap: anywhere; }
   .cand .cm { color: var(--text-2); font-size: .76rem; margin-top: 2px; }
+  .role-select { font-size: .78rem; width: auto; max-width: 100%; padding: 5px 8px; }
+  .role-chip.first { background: var(--accent); }
   details { margin-top: 14px; }
   summary { cursor: pointer; font-size: .86rem; color: var(--accent); }
   .order-num { color: var(--text-3); font-variant-numeric: tabular-nums; font-size: .8rem; min-width: 22px; }
@@ -116,8 +118,9 @@
       <h2>网站内容</h2>
       <p class="hint">
         左侧顺序即首页展示顺序。所有修改先存在本页草稿中，点击「保存并发布」才会提交到 GitHub 仓库的
-        <code>data/overrides.json</code> 与 <code>data/site.json</code>；随后 GitHub Actions 约 1–2 分钟自动重建，
-        首页、论文页、CV 与下载文件会一起更新。
+        <code>data/overrides.json</code> 与 <code>data/site.json</code>；随后 GitHub Actions 会自动运行数据构建脚本
+        （把配置合并进 <code>data/publications.json</code>、角色角标、候选库、BibTeX 与 CV PDF）并重新部署，
+        约 2–3 分钟后首页、论文页、CV 与下载文件一起更新。
       </p>
       <div class="actions">
         <button class="btn btn-primary" id="save-all">保存并发布</button>
@@ -129,6 +132,7 @@
 
     <div class="tabs" role="tablist">
       <button class="is-active" data-tab="pubs" role="tab">代表性成果</button>
+      <button data-tab="roles" role="tab">全部成果与角色</button>
       <button data-tab="news" role="tab">动态 News</button>
     </div>
 
@@ -179,6 +183,27 @@
       </form>
     </div>
 
+    <!-- 全部成果与角色 -->
+    <div class="panel" id="tab-roles" hidden>
+      <h2>全部成果与角色 <span class="hint" id="role-count"></span></h2>
+      <p class="hint">
+        这里列出 ORCID / OpenAlex 同步的全部成果（<code>candidates.json</code>）。第一作者可按作者位次自动判定，
+        但<strong>通讯作者通常无法从公开元数据准确识别</strong>，可在此逐篇指定。修改会写入
+        <code>overrides.json</code> 的 <code>role_overrides</code>，保存并发布后对首页「代表作 / 最新发表」、
+        论文页「全部成果」、CV 页面与下载版 CV PDF 的角色角标统一生效；选回「自动」即撤销人工指定。
+      </p>
+      <div class="form-grid" style="margin-top:10px">
+        <div><label for="role-search">搜索</label><input type="text" id="role-search" placeholder="标题、作者、期刊、DOI…"></div>
+        <div><label for="role-filter">筛选</label><select id="role-filter">
+          <option value="all">全部成果</option>
+          <option value="flagged">已标注第一 / 通讯作者</option>
+          <option value="corr">已标注通讯作者</option>
+          <option value="unset">尚未人工标注角色</option>
+        </select></div>
+      </div>
+      <div id="role-list" style="margin-top:8px"><p class="hint" style="padding:12px">加载中…</p></div>
+    </div>
+
     <!-- News -->
     <div class="panel" id="tab-news" hidden>
       <h2>动态 News <span class="hint" id="news-count"></span></h2>
@@ -212,7 +237,7 @@
   var API = "https://api.github.com";
 
   var token = localStorage.getItem(TOKEN_KEY) || "";
-  var state = { pubs: [], news: [], overrides: null, site: null, candidates: [] };
+  var state = { pubs: [], news: [], overrides: null, site: null, candidates: [], candByKey: {}, roleOverrides: {} };
   var editPub = -1, editNews = -1, dirty = false;
 
   var $ = function (id) { return document.getElementById(id); };
@@ -268,7 +293,31 @@
   function roleLabel(role) {
     return { first: "第一作者", corresponding: "通讯作者", both: "一作兼通讯", coauthor: "合作作者" }[role] || "合作作者";
   }
-  function pubKey(p) { return (p.doi || "").toLowerCase().trim() || (p.title || "").toLowerCase().trim(); }
+  function normKey(x) {
+    return String(x == null ? "" : x).trim().toLowerCase()
+      .replace(/^https?:\/\/(dx\.)?doi\.org\//, "").replace(/^doi:\s*/, "");
+  }
+  function pubKey(p) { return normKey(p.doi || p.title); }
+  function isLibraryItem(p) { return !!(state.candByKey && state.candByKey[pubKey(p)]); }
+  // 统一角色判定：人工覆盖(role_overrides) 优先，其次成果库自动判定，最后自定义条目自带 role
+  function effectiveRole(p) {
+    var k = pubKey(p);
+    if (state.roleOverrides[k]) return state.roleOverrides[k];
+    if (state.candByKey && state.candByKey[k]) return state.candByKey[k].role || "coauthor";
+    return p.role || "coauthor";
+  }
+  function setRole(p, role) {
+    var k = pubKey(p);
+    if (isLibraryItem(p)) {
+      if (role) state.roleOverrides[k] = role; else delete state.roleOverrides[k];
+    } else {
+      p.role = role || "first";
+    }
+  }
+  function roleChip(role) {
+    var cls = role === "corresponding" || role === "both" ? " corr" : (role === "coauthor" ? " plain" : "");
+    return '<span class="role-chip' + cls + '">' + esc(roleLabel(role)) + "</span>";
+  }
 
   // ---------- 登录 ----------
   function showLoggedOut() {
@@ -335,6 +384,16 @@
       state.site = st.json;
       state.pubs = (ov.json.selected_items || []).map(function (p) { return Object.assign({}, p); });
       state.news = (st.json.news || []).map(function (n) { return Object.assign({}, n); });
+      // 角色覆盖：新结构 role_overrides 为主，兼容旧版 corresponding 列表
+      state.roleOverrides = {};
+      Object.keys(ov.json.role_overrides || {}).forEach(function (k) {
+        var v = ov.json.role_overrides[k];
+        if (["first", "corresponding", "both", "coauthor"].indexOf(v) !== -1) state.roleOverrides[normKey(k)] = v;
+      });
+      (ov.json.corresponding || []).forEach(function (k) {
+        var nk = normKey(k);
+        if (nk && !state.roleOverrides[nk]) state.roleOverrides[nk] = "corresponding";
+      });
       dirty = false;
       $("dirty-note").textContent = "";
       renderPubs(); renderNews();
@@ -345,9 +404,12 @@
     try {
       var c = await fetch("candidates.json", { cache: "no-store" });
       state.candidates = (await c.json()).items || [];
-      renderCandidates();
+      state.candByKey = {};
+      state.candidates.forEach(function (x) { state.candByKey[pubKey(x)] = x; });
+      renderCandidates(); renderRoles(); renderPubs();
     } catch (e) {
       $("cand-list").innerHTML = '<p class="hint" style="padding:12px">候选成果库未加载，仍可手动添加自定义成果。</p>';
+      $("role-list").innerHTML = '<p class="hint" style="padding:12px">候选成果库未加载，无法展示全部成果。</p>';
     }
   }
   $("reload").addEventListener("click", function () { if (!dirty || confirm("放弃当前未发布的修改？")) loadAll(); });
@@ -358,8 +420,8 @@
     var box = $("pub-list");
     if (!state.pubs.length) { box.innerHTML = '<p class="hint">清单为空，可从下方成果库挑选或手动添加。</p>'; return; }
     box.innerHTML = state.pubs.map(function (p, i) {
-      var role = p.role || "first";
-      var chip = '<span class="role-chip' + (role === "corresponding" ? " corr" : (role === "coauthor" ? " plain" : "")) + '">' + esc(roleLabel(role)) + "</span>";
+      var role = effectiveRole(p);
+      var chip = roleChip(role);
       var meta = [p.journal, p.year, p.citations != null ? p.citations + " 次被引" : "", p.doi ? "doi:" + p.doi : ""].filter(Boolean).join(" · ");
       return '<div class="item-row"><span class="order-num">' + (i + 1) + '</span><div class="item-main">' +
         '<div class="t">' + chip + esc(p.title || "（无标题）") + "</div>" +
@@ -394,7 +456,7 @@
     $("f-year").value = p.year || "";
     $("f-doi").value = p.doi || "";
     $("f-url").value = p.url || "";
-    $("f-role").value = p.role || "first";
+    $("f-role").value = i >= 0 ? effectiveRole(p) : (p.role || "first");
     $("f-citations").value = p.citations == null ? "" : p.citations;
     $("f-note").value = p.note || "";
     $("pub-form").hidden = false;
@@ -416,10 +478,24 @@
     });
     var y = parseInt($("f-year").value, 10); if (y) p.year = y;
     var c = parseInt($("f-citations").value, 10); if (!isNaN(c) && $("f-citations").value !== "") p.citations = c;
-    if (editPub >= 0) state.pubs[editPub] = p; else state.pubs.push(p);
+    var chosenRole = $("f-role").value;
+    if (editPub >= 0) {
+      // 成果库条目改角色写入统一的 role_overrides；自定义条目直接写 role
+      if (isLibraryItem(p)) {
+        state.roleOverrides[pubKey(p)] = chosenRole;
+        p.role = chosenRole;
+      } else {
+        p.role = chosenRole;
+      }
+      state.pubs[editPub] = p;
+    } else {
+      p.role = chosenRole;
+      if (isLibraryItem(p)) state.roleOverrides[pubKey(p)] = chosenRole;
+      state.pubs.push(p);
+    }
     $("pub-form").hidden = true; editPub = -1;
     $("pub-form").reset();
-    markDirty(); renderPubs();
+    markDirty(); renderPubs(); renderRoles();
     status($("save-status"), "已更新草稿，点「保存并发布」提交到 GitHub。", "info");
   });
 
@@ -437,7 +513,7 @@
       var key = pubKey(c);
       return '<label class="cand"><input type="checkbox" value="' + esc(key) + '"' + (used[key] ? " disabled" : "") + '>' +
         '<span><span class="ct">' + esc(c.title) + '</span>' +
-        '<span class="cm">' + esc([c.journal, c.year, roleLabel(c.role), c.citations != null ? c.citations + " 次被引" : "", used[key] ? "已在代表作清单" : ""].filter(Boolean).join(" · ")) + "</span></span></label>";
+        '<span class="cm">' + esc([c.journal, c.year, "作者位次 " + (c.author_position || "?"), roleLabel(effectiveRole(c)), c.citations != null ? c.citations + " 次被引" : "", used[key] ? "已在代表作清单" : ""].filter(Boolean).join(" · ")) + "</span></span></label>";
     }).join("");
   }
   $("cand-search").addEventListener("input", renderCandidates);
@@ -449,18 +525,77 @@
     var added = 0;
     picked.forEach(function (box) {
       var c = byKey[box.value]; if (!c) return;
+      var fallbackRole = effectiveRole(c);
       var p = {
         doi: c.doi || "", title: c.title || "", authors: c.authors || [],
         journal: c.journal || "", year: c.year || undefined,
-        role: overrideRole === "keep" ? (c.role === "coauthor" ? "first" : c.role) : overrideRole,
+        role: overrideRole === "keep" ? (fallbackRole === "coauthor" ? "first" : fallbackRole) : overrideRole,
         url: c.url || ""
       };
       if (c.citations != null) p.citations = c.citations;
+      if (overrideRole !== "keep") state.roleOverrides[pubKey(c)] = overrideRole;
       state.pubs.push(p); added++;
     });
-    markDirty(); renderPubs(); renderCandidates();
+    markDirty(); renderPubs(); renderCandidates(); renderRoles();
     status($("save-status"), "已加入 " + added + " 篇到草稿，点「保存并发布」提交。", "info");
   });
+
+  // ---------- 全部成果与角色 ----------
+  function autoRoleLabel(c) {
+    // 不考虑人工覆盖时的自动判定结果（与 build_data 规则一致）
+    var auto = c.auto_role || c.role || "coauthor";
+    return auto === "coauthor" ? "合作作者（无角标）" : roleLabel(auto);
+  }
+  function renderRoles() {
+    if (!state.candidates.length) return;
+    var q = ($("role-search").value || "").toLowerCase();
+    var mode = $("role-filter").value;
+    var counts = { first: 0, corresponding: 0, both: 0, coauthor: 0, manual: 0 };
+    state.candidates.forEach(function (c) {
+      var r = effectiveRole(c);
+      counts[r] = (counts[r] || 0) + 1;
+      if (state.roleOverrides[pubKey(c)]) counts.manual++;
+    });
+    $("role-count").textContent = "共 " + state.candidates.length + " 篇 · 第一作者 " + counts.first +
+      " · 通讯作者 " + counts.corresponding + " · 一作兼通讯 " + counts.both + " · 人工指定 " + counts.manual + " 篇";
+    var list = state.candidates.filter(function (c) {
+      var r = effectiveRole(c);
+      if (mode === "flagged" && r === "coauthor") return false;
+      if (mode === "corr" && r !== "corresponding" && r !== "both") return false;
+      if (mode === "unset" && state.roleOverrides[pubKey(c)]) return false;
+      if (!q) return true;
+      return ((c.title || "") + " " + (c.journal || "") + " " + (c.doi || "") + " " + (c.authors || []).join(" ")).toLowerCase().indexOf(q) !== -1;
+    });
+    var box = $("role-list");
+    if (!list.length) { box.innerHTML = '<p class="hint" style="padding:12px">没有匹配的成果。</p>'; return; }
+    box.innerHTML = list.map(function (c) {
+      var key = pubKey(c);
+      var r = effectiveRole(c);
+      var manual = !!state.roleOverrides[key];
+      var opts = [["", "自动（" + autoRoleLabel(c) + "）"], ["first", "第一作者"], ["corresponding", "通讯作者"], ["both", "一作兼通讯"], ["coauthor", "合作作者（无角标）"]];
+      var sel = '<select class="role-select" data-key="' + esc(key) + '">' + opts.map(function (o) {
+        return '<option value="' + o[0] + '"' + ((manual ? r : "") === o[0] ? " selected" : "") + ">" + esc(o[1]) + "</option>";
+      }).join("") + "</select>";
+      var authors = (c.authors || []);
+      var apos = c.author_position ? ("作者位次 " + c.author_position + " / " + authors.length) : "作者位次未知";
+      return '<div class="item-row"><div class="item-main">' +
+        '<div class="t">' + roleChip(r) + (manual ? '<span class="role-chip plain">人工指定</span>' : "") + esc(c.title || "（无标题）") + "</div>" +
+        '<div class="m">' + esc([c.journal, c.year, apos, c.doi ? "doi:" + c.doi : ""].filter(Boolean).join(" · ")) + "</div></div>" +
+        '<div class="item-ops">' + sel + "</div></div>";
+    }).join("");
+  }
+  $("role-list").addEventListener("change", function (e) {
+    var s = e.target.closest("select.role-select");
+    if (!s) return;
+    var c = state.candByKey[s.dataset.key];
+    if (!c) return;
+    var v = s.value;
+    if (v) state.roleOverrides[s.dataset.key] = v; else delete state.roleOverrides[s.dataset.key];
+    markDirty(); renderRoles(); renderPubs(); renderCandidates();
+    status($("save-status"), "已更新角色草稿，点「保存并发布」提交到 GitHub。", "info");
+  });
+  $("role-search").addEventListener("input", renderRoles);
+  $("role-filter").addEventListener("change", renderRoles);
 
   // ---------- News ----------
   function renderNews() {
@@ -513,6 +648,7 @@
     b.addEventListener("click", function () {
       Array.prototype.forEach.call(document.querySelectorAll("[data-tab]"), function (x) { x.classList.toggle("is-active", x === b); });
       $("tab-pubs").hidden = b.dataset.tab !== "pubs";
+      $("tab-roles").hidden = b.dataset.tab !== "roles";
       $("tab-news").hidden = b.dataset.tab !== "news";
     });
   });
@@ -543,10 +679,24 @@
     try {
       var ov = await getFile("data/overrides.json");
       var st = await getFile("data/site.json");
-      var pubs = state.pubs.map(cleanPub);
+      var pubs = state.pubs.map(function (p) {
+        var q = cleanPub(p);
+        q.role = effectiveRole(p);
+        return q;
+      });
+      // 角色覆盖：只保留有效角色；corresponding 由 role_overrides 派生以兼容旧读取方
+      var roleOverrides = {}, corresponding = [];
+      Object.keys(state.roleOverrides).forEach(function (k) {
+        var v = state.roleOverrides[k];
+        if (["first", "corresponding", "both", "coauthor"].indexOf(v) === -1) return;
+        roleOverrides[k] = v;
+        if (v === "corresponding" || v === "both") corresponding.push(k);
+      });
       var nextOv = Object.assign({}, ov.json, {
         selected_items: pubs,
-        selected: pubs.map(function (p) { return p.doi || p.title; }).filter(Boolean)
+        selected: pubs.map(function (p) { return p.doi || p.title; }).filter(Boolean),
+        role_overrides: roleOverrides,
+        corresponding: corresponding
       });
       var nextSite = Object.assign({}, st.json, { news: state.news });
       var msg = "chore(content): 后台更新代表性成果与动态";
@@ -556,7 +706,7 @@
       state.overrides = nextOv; state.site = nextSite;
       dirty = false; $("dirty-note").textContent = "";
       var link = results.length && results[0].content && results[0].content.html_url;
-      status($("save-status"), "已提交 " + results.length + " 个文件。GitHub Actions 将在约 1–2 分钟内自动重建并发布站点。" +
+      status($("save-status"), "已提交 " + results.length + " 个文件。GitHub Actions 将重新生成数据（代表作、角色角标、CV PDF）并部署，约 2–3 分钟后生效（若仍看到旧内容请强制刷新）。" +
         (link ? " 查看：" + link : ""), "ok");
     } catch (e) {
       status($("save-status"), e.message || "保存失败", "err");
