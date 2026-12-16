@@ -1,0 +1,32 @@
+{{- /* 配图灯箱：点击 .pub-thumb 缩略图时由 main.js 在页内放大预览（不跳转出版商）。
+       原生 <dialog> 提供模态焦点管理与 Esc 关闭；无 JS 时缩略图链接退化为直接打开原图。 */ -}}
+<dialog class="lightbox" id="pub-lightbox" tabindex="-1" aria-label="{{ T "lb_dialog" }}">
+  <figure class="lb-figure">
+    <div class="lb-bar">
+      <span class="lb-count" aria-live="polite" hidden></span>
+      <button class="lb-icon lb-close" type="button" aria-label="{{ T "lb_close" }}" title="{{ T "lb_close" }}">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="lb-stage">
+      <button class="lb-nav lb-prev" type="button" aria-label="{{ T "lb_prev" }}" title="{{ T "lb_prev" }}" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <img class="lb-img" alt="" decoding="async">
+      <span class="lb-spinner" aria-hidden="true"></span>
+      <button class="lb-nav lb-next" type="button" aria-label="{{ T "lb_next" }}" title="{{ T "lb_next" }}" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+      <p class="lb-status" role="status" hidden>{{ T "lb_error" }}</p>
+    </div>
+    <figcaption class="lb-caption">
+      <p class="lb-title"></p>
+      <p class="lb-title-zh" hidden></p>
+      <p class="lb-meta" hidden></p>
+      <p class="lb-actions">
+        <a class="lb-link lb-link-primary lb-paper" href="#" target="_blank" rel="noopener" hidden>{{ T "lb_paper" }}</a>
+        <a class="lb-link lb-orig" href="#" target="_blank" rel="noopener">{{ T "lb_orig" }}</a>
+      </p>
+    </figcaption>
+  </figure>
+</dialog>

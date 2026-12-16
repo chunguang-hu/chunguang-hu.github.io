@@ -207,7 +207,7 @@ academic-site/
 ├── layouts/                        # 模板：首页、各页面、SEO、学术条目（均为 relURL 安全）
 ├── static/
 │   ├── css/main.css                # 响应式样式（含深色模式 / 打印样式）
-│   ├── js/main.js                  # 移动端菜单、成果搜索与筛选、回到顶部
+│   ├── js/main.js                  # 移动端菜单、成果搜索与筛选、回到顶部、配图灯箱
 │   ├── images/                     # 配图：hero 主视觉、研究方向横幅、monogram、OG 封面
 │   ├── favicon.svg
 │   ├── _headers                    # Cloudflare Pages 专用（GitHub Pages 不读取）
@@ -236,6 +236,7 @@ academic-site/
 | 标注第一 / 通讯作者（全站统一生效） | `data/overrides.json` 的 `role_overrides`（后台「全部成果与角色」自动维护）；`corresponding` 为兼容派生列表 |
 | 首页默认展示几篇代表作 / 其余折叠 | `data/overrides.json` 的 `home_selected_limit`（默认 6） |
 | 给代表作上传配图 | 后台编辑表单里的「代表性论文配图」；文件落到 `static/images/pubs/`，条目 `image` 字段写进 `selected_items` |
+| 点击代表作配图 | 页内灯箱放大预览（`layouts/partials/lightbox.html` + `static/js/main.js`），不再跳转出版商；灯箱内可左右切换、查看论文全文或原图，Esc / 点击空白关闭；未启用 JS 时退化为直接打开原图 |
 | 首页精选哪些审稿期刊（及顺序） | `data/overrides.json` 的 `home_review_journals`（ISSN 数组，后台「首页审稿期刊」自动维护）；完整 63 刊在 `教学与服务` 页 |
 | 一作/通讯论文自动生成的动态 | `data/auto_news.json`（`build_data.py` 按 ORCID 发表年月派生）；开关与首页条数见 `auto_news_enabled` / `auto_news_limit` |
 | 给论文加中文标题、PDF、标签、备注 | `data/overrides.json` 的 `items`（按 DOI 索引） |
@@ -303,11 +304,14 @@ GitHub 本身就是本站的托管方与权限边界，直接用它做身份与�
 - 视觉：主题配图（WebP）、内联矢量图标、衬线标题 + 无衬线正文、明暗双主题
 - 学术条目：作者（本人加粗）、期刊、DOI、全文/PDF、被引徽标、类型标签、代表作配图；
   `★ 代表作` 只出现在「最新发表」与全量论文列表，代表作板块内不重复贴标
+- 配图灯箱：点击缩略图在当前页放大预览（原生 `<dialog>`，带焦点管理、背景滚动锁定），支持 ← / → 键盘翻页、
+  触屏左右滑动、`n / 总数` 计数、标题与期刊年份说明、「查看论文全文」「查看原图」；图集只包含当前可见配图
+  （未展开的折叠区、被筛选隐藏的条目不参与）；Ctrl / Cmd / Shift / 中键点击仍按浏览器默认新标签打开原图
 - 代表作：首页「代表性成果」板块默认展示后台清单的前 6 篇，其余由「展开全部 N 篇代表作」折叠（无 JS 也可用），
   并提供「代表作 / 最新发表」切换标签；`First Author` / `Corresponding Author` 角色角标覆盖首页、论文页与 CV；
   论文页精选区与 CV/PDF 代表作区同步置顶
 - 动态 News：人工动态 + 由一作/通讯论文按发表年月自动派生的动态合并展示，按年月倒序，位置前移到代表作之后
-- 交互：移动端汉堡菜单、成果关键词搜索、年份/类型筛选、回到顶部、滚动阴影
+- 交互：移动端汉堡菜单、成果关键词搜索、年份/类型筛选、回到顶部、滚动阴影、代表作配图灯箱放大预览
 - 后台：`/admin/` 用 GitHub 账号登录，可挑选/添加/编辑/删除/排序代表作、上传代表作配图、逐篇维护全部成果的
   本人角色、勾选首页精选审稿期刊与发布动态 News，保存即自动重建发布
 - SEO：canonical、description、Open Graph、Twitter Card、`sitemap.xml`、`robots.txt`、

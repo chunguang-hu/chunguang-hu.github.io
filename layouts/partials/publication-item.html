@@ -14,8 +14,26 @@
     data-search="{{ $search | lower }}">
   <div class="pub-main">
     {{- with .image }}
-    <a class="pub-thumb" href="{{ $.url | default ($.doi_url | default "#") }}" target="_blank" rel="noopener" aria-label="{{ T "pub_thumb_aria" }}">
-      <img src="{{ . | replaceRE "^/" "" | relURL }}" alt="{{ T "pub_thumb_alt" (dict "title" ($.title | default "")) }}" loading="lazy" decoding="async">
+    {{- $imgSrc := . | replaceRE "^/" "" | relURL -}}
+    {{- $paper := $.url | default ($.doi_url | default "") -}}
+    {{- $metaParts := slice -}}
+    {{- with $.journal }}{{ $metaParts = $metaParts | append . }}{{ end -}}
+    {{- with $.year }}{{ $metaParts = $metaParts | append (printf "%v" .) }}{{ end -}}
+    {{- /* 点击缩略图由 main.js 打开页内灯箱；href 指向原图，无 JS 时退化为直接查看原图 */ -}}
+    <a class="pub-thumb" href="{{ $imgSrc }}"
+       data-lightbox
+       data-lb-src="{{ $imgSrc }}"
+       data-lb-title="{{ $.title | default "" }}"
+       data-lb-title-zh="{{ if ne site.Language.Lang "en" }}{{ $.title_zh | default "" }}{{ end }}"
+       data-lb-meta="{{ delimit $metaParts " · " }}"
+       data-lb-paper="{{ $paper }}"
+       target="_blank" rel="noopener"
+       title="{{ T "pub_thumb_hint" }}"
+       aria-label="{{ T "pub_thumb_aria" (dict "title" ($.title | default "")) }}">
+      <img src="{{ $imgSrc }}" alt="{{ T "pub_thumb_alt" (dict "title" ($.title | default "")) }}" loading="lazy" decoding="async">
+      <span class="pub-thumb-zoom" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg>
+      </span>
     </a>
     {{- end }}
     <div class="pub-text">
