@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:22:31Z",
+  "generated_at": "2026-12-16T04:32:27Z",
   "orcid": "0009-0003-6832-3957",
   "total": 58,
   "articles": 58,
@@ -1507,7 +1507,7 @@
           "source": "ORCID",
           "author_position": 0,
           "auto_role": "coauthor",
-          "role": "coauthor",
+          "role": "first",
           "selected": false
         }
       ]
@@ -3447,7 +3447,7 @@
       "source": "ORCID",
       "author_position": 0,
       "auto_role": "coauthor",
-      "role": "coauthor",
+      "role": "first",
       "selected": false
     },
     {
@@ -4426,9 +4426,9 @@
   ],
   "selected_count": 15,
   "role_counts": {
-    "first": 18,
+    "first": 19,
     "corresponding": 9,
     "both": 0,
-    "coauthor": 31
+    "coauthor": 30
   }
 }

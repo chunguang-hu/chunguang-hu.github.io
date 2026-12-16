@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T04:22:31Z",
-  "total": 27,
+  "generated_at": "2026-12-16T04:32:27Z",
+  "total": 28,
   "items": [
     {
       "date": "2026.12",
@@ -198,6 +198,17 @@
       "title": "Exploring the seasonal relationship between spatial and temporal features of land surface temperature and its potential drivers: the case of Chengdu metropolitan area, China",
       "doi": "10.3389/feart.2023.1226795",
       "citations": 30,
+      "kind": "auto"
+    },
+    {
+      "date": "2023",
+      "text": "以第一作者在《人民城市，规划赋能——2023中国城市规划年会论文集（08城市生态规划）》发表论文：武汉市绿地系统格局对城市热岛效应的影响",
+      "text_en": "Published as first author in 人民城市，规划赋能——2023中国城市规划年会论文集（08城市生态规划）: 武汉市绿地系统格局对城市热岛效应的影响",
+      "role": "first",
+      "journal": "人民城市，规划赋能——2023中国城市规划年会论文集（08城市生态规划）",
+      "title": "武汉市绿地系统格局对城市热岛效应的影响",
+      "doi": "",
+      "citations": null,
       "kind": "auto"
     },
     {
