@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:40:55Z",
+  "generated_at": "2026-12-16T06:42:16Z",
   "orcid": "0009-0003-6832-3957",
   "total": 58,
   "articles": 58,
@@ -4097,6 +4097,7 @@
       "author_position": 1,
       "auto_role": "first",
       "role": "first",
+      "image": "images/pubs/10-1016-j-cities-2026-107727.jpg",
       "selected": true,
       "selected_order": 5
     },
@@ -4129,6 +4130,7 @@
       "author_position": 1,
       "auto_role": "first",
       "role": "first",
+      "image": "images/pubs/10-1016-j-ufug-2026-129413.jpg",
       "selected": true,
       "selected_order": 6
     },
