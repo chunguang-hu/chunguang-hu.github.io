@@ -15,7 +15,8 @@
     "10.1080/17538947.2026.2616889",
     "10.1080/13504509.2026.2698121",
     "10.1016/j.envpol.2026.127674",
-    "10.1186/s13717-026-00724-2"
+    "10.1186/s13717-026-00724-2",
+    "10.1007/s11769-023-1397-2"
   ],
   "selected_items": [
     {
@@ -232,6 +233,20 @@
       "url": "https://doi.org/10.1186/s13717-026-00724-2",
       "year": 2026,
       "citations": 3
+    },
+    {
+      "doi": "10.1007/s11769-023-1397-2",
+      "title": "Multi-Scenario Simulation of the Impact of Land Use Change on the Ecosystem Service Value in the Suzhou-Wuxi-Changzhou Metropolitan Area, China",
+      "authors": [
+        "Bin Wang",
+        "Chunguang Hu",
+        "Yushuo Zhang"
+      ],
+      "journal": "Chinese Geographical Science",
+      "year": 2023,
+      "role": "corresponding",
+      "url": "https://doi.org/10.1007/s11769-023-1397-2",
+      "citations": 29
     }
   ],
   "corresponding": [
