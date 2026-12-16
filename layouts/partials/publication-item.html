@@ -1,50 +1,59 @@
-{{- /* 单条学术条目：标题 / 作者 / 出处 / 引用 / 链接 */ -}}
+{{- /* 单条学术条目：图片（后台上传）/ 标题 / 作者 / 出处 / 引用 / 链接 / 角标 */ -}}
 {{- $profile := site.Data.profile -}}
 {{- $selfA := $profile.full_name | default "Chunguang Hu" | lower | replaceRE "[^a-z]" "" -}}
 {{- $selfB := printf "%s %s" ($profile.family_name | default "Hu") ($profile.given_name | default "Chunguang") | lower | replaceRE "[^a-z]" "" -}}
 {{- $role := .role | default "coauthor" -}}
+{{- $noStar := .no_star | default false -}}
 {{- $search := printf "%s %s %s %s %s %s" (.title | default "") (.title_zh | default "")
     (.journal | default "") (delimit (.authors | default (slice)) " ") (delimit (.tags | default (slice)) " ")
     (cond (eq $role "first") "first author 第一作者" (cond (eq $role "corresponding") "corresponding author 通讯作者" "")) -}}
-<li class="pub-item{{ if ne $role "coauthor" }} pub-item-lead{{ end }}"
+<li class="pub-item{{ if ne $role "coauthor" }} pub-item-lead{{ end }}{{ with .image }} has-image{{ end }}"
     data-year="{{ .year | default (T "pub_year_unknown") }}"
     data-type="{{ .type_label | default "" }}"
     data-role="{{ $role }}"
     data-search="{{ $search | lower }}">
-  <div>
-    {{- if and .title_zh (ne site.Language.Lang "en") }}<p class="pub-title-zh">{{ .title_zh }}</p>{{ end -}}
-    <p class="pub-title">
-      {{- if .url }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a>
-      {{- else }}{{ .title }}{{- end -}}
-    </p>
-    {{- if .authors }}
-    <p class="pub-authors">
-      {{- range $i, $a := .authors -}}
-        {{- if $i }}, {{ end -}}
-        {{- $norm := $a | lower | replaceRE "[^a-z]" "" -}}
-        {{- /* 只有本人（两种姓名顺序的归一化精确匹配）才加粗，避免同姓作者被误标 */ -}}
-        {{- if or (eq $norm $selfA) (eq $norm $selfB) }}<strong>{{ $a }}</strong>{{ else }}{{ $a }}{{ end -}}
+  <div class="pub-main">
+    {{- with .image }}
+    <a class="pub-thumb" href="{{ $.url | default ($.doi_url | default "#") }}" target="_blank" rel="noopener" aria-label="{{ T "pub_thumb_aria" }}">
+      <img src="{{ . | replaceRE "^/" "" | relURL }}" alt="{{ T "pub_thumb_alt" (dict "title" ($.title | default "")) }}" loading="lazy" decoding="async">
+    </a>
+    {{- end }}
+    <div class="pub-text">
+      {{- if and .title_zh (ne site.Language.Lang "en") }}<p class="pub-title-zh">{{ .title_zh }}</p>{{ end -}}
+      <p class="pub-title">
+        {{- if .url }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a>
+        {{- else }}{{ .title }}{{- end -}}
+      </p>
+      {{- if .authors }}
+      <p class="pub-authors">
+        {{- range $i, $a := .authors -}}
+          {{- if $i }}, {{ end -}}
+          {{- $norm := $a | lower | replaceRE "[^a-z]" "" -}}
+          {{- /* 只有本人（两种姓名顺序的归一化精确匹配）才加粗，避免同姓作者被误标 */ -}}
+          {{- if or (eq $norm $selfA) (eq $norm $selfB) }}<strong>{{ $a }}</strong>{{ else }}{{ $a }}{{ end -}}
+        {{- end -}}
+      </p>
       {{- end -}}
-    </p>
-    {{- end -}}
-    <p class="pub-meta">
-      {{- with .journal }}<em>{{ . }}</em>{{ end -}}
-      {{- if .year }} · {{ .year }}{{ end -}}
-      {{- if .type_label }} · {{ partial "pub-type.html" .type_label }}{{ end -}}
-      {{- with .note }} · {{ . }}{{ end -}}
-    </p>
-    {{- if .tags }}<div>{{ range .tags }}<span class="tag">{{ . }}</span>{{ end }}</div>{{ end -}}
-    <div class="pub-links no-print">
-      {{- if .doi_url }}<a class="btn btn-sm" href="{{ .doi_url }}" target="_blank" rel="noopener">DOI</a>{{ end -}}
-      {{- if .url }}<a class="btn btn-sm" href="{{ .url }}" target="_blank" rel="noopener">{{ T "pub_fulltext" }}</a>{{ end -}}
-      {{- if .pdf_url }}<a class="btn btn-sm" href="{{ .pdf_url | replaceRE "^/" "" | relURL }}" target="_blank" rel="noopener">PDF</a>{{ end -}}
-      {{- if .doi }}<span class="badge badge-doi">doi:{{ .doi }}</span>{{ end -}}
+      <p class="pub-meta">
+        {{- with .journal }}<em>{{ . }}</em>{{ end -}}
+        {{- if .year }} · {{ .year }}{{ end -}}
+        {{- if .type_label }} · {{ partial "pub-type.html" .type_label }}{{ end -}}
+        {{- with .note }} · {{ . }}{{ end -}}
+      </p>
+      {{- if .tags }}<div>{{ range .tags }}<span class="tag">{{ . }}</span>{{ end }}</div>{{ end -}}
+      <div class="pub-links no-print">
+        {{- if .doi_url }}<a class="btn btn-sm" href="{{ .doi_url }}" target="_blank" rel="noopener">DOI</a>{{ end -}}
+        {{- if .url }}<a class="btn btn-sm" href="{{ .url }}" target="_blank" rel="noopener">{{ T "pub_fulltext" }}</a>{{ end -}}
+        {{- if .pdf_url }}<a class="btn btn-sm" href="{{ .pdf_url | replaceRE "^/" "" | relURL }}" target="_blank" rel="noopener">PDF</a>{{ end -}}
+        {{- if .doi }}<span class="badge badge-doi">doi:{{ .doi }}</span>{{ end -}}
+      </div>
     </div>
   </div>
   <div class="pub-badges">
     {{- if or (eq $role "first") (eq $role "both") }}<span class="badge badge-role badge-role-first" title="{{ T "role_first_title" }}">{{ T "role_first" }}</span>{{ end -}}
     {{- if or (eq $role "corresponding") (eq $role "both") }}<span class="badge badge-role badge-role-corr" title="{{ T "role_corr_title" }}">{{ T "role_corr" }}</span>{{ end -}}
-    {{- if or .featured .selected }}<span class="badge badge-star">{{ T "pub_featured" }}</span>{{ end -}}
+    {{- /* ★ 代表作只出现在「最新发表」与全量论文列表；代表作板块内由 no_star 抑制 */ -}}
+    {{- if and (not $noStar) (or .featured .selected) }}<span class="badge badge-star">{{ T "pub_featured" }}</span>{{ end -}}
     {{- if ne .citations nil -}}
     <span class="badge badge-cite" title="{{ T "pub_source_title" (dict "source" (.citations_source | default (T "source_auto"))) }}">{{ .citations }} {{ T "cite_unit" }}</span>
     {{- end -}}

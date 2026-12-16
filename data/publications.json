@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:46:30Z",
+  "generated_at": "2026-12-16T04:22:31Z",
   "orcid": "0009-0003-6832-3957",
   "total": 58,
   "articles": 58,
@@ -47,6 +47,7 @@
             "Yinkang Zhou"
           ],
           "year": 2027,
+          "date": "2027-02",
           "journal": "Land Use Policy",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -63,7 +64,8 @@
           "source": "ORCID",
           "author_position": 10,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         }
       ]
     },
@@ -82,6 +84,7 @@
             "Hui Zeng"
           ],
           "year": 2026,
+          "date": "2026-05",
           "journal": "Remote Sensing of Environment",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -98,7 +101,8 @@
           "source": "ORCID",
           "author_position": 1,
           "auto_role": "first",
-          "role": "first"
+          "role": "first",
+          "selected": true
         },
         {
           "id": "7ce15db7038c4c95",
@@ -123,6 +127,7 @@
             "Zhuo Chen"
           ],
           "year": 2026,
+          "date": "2026-10-06",
           "journal": "Environmental Science & Technology",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -139,7 +144,8 @@
           "source": "ORCID",
           "author_position": 10,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "aadeb9dbfdcea5b1",
@@ -156,6 +162,7 @@
             "Zhuoxian Liu"
           ],
           "year": 2026,
+          "date": "2026-10-01",
           "journal": "Frontiers in Environmental Science",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -172,7 +179,8 @@
           "source": "ORCID",
           "author_position": 3,
           "auto_role": "corresponding",
-          "role": "corresponding"
+          "role": "corresponding",
+          "selected": false
         },
         {
           "id": "4524ccd457a54240",
@@ -189,6 +197,7 @@
             "Zhang, Jinguang"
           ],
           "year": 2026,
+          "date": "2026",
           "journal": "Environmental Impact Assessment Review",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -205,7 +214,8 @@
           "source": "ORCID",
           "author_position": 6,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "477b90b0657afc80",
@@ -221,6 +231,7 @@
             "Enqing Chen"
           ],
           "year": 2026,
+          "date": "2026-01",
           "journal": "Advances in Space Research",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -237,7 +248,8 @@
           "source": "ORCID",
           "author_position": 3,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "ea08854281c3647b",
@@ -251,6 +263,7 @@
             "Hui Zeng"
           ],
           "year": 2026,
+          "date": "2026-07-14",
           "journal": "Ecological Processes",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -267,7 +280,8 @@
           "source": "ORCID",
           "author_position": 2,
           "auto_role": "corresponding",
-          "role": "corresponding"
+          "role": "corresponding",
+          "selected": true
         },
         {
           "id": "4e4e1add18cf6bd7",
@@ -285,6 +299,7 @@
             "Houbao Fan"
           ],
           "year": 2026,
+          "date": "2026-02-24",
           "journal": "Environment, Development and Sustainability",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -301,7 +316,8 @@
           "source": "ORCID",
           "author_position": 7,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "76d8d86f3337718f",
@@ -316,6 +332,7 @@
             "Maomao Zhang"
           ],
           "year": 2026,
+          "date": "2026-11",
           "journal": "Advances in Space Research",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -332,7 +349,8 @@
           "source": "ORCID",
           "author_position": 3,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "b9ab5833cf4861b1",
@@ -346,6 +364,7 @@
             "Luyao Wang"
           ],
           "year": 2026,
+          "date": "2026-02",
           "journal": "Building and Environment",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -362,7 +381,8 @@
           "source": "ORCID",
           "author_position": 3,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "291624d26982ba80",
@@ -376,6 +396,7 @@
             "Hui Zeng"
           ],
           "year": 2026,
+          "date": "2026-07",
           "journal": "International Journal of Digital Earth",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -392,7 +413,8 @@
           "source": "ORCID",
           "author_position": 2,
           "auto_role": "corresponding",
-          "role": "corresponding"
+          "role": "corresponding",
+          "selected": true
         },
         {
           "id": "a6cd4582896caec1",
@@ -408,6 +430,7 @@
             "Houbao Fan"
           ],
           "year": 2026,
+          "date": "2026-06",
           "journal": "Urban Climate",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -424,7 +447,8 @@
           "source": "ORCID",
           "author_position": 5,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "be33d1f8407573a7",
@@ -445,6 +469,7 @@
             "Zhou Gu"
           ],
           "year": 2026,
+          "date": "2026",
           "journal": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -461,7 +486,8 @@
           "source": "ORCID",
           "author_position": 6,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "2f673805536e24b8",
@@ -477,6 +503,7 @@
             "Hui Zeng"
           ],
           "year": 2026,
+          "date": "2026-07-02",
           "journal": "International Journal of Sustainable Development &  World Ecology",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -493,7 +520,8 @@
           "source": "ORCID",
           "author_position": 2,
           "auto_role": "corresponding",
-          "role": "corresponding"
+          "role": "corresponding",
+          "selected": true
         },
         {
           "id": "0bdc64a9f35e5180",
@@ -505,6 +533,7 @@
             "Hui Zeng"
           ],
           "year": 2026,
+          "date": "2026-12",
           "journal": "Cities",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -521,7 +550,8 @@
           "source": "ORCID",
           "author_position": 1,
           "auto_role": "first",
-          "role": "first"
+          "role": "first",
+          "selected": true
         },
         {
           "id": "97d5aa1b5c2ec9ed",
@@ -539,6 +569,7 @@
             "Jianqing Zhao"
           ],
           "year": 2026,
+          "date": "2026-09",
           "journal": "Energy and Buildings",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -555,7 +586,8 @@
           "source": "ORCID",
           "author_position": 1,
           "auto_role": "first",
-          "role": "first"
+          "role": "first",
+          "selected": true
         },
         {
           "id": "04883cb9e6180fab",
@@ -570,6 +602,7 @@
             "Jinglin He"
           ],
           "year": 2026,
+          "date": "2026-03",
           "journal": "Environmental Pollution",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -586,7 +619,8 @@
           "source": "ORCID",
           "author_position": 3,
           "auto_role": "corresponding",
-          "role": "corresponding"
+          "role": "corresponding",
+          "selected": true
         },
         {
           "id": "e08e469c26856d07",
@@ -599,6 +633,7 @@
             "Hui Zeng"
           ],
           "year": 2026,
+          "date": "2026-06",
           "journal": "Urban Forestry & Urban Greening",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -615,7 +650,8 @@
           "source": "ORCID",
           "author_position": 1,
           "auto_role": "first",
-          "role": "first"
+          "role": "first",
+          "selected": true
         },
         {
           "id": "0443c0bcbb1e6222",
@@ -629,6 +665,7 @@
             "Maomao Zhang"
           ],
           "year": 2026,
+          "date": "2026-05",
           "journal": "Atmospheric Pollution Research",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -645,7 +682,8 @@
           "source": "ORCID",
           "author_position": 2,
           "auto_role": "corresponding",
-          "role": "corresponding"
+          "role": "corresponding",
+          "selected": false
         },
         {
           "id": "47647c031036de4f",
@@ -657,6 +695,7 @@
             "Hui Zeng"
           ],
           "year": 2026,
+          "date": "2026-11",
           "journal": "Landscape and Urban Planning",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -673,7 +712,8 @@
           "source": "ORCID",
           "author_position": 1,
           "auto_role": "first",
-          "role": "first"
+          "role": "first",
+          "selected": true
         }
       ]
     },
@@ -691,6 +731,7 @@
             "Hui Zeng"
           ],
           "year": 2025,
+          "date": "2025-07",
           "journal": "Environmental Impact Assessment Review",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -707,7 +748,8 @@
           "source": "ORCID",
           "author_position": 1,
           "auto_role": "first",
-          "role": "first"
+          "role": "first",
+          "selected": true
         },
         {
           "id": "280c505041e090cb",
@@ -725,6 +767,7 @@
             "Yinkang Zhou"
           ],
           "year": 2025,
+          "date": "2025-10",
           "journal": "Sustainable Cities and Society",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -741,7 +784,8 @@
           "source": "ORCID",
           "author_position": 5,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "ce5f039bbf577bca",
@@ -756,6 +800,7 @@
             "Maomao Zhang"
           ],
           "year": 2025,
+          "date": "2025-01-28",
           "journal": "Sustainability",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -772,7 +817,8 @@
           "source": "ORCID",
           "author_position": 4,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "b2346d8826b0fa0d",
@@ -789,6 +835,7 @@
             "Ruidi Yuan"
           ],
           "year": 2025,
+          "date": "2025-05",
           "journal": "Sustainable Cities and Society",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -805,7 +852,8 @@
           "source": "ORCID",
           "author_position": 2,
           "auto_role": "corresponding",
-          "role": "corresponding"
+          "role": "corresponding",
+          "selected": true
         },
         {
           "id": "462f70c3b3b288dc",
@@ -820,6 +868,7 @@
             "Maomao Zhang"
           ],
           "year": 2025,
+          "date": "2025-03",
           "journal": "Land",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -836,7 +885,8 @@
           "source": "ORCID",
           "author_position": 4,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "6e899bc4c9681069",
@@ -850,6 +900,7 @@
             "Chunguang Hu"
           ],
           "year": 2025,
+          "date": "2025-01",
           "journal": "Land",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -866,7 +917,8 @@
           "source": "ORCID",
           "author_position": 4,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "df4dc11018465257",
@@ -878,6 +930,7 @@
             "Hui Zeng"
           ],
           "year": 2025,
+          "date": "2025-05",
           "journal": "Sustainable Cities and Society",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -894,7 +947,8 @@
           "source": "ORCID",
           "author_position": 1,
           "auto_role": "first",
-          "role": "first"
+          "role": "first",
+          "selected": true
         },
         {
           "id": "7998699a2d73900c",
@@ -907,6 +961,7 @@
             "Ma, Jun"
           ],
           "year": 2025,
+          "date": "2025",
           "journal": "Proceedings of International Geoscience and Remote Sensing Symposium (IGARSS)",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -923,7 +978,8 @@
           "source": "ORCID",
           "author_position": 2,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "fcc55bbeec9e28f8",
@@ -941,6 +997,7 @@
             "Jianqing Zhao"
           ],
           "year": 2025,
+          "date": "2025-11",
           "journal": "Energy and Buildings",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -957,7 +1014,8 @@
           "source": "ORCID",
           "author_position": 1,
           "auto_role": "first",
-          "role": "first"
+          "role": "first",
+          "selected": true
         }
       ]
     },
@@ -976,6 +1034,7 @@
             "Chunguang Hu"
           ],
           "year": 2024,
+          "date": "2024-04-29",
           "journal": "Sustainability",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -992,7 +1051,8 @@
           "source": "ORCID",
           "author_position": 3,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "0f150aea60432364",
@@ -1009,6 +1069,7 @@
             "Maomao Zhang"
           ],
           "year": 2024,
+          "date": "2024-10-02",
           "journal": "Applied Sciences",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1025,7 +1086,8 @@
           "source": "ORCID",
           "author_position": 6,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "ec52df4e2cf33381",
@@ -1038,6 +1100,7 @@
             "Yucheng Sun"
           ],
           "year": 2024,
+          "date": "2024-09-11",
           "journal": "Sustainability",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1054,7 +1117,8 @@
           "source": "ORCID",
           "author_position": 2,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "f91c65f7f61052c7",
@@ -1073,6 +1137,7 @@
             "Aşır Yüksel Kaya"
           ],
           "year": 2024,
+          "date": "2024-11-14",
           "journal": "Atmosphere",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1089,7 +1154,8 @@
           "source": "ORCID",
           "author_position": 4,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "6bee39bd732cd387",
@@ -1106,6 +1172,7 @@
             "Guozhen Xia"
           ],
           "year": 2024,
+          "date": "2024-11",
           "journal": "Land",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1122,7 +1189,8 @@
           "source": "ORCID",
           "author_position": 3,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "bb1ec4238f33ffbc",
@@ -1138,6 +1206,7 @@
             "Jianqing Zhao"
           ],
           "year": 2024,
+          "date": "2024-12",
           "journal": "Sustainable Cities and Society",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1154,7 +1223,8 @@
           "source": "ORCID",
           "author_position": 1,
           "auto_role": "first",
-          "role": "first"
+          "role": "first",
+          "selected": true
         },
         {
           "id": "2a2026d0d1de6ebf",
@@ -1169,6 +1239,7 @@
             "李卓起"
           ],
           "year": 2024,
+          "date": "2024",
           "journal": "美丽中国，共建共治共享——2024中国城市规划年会论文集（19山地城乡规划）",
           "type": "conference-paper",
           "type_label": "会议论文",
@@ -1185,7 +1256,8 @@
           "source": "ORCID",
           "author_position": 0,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "d6a10f6cab2618b9",
@@ -1198,6 +1270,7 @@
             "胡纯广"
           ],
           "year": 2024,
+          "date": "2024",
           "journal": "美丽中国，共建共治共享——2024中国城市规划年会论文集（09城市生态规划）",
           "type": "conference-paper",
           "type_label": "会议论文",
@@ -1214,7 +1287,8 @@
           "source": "ORCID",
           "author_position": 0,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "1c0cb16ec77849e9",
@@ -1227,6 +1301,7 @@
             "胡纯广"
           ],
           "year": 2024,
+          "date": "2024",
           "journal": "美丽中国，共建共治共享——2024中国城市规划年会论文集（09城市生态规划）",
           "type": "conference-paper",
           "type_label": "会议论文",
@@ -1243,7 +1318,8 @@
           "source": "ORCID",
           "author_position": 0,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         }
       ]
     },
@@ -1262,6 +1338,7 @@
             "Zhiyong Wang"
           ],
           "year": 2023,
+          "date": "2023-08-31",
           "journal": "Frontiers in Earth Science",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1278,7 +1355,8 @@
           "source": "ORCID",
           "author_position": 1,
           "auto_role": "first",
-          "role": "first"
+          "role": "first",
+          "selected": false
         },
         {
           "id": "4c876d09685b1a9f",
@@ -1291,6 +1369,7 @@
             "Yushuo Zhang"
           ],
           "year": 2023,
+          "date": "2023-11-22",
           "journal": "Chinese Geographical Science",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1307,7 +1386,8 @@
           "source": "ORCID",
           "author_position": 2,
           "auto_role": "corresponding",
-          "role": "corresponding"
+          "role": "corresponding",
+          "selected": true
         },
         {
           "id": "454d787585e4f1a4",
@@ -1319,6 +1399,7 @@
             "胡纯广"
           ],
           "year": 2023,
+          "date": "2023",
           "journal": "人民城市，规划赋能——2023中国城市规划年会论文集（05城市规划新技术应用）",
           "type": "conference-paper",
           "type_label": "会议论文",
@@ -1335,7 +1416,8 @@
           "source": "ORCID",
           "author_position": 0,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "7f38118c84cede45",
@@ -1347,6 +1429,7 @@
             "王智勇"
           ],
           "year": 2023,
+          "date": "2023",
           "journal": "人民城市，规划赋能——2022中国城市规划年会论文集（08城市生态规划）",
           "type": "conference-paper",
           "type_label": "会议论文",
@@ -1363,7 +1446,8 @@
           "source": "ORCID",
           "author_position": 0,
           "auto_role": "coauthor",
-          "role": "first"
+          "role": "first",
+          "selected": false
         },
         {
           "id": "224df2c9faeea016",
@@ -1376,6 +1460,7 @@
             "黄高流"
           ],
           "year": 2023,
+          "date": "2023",
           "journal": "人民城市，规划赋能——2023中国城市规划年会论文集（05城市规划新技术应用）",
           "type": "conference-paper",
           "type_label": "会议论文",
@@ -1392,7 +1477,8 @@
           "source": "ORCID",
           "author_position": 0,
           "auto_role": "coauthor",
-          "role": "first"
+          "role": "first",
+          "selected": false
         },
         {
           "id": "86d3a0d445da72f1",
@@ -1404,6 +1490,7 @@
             "王智勇"
           ],
           "year": 2023,
+          "date": "2023",
           "journal": "人民城市，规划赋能——2023中国城市规划年会论文集（08城市生态规划）",
           "type": "conference-paper",
           "type_label": "会议论文",
@@ -1420,7 +1507,8 @@
           "source": "ORCID",
           "author_position": 0,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         }
       ]
     },
@@ -1441,6 +1529,7 @@
             "Jingxiang Zhang"
           ],
           "year": 2022,
+          "date": "2022-01-29",
           "journal": "Land",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1457,7 +1546,8 @@
           "source": "ORCID",
           "author_position": 1,
           "auto_role": "first",
-          "role": "first"
+          "role": "first",
+          "selected": false
         },
         {
           "id": "f62aaeefad71f7b1",
@@ -1471,6 +1561,7 @@
             "Yichen Ding"
           ],
           "year": 2022,
+          "date": "2022-12-03",
           "journal": "International Journal of Environmental Research and Public Health",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1487,7 +1578,8 @@
           "source": "ORCID",
           "author_position": 1,
           "auto_role": "first",
-          "role": "first"
+          "role": "first",
+          "selected": false
         },
         {
           "id": "da8629cfd3b5e58d",
@@ -1500,6 +1592,7 @@
             "Jianxiong Li"
           ],
           "year": 2022,
+          "date": "2022-12-02",
           "journal": "International Journal of Environmental Research and Public Health",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1516,7 +1609,8 @@
           "source": "ORCID",
           "author_position": 2,
           "auto_role": "corresponding",
-          "role": "corresponding"
+          "role": "corresponding",
+          "selected": false
         },
         {
           "id": "27a7cad8c0f69001",
@@ -1531,6 +1625,7 @@
             "Dongqi Sun"
           ],
           "year": 2022,
+          "date": "2022-07-14",
           "journal": "Frontiers in Environmental Science",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1547,7 +1642,8 @@
           "source": "ORCID",
           "author_position": 1,
           "auto_role": "first",
-          "role": "first"
+          "role": "first",
+          "selected": false
         },
         {
           "id": "2f234727482eefc9",
@@ -1559,6 +1655,7 @@
             "He Li"
           ],
           "year": 2022,
+          "date": "2022-11-29",
           "journal": "Remote Sensing",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1575,7 +1672,8 @@
           "source": "ORCID",
           "author_position": 1,
           "auto_role": "first",
-          "role": "first"
+          "role": "first",
+          "selected": false
         },
         {
           "id": "3d87256aeab5bfb7",
@@ -1590,6 +1688,7 @@
             "Jingxiang Zhang"
           ],
           "year": 2022,
+          "date": "2022-03-06",
           "journal": "Remote Sensing",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1606,7 +1705,8 @@
           "source": "ORCID",
           "author_position": 3,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "a5b21eac8ac3c15d",
@@ -1623,6 +1723,7 @@
             "Yidan Chen"
           ],
           "year": 2022,
+          "date": "2022-10-18",
           "journal": "Land",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1639,7 +1740,8 @@
           "source": "ORCID",
           "author_position": 6,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "fe26b1e3d1dc77cc",
@@ -1654,6 +1756,7 @@
             "林颖"
           ],
           "year": 2022,
+          "date": "2022",
           "journal": "规划师",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1670,7 +1773,8 @@
           "source": "ORCID",
           "author_position": 0,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "bbdaf25686cddecf",
@@ -1684,6 +1788,7 @@
             "邱岚"
           ],
           "year": 2022,
+          "date": "2022",
           "journal": "规划师",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1700,7 +1805,8 @@
           "source": "ORCID",
           "author_position": 0,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         },
         {
           "id": "65866fbf4ef6cdfd",
@@ -1714,6 +1820,7 @@
             "刘合林"
           ],
           "year": 2022,
+          "date": "2022",
           "journal": "规划师",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1730,7 +1837,8 @@
           "source": "ORCID",
           "author_position": 0,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         }
       ]
     },
@@ -1751,6 +1859,7 @@
             "Jingxiang Zhang"
           ],
           "year": 2021,
+          "date": "2021",
           "journal": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1767,7 +1876,8 @@
           "source": "ORCID",
           "author_position": 2,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         }
       ]
     },
@@ -1786,6 +1896,7 @@
             "胡纯广"
           ],
           "year": 2020,
+          "date": "2020",
           "journal": "城市问题",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1802,7 +1913,8 @@
           "source": "ORCID",
           "author_position": 0,
           "auto_role": "coauthor",
-          "role": "coauthor"
+          "role": "coauthor",
+          "selected": false
         }
       ]
     },
@@ -1825,6 +1937,7 @@
             "李贺"
           ],
           "year": 2019,
+          "date": "2019",
           "journal": "资源与产业",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1841,7 +1954,8 @@
           "source": "ORCID",
           "author_position": 0,
           "auto_role": "coauthor",
-          "role": "first"
+          "role": "first",
+          "selected": false
         },
         {
           "id": "448c6e7dc5e5ab02",
@@ -1854,6 +1968,7 @@
             "于淑芹"
           ],
           "year": 2019,
+          "date": "2019",
           "journal": "江苏师范大学学报(自然科学版)",
           "type": "journal-article",
           "type_label": "期刊论文",
@@ -1870,7 +1985,8 @@
           "source": "ORCID",
           "author_position": 0,
           "auto_role": "coauthor",
-          "role": "first"
+          "role": "first",
+          "selected": false
         }
       ]
     }
@@ -1895,6 +2011,7 @@
         "Yinkang Zhou"
       ],
       "year": 2027,
+      "date": "2027-02",
       "journal": "Land Use Policy",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -1911,7 +2028,8 @@
       "source": "ORCID",
       "author_position": 10,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "0e81de039fc99670",
@@ -1924,6 +2042,7 @@
         "Hui Zeng"
       ],
       "year": 2026,
+      "date": "2026-05",
       "journal": "Remote Sensing of Environment",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -1940,7 +2059,8 @@
       "source": "ORCID",
       "author_position": 1,
       "auto_role": "first",
-      "role": "first"
+      "role": "first",
+      "selected": true
     },
     {
       "id": "7ce15db7038c4c95",
@@ -1965,6 +2085,7 @@
         "Zhuo Chen"
       ],
       "year": 2026,
+      "date": "2026-10-06",
       "journal": "Environmental Science & Technology",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -1981,7 +2102,8 @@
       "source": "ORCID",
       "author_position": 10,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "aadeb9dbfdcea5b1",
@@ -1998,6 +2120,7 @@
         "Zhuoxian Liu"
       ],
       "year": 2026,
+      "date": "2026-10-01",
       "journal": "Frontiers in Environmental Science",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2014,7 +2137,8 @@
       "source": "ORCID",
       "author_position": 3,
       "auto_role": "corresponding",
-      "role": "corresponding"
+      "role": "corresponding",
+      "selected": false
     },
     {
       "id": "4524ccd457a54240",
@@ -2031,6 +2155,7 @@
         "Zhang, Jinguang"
       ],
       "year": 2026,
+      "date": "2026",
       "journal": "Environmental Impact Assessment Review",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2047,7 +2172,8 @@
       "source": "ORCID",
       "author_position": 6,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "477b90b0657afc80",
@@ -2063,6 +2189,7 @@
         "Enqing Chen"
       ],
       "year": 2026,
+      "date": "2026-01",
       "journal": "Advances in Space Research",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2079,7 +2206,8 @@
       "source": "ORCID",
       "author_position": 3,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "ea08854281c3647b",
@@ -2093,6 +2221,7 @@
         "Hui Zeng"
       ],
       "year": 2026,
+      "date": "2026-07-14",
       "journal": "Ecological Processes",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2109,7 +2238,8 @@
       "source": "ORCID",
       "author_position": 2,
       "auto_role": "corresponding",
-      "role": "corresponding"
+      "role": "corresponding",
+      "selected": true
     },
     {
       "id": "4e4e1add18cf6bd7",
@@ -2127,6 +2257,7 @@
         "Houbao Fan"
       ],
       "year": 2026,
+      "date": "2026-02-24",
       "journal": "Environment, Development and Sustainability",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2143,7 +2274,8 @@
       "source": "ORCID",
       "author_position": 7,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "76d8d86f3337718f",
@@ -2158,6 +2290,7 @@
         "Maomao Zhang"
       ],
       "year": 2026,
+      "date": "2026-11",
       "journal": "Advances in Space Research",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2174,7 +2307,8 @@
       "source": "ORCID",
       "author_position": 3,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "b9ab5833cf4861b1",
@@ -2188,6 +2322,7 @@
         "Luyao Wang"
       ],
       "year": 2026,
+      "date": "2026-02",
       "journal": "Building and Environment",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2204,7 +2339,8 @@
       "source": "ORCID",
       "author_position": 3,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "291624d26982ba80",
@@ -2218,6 +2354,7 @@
         "Hui Zeng"
       ],
       "year": 2026,
+      "date": "2026-07",
       "journal": "International Journal of Digital Earth",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2234,7 +2371,8 @@
       "source": "ORCID",
       "author_position": 2,
       "auto_role": "corresponding",
-      "role": "corresponding"
+      "role": "corresponding",
+      "selected": true
     },
     {
       "id": "a6cd4582896caec1",
@@ -2250,6 +2388,7 @@
         "Houbao Fan"
       ],
       "year": 2026,
+      "date": "2026-06",
       "journal": "Urban Climate",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2266,7 +2405,8 @@
       "source": "ORCID",
       "author_position": 5,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "be33d1f8407573a7",
@@ -2287,6 +2427,7 @@
         "Zhou Gu"
       ],
       "year": 2026,
+      "date": "2026",
       "journal": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2303,7 +2444,8 @@
       "source": "ORCID",
       "author_position": 6,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "2f673805536e24b8",
@@ -2319,6 +2461,7 @@
         "Hui Zeng"
       ],
       "year": 2026,
+      "date": "2026-07-02",
       "journal": "International Journal of Sustainable Development &  World Ecology",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2335,7 +2478,8 @@
       "source": "ORCID",
       "author_position": 2,
       "auto_role": "corresponding",
-      "role": "corresponding"
+      "role": "corresponding",
+      "selected": true
     },
     {
       "id": "0bdc64a9f35e5180",
@@ -2347,6 +2491,7 @@
         "Hui Zeng"
       ],
       "year": 2026,
+      "date": "2026-12",
       "journal": "Cities",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2363,7 +2508,8 @@
       "source": "ORCID",
       "author_position": 1,
       "auto_role": "first",
-      "role": "first"
+      "role": "first",
+      "selected": true
     },
     {
       "id": "97d5aa1b5c2ec9ed",
@@ -2381,6 +2527,7 @@
         "Jianqing Zhao"
       ],
       "year": 2026,
+      "date": "2026-09",
       "journal": "Energy and Buildings",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2397,7 +2544,8 @@
       "source": "ORCID",
       "author_position": 1,
       "auto_role": "first",
-      "role": "first"
+      "role": "first",
+      "selected": true
     },
     {
       "id": "04883cb9e6180fab",
@@ -2412,6 +2560,7 @@
         "Jinglin He"
       ],
       "year": 2026,
+      "date": "2026-03",
       "journal": "Environmental Pollution",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2428,7 +2577,8 @@
       "source": "ORCID",
       "author_position": 3,
       "auto_role": "corresponding",
-      "role": "corresponding"
+      "role": "corresponding",
+      "selected": true
     },
     {
       "id": "e08e469c26856d07",
@@ -2441,6 +2591,7 @@
         "Hui Zeng"
       ],
       "year": 2026,
+      "date": "2026-06",
       "journal": "Urban Forestry & Urban Greening",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2457,7 +2608,8 @@
       "source": "ORCID",
       "author_position": 1,
       "auto_role": "first",
-      "role": "first"
+      "role": "first",
+      "selected": true
     },
     {
       "id": "0443c0bcbb1e6222",
@@ -2471,6 +2623,7 @@
         "Maomao Zhang"
       ],
       "year": 2026,
+      "date": "2026-05",
       "journal": "Atmospheric Pollution Research",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2487,7 +2640,8 @@
       "source": "ORCID",
       "author_position": 2,
       "auto_role": "corresponding",
-      "role": "corresponding"
+      "role": "corresponding",
+      "selected": false
     },
     {
       "id": "47647c031036de4f",
@@ -2499,6 +2653,7 @@
         "Hui Zeng"
       ],
       "year": 2026,
+      "date": "2026-11",
       "journal": "Landscape and Urban Planning",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2515,7 +2670,8 @@
       "source": "ORCID",
       "author_position": 1,
       "auto_role": "first",
-      "role": "first"
+      "role": "first",
+      "selected": true
     },
     {
       "id": "1a33d759434e5536",
@@ -2527,6 +2683,7 @@
         "Hui Zeng"
       ],
       "year": 2025,
+      "date": "2025-07",
       "journal": "Environmental Impact Assessment Review",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2543,7 +2700,8 @@
       "source": "ORCID",
       "author_position": 1,
       "auto_role": "first",
-      "role": "first"
+      "role": "first",
+      "selected": true
     },
     {
       "id": "280c505041e090cb",
@@ -2561,6 +2719,7 @@
         "Yinkang Zhou"
       ],
       "year": 2025,
+      "date": "2025-10",
       "journal": "Sustainable Cities and Society",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2577,7 +2736,8 @@
       "source": "ORCID",
       "author_position": 5,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "ce5f039bbf577bca",
@@ -2592,6 +2752,7 @@
         "Maomao Zhang"
       ],
       "year": 2025,
+      "date": "2025-01-28",
       "journal": "Sustainability",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2608,7 +2769,8 @@
       "source": "ORCID",
       "author_position": 4,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "b2346d8826b0fa0d",
@@ -2625,6 +2787,7 @@
         "Ruidi Yuan"
       ],
       "year": 2025,
+      "date": "2025-05",
       "journal": "Sustainable Cities and Society",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2641,7 +2804,8 @@
       "source": "ORCID",
       "author_position": 2,
       "auto_role": "corresponding",
-      "role": "corresponding"
+      "role": "corresponding",
+      "selected": true
     },
     {
       "id": "462f70c3b3b288dc",
@@ -2656,6 +2820,7 @@
         "Maomao Zhang"
       ],
       "year": 2025,
+      "date": "2025-03",
       "journal": "Land",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2672,7 +2837,8 @@
       "source": "ORCID",
       "author_position": 4,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "6e899bc4c9681069",
@@ -2686,6 +2852,7 @@
         "Chunguang Hu"
       ],
       "year": 2025,
+      "date": "2025-01",
       "journal": "Land",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2702,7 +2869,8 @@
       "source": "ORCID",
       "author_position": 4,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "df4dc11018465257",
@@ -2714,6 +2882,7 @@
         "Hui Zeng"
       ],
       "year": 2025,
+      "date": "2025-05",
       "journal": "Sustainable Cities and Society",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2730,7 +2899,8 @@
       "source": "ORCID",
       "author_position": 1,
       "auto_role": "first",
-      "role": "first"
+      "role": "first",
+      "selected": true
     },
     {
       "id": "7998699a2d73900c",
@@ -2743,6 +2913,7 @@
         "Ma, Jun"
       ],
       "year": 2025,
+      "date": "2025",
       "journal": "Proceedings of International Geoscience and Remote Sensing Symposium (IGARSS)",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2759,7 +2930,8 @@
       "source": "ORCID",
       "author_position": 2,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "fcc55bbeec9e28f8",
@@ -2777,6 +2949,7 @@
         "Jianqing Zhao"
       ],
       "year": 2025,
+      "date": "2025-11",
       "journal": "Energy and Buildings",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2793,7 +2966,8 @@
       "source": "ORCID",
       "author_position": 1,
       "auto_role": "first",
-      "role": "first"
+      "role": "first",
+      "selected": true
     },
     {
       "id": "03f7bc2ceaa0af23",
@@ -2806,6 +2980,7 @@
         "Chunguang Hu"
       ],
       "year": 2024,
+      "date": "2024-04-29",
       "journal": "Sustainability",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2822,7 +2997,8 @@
       "source": "ORCID",
       "author_position": 3,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "0f150aea60432364",
@@ -2839,6 +3015,7 @@
         "Maomao Zhang"
       ],
       "year": 2024,
+      "date": "2024-10-02",
       "journal": "Applied Sciences",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2855,7 +3032,8 @@
       "source": "ORCID",
       "author_position": 6,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "ec52df4e2cf33381",
@@ -2868,6 +3046,7 @@
         "Yucheng Sun"
       ],
       "year": 2024,
+      "date": "2024-09-11",
       "journal": "Sustainability",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2884,7 +3063,8 @@
       "source": "ORCID",
       "author_position": 2,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "f91c65f7f61052c7",
@@ -2903,6 +3083,7 @@
         "Aşır Yüksel Kaya"
       ],
       "year": 2024,
+      "date": "2024-11-14",
       "journal": "Atmosphere",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2919,7 +3100,8 @@
       "source": "ORCID",
       "author_position": 4,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "6bee39bd732cd387",
@@ -2936,6 +3118,7 @@
         "Guozhen Xia"
       ],
       "year": 2024,
+      "date": "2024-11",
       "journal": "Land",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2952,7 +3135,8 @@
       "source": "ORCID",
       "author_position": 3,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "bb1ec4238f33ffbc",
@@ -2968,6 +3152,7 @@
         "Jianqing Zhao"
       ],
       "year": 2024,
+      "date": "2024-12",
       "journal": "Sustainable Cities and Society",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -2984,7 +3169,8 @@
       "source": "ORCID",
       "author_position": 1,
       "auto_role": "first",
-      "role": "first"
+      "role": "first",
+      "selected": true
     },
     {
       "id": "2a2026d0d1de6ebf",
@@ -2999,6 +3185,7 @@
         "李卓起"
       ],
       "year": 2024,
+      "date": "2024",
       "journal": "美丽中国，共建共治共享——2024中国城市规划年会论文集（19山地城乡规划）",
       "type": "conference-paper",
       "type_label": "会议论文",
@@ -3015,7 +3202,8 @@
       "source": "ORCID",
       "author_position": 0,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "d6a10f6cab2618b9",
@@ -3028,6 +3216,7 @@
         "胡纯广"
       ],
       "year": 2024,
+      "date": "2024",
       "journal": "美丽中国，共建共治共享——2024中国城市规划年会论文集（09城市生态规划）",
       "type": "conference-paper",
       "type_label": "会议论文",
@@ -3044,7 +3233,8 @@
       "source": "ORCID",
       "author_position": 0,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "1c0cb16ec77849e9",
@@ -3057,6 +3247,7 @@
         "胡纯广"
       ],
       "year": 2024,
+      "date": "2024",
       "journal": "美丽中国，共建共治共享——2024中国城市规划年会论文集（09城市生态规划）",
       "type": "conference-paper",
       "type_label": "会议论文",
@@ -3073,7 +3264,8 @@
       "source": "ORCID",
       "author_position": 0,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "25858b7b1201d7b8",
@@ -3086,6 +3278,7 @@
         "Zhiyong Wang"
       ],
       "year": 2023,
+      "date": "2023-08-31",
       "journal": "Frontiers in Earth Science",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3102,7 +3295,8 @@
       "source": "ORCID",
       "author_position": 1,
       "auto_role": "first",
-      "role": "first"
+      "role": "first",
+      "selected": false
     },
     {
       "id": "4c876d09685b1a9f",
@@ -3115,6 +3309,7 @@
         "Yushuo Zhang"
       ],
       "year": 2023,
+      "date": "2023-11-22",
       "journal": "Chinese Geographical Science",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3131,7 +3326,8 @@
       "source": "ORCID",
       "author_position": 2,
       "auto_role": "corresponding",
-      "role": "corresponding"
+      "role": "corresponding",
+      "selected": true
     },
     {
       "id": "454d787585e4f1a4",
@@ -3143,6 +3339,7 @@
         "胡纯广"
       ],
       "year": 2023,
+      "date": "2023",
       "journal": "人民城市，规划赋能——2023中国城市规划年会论文集（05城市规划新技术应用）",
       "type": "conference-paper",
       "type_label": "会议论文",
@@ -3159,7 +3356,8 @@
       "source": "ORCID",
       "author_position": 0,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "7f38118c84cede45",
@@ -3171,6 +3369,7 @@
         "王智勇"
       ],
       "year": 2023,
+      "date": "2023",
       "journal": "人民城市，规划赋能——2022中国城市规划年会论文集（08城市生态规划）",
       "type": "conference-paper",
       "type_label": "会议论文",
@@ -3187,7 +3386,8 @@
       "source": "ORCID",
       "author_position": 0,
       "auto_role": "coauthor",
-      "role": "first"
+      "role": "first",
+      "selected": false
     },
     {
       "id": "224df2c9faeea016",
@@ -3200,6 +3400,7 @@
         "黄高流"
       ],
       "year": 2023,
+      "date": "2023",
       "journal": "人民城市，规划赋能——2023中国城市规划年会论文集（05城市规划新技术应用）",
       "type": "conference-paper",
       "type_label": "会议论文",
@@ -3216,7 +3417,8 @@
       "source": "ORCID",
       "author_position": 0,
       "auto_role": "coauthor",
-      "role": "first"
+      "role": "first",
+      "selected": false
     },
     {
       "id": "86d3a0d445da72f1",
@@ -3228,6 +3430,7 @@
         "王智勇"
       ],
       "year": 2023,
+      "date": "2023",
       "journal": "人民城市，规划赋能——2023中国城市规划年会论文集（08城市生态规划）",
       "type": "conference-paper",
       "type_label": "会议论文",
@@ -3244,7 +3447,8 @@
       "source": "ORCID",
       "author_position": 0,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "a7812286451223aa",
@@ -3259,6 +3463,7 @@
         "Jingxiang Zhang"
       ],
       "year": 2022,
+      "date": "2022-01-29",
       "journal": "Land",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3275,7 +3480,8 @@
       "source": "ORCID",
       "author_position": 1,
       "auto_role": "first",
-      "role": "first"
+      "role": "first",
+      "selected": false
     },
     {
       "id": "f62aaeefad71f7b1",
@@ -3289,6 +3495,7 @@
         "Yichen Ding"
       ],
       "year": 2022,
+      "date": "2022-12-03",
       "journal": "International Journal of Environmental Research and Public Health",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3305,7 +3512,8 @@
       "source": "ORCID",
       "author_position": 1,
       "auto_role": "first",
-      "role": "first"
+      "role": "first",
+      "selected": false
     },
     {
       "id": "da8629cfd3b5e58d",
@@ -3318,6 +3526,7 @@
         "Jianxiong Li"
       ],
       "year": 2022,
+      "date": "2022-12-02",
       "journal": "International Journal of Environmental Research and Public Health",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3334,7 +3543,8 @@
       "source": "ORCID",
       "author_position": 2,
       "auto_role": "corresponding",
-      "role": "corresponding"
+      "role": "corresponding",
+      "selected": false
     },
     {
       "id": "27a7cad8c0f69001",
@@ -3349,6 +3559,7 @@
         "Dongqi Sun"
       ],
       "year": 2022,
+      "date": "2022-07-14",
       "journal": "Frontiers in Environmental Science",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3365,7 +3576,8 @@
       "source": "ORCID",
       "author_position": 1,
       "auto_role": "first",
-      "role": "first"
+      "role": "first",
+      "selected": false
     },
     {
       "id": "2f234727482eefc9",
@@ -3377,6 +3589,7 @@
         "He Li"
       ],
       "year": 2022,
+      "date": "2022-11-29",
       "journal": "Remote Sensing",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3393,7 +3606,8 @@
       "source": "ORCID",
       "author_position": 1,
       "auto_role": "first",
-      "role": "first"
+      "role": "first",
+      "selected": false
     },
     {
       "id": "3d87256aeab5bfb7",
@@ -3408,6 +3622,7 @@
         "Jingxiang Zhang"
       ],
       "year": 2022,
+      "date": "2022-03-06",
       "journal": "Remote Sensing",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3424,7 +3639,8 @@
       "source": "ORCID",
       "author_position": 3,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "a5b21eac8ac3c15d",
@@ -3441,6 +3657,7 @@
         "Yidan Chen"
       ],
       "year": 2022,
+      "date": "2022-10-18",
       "journal": "Land",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3457,7 +3674,8 @@
       "source": "ORCID",
       "author_position": 6,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "fe26b1e3d1dc77cc",
@@ -3472,6 +3690,7 @@
         "林颖"
       ],
       "year": 2022,
+      "date": "2022",
       "journal": "规划师",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3488,7 +3707,8 @@
       "source": "ORCID",
       "author_position": 0,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "bbdaf25686cddecf",
@@ -3502,6 +3722,7 @@
         "邱岚"
       ],
       "year": 2022,
+      "date": "2022",
       "journal": "规划师",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3518,7 +3739,8 @@
       "source": "ORCID",
       "author_position": 0,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "65866fbf4ef6cdfd",
@@ -3532,6 +3754,7 @@
         "刘合林"
       ],
       "year": 2022,
+      "date": "2022",
       "journal": "规划师",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3548,7 +3771,8 @@
       "source": "ORCID",
       "author_position": 0,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "51a9acc15b20c07d",
@@ -3563,6 +3787,7 @@
         "Jingxiang Zhang"
       ],
       "year": 2021,
+      "date": "2021",
       "journal": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3579,7 +3804,8 @@
       "source": "ORCID",
       "author_position": 2,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "16e9b8577373cc02",
@@ -3592,6 +3818,7 @@
         "胡纯广"
       ],
       "year": 2020,
+      "date": "2020",
       "journal": "城市问题",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3608,7 +3835,8 @@
       "source": "ORCID",
       "author_position": 0,
       "auto_role": "coauthor",
-      "role": "coauthor"
+      "role": "coauthor",
+      "selected": false
     },
     {
       "id": "9f0946b13133b50a",
@@ -3625,6 +3853,7 @@
         "李贺"
       ],
       "year": 2019,
+      "date": "2019",
       "journal": "资源与产业",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3641,7 +3870,8 @@
       "source": "ORCID",
       "author_position": 0,
       "auto_role": "coauthor",
-      "role": "first"
+      "role": "first",
+      "selected": false
     },
     {
       "id": "448c6e7dc5e5ab02",
@@ -3654,6 +3884,7 @@
         "于淑芹"
       ],
       "year": 2019,
+      "date": "2019",
       "journal": "江苏师范大学学报(自然科学版)",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3670,7 +3901,8 @@
       "source": "ORCID",
       "author_position": 0,
       "auto_role": "coauthor",
-      "role": "first"
+      "role": "first",
+      "selected": false
     }
   ],
   "selected": [
@@ -3684,6 +3916,7 @@
         "Hui Zeng"
       ],
       "year": 2026,
+      "date": "2026-11",
       "journal": "Landscape and Urban Planning",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3715,6 +3948,7 @@
         "Hui Zeng"
       ],
       "year": 2026,
+      "date": "2026-05",
       "journal": "Remote Sensing of Environment",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3745,6 +3979,7 @@
         "Hui Zeng"
       ],
       "year": 2025,
+      "date": "2025-07",
       "journal": "Environmental Impact Assessment Review",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3779,6 +4014,7 @@
         "Jianqing Zhao"
       ],
       "year": 2024,
+      "date": "2024-12",
       "journal": "Sustainable Cities and Society",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3809,6 +4045,7 @@
         "Hui Zeng"
       ],
       "year": 2025,
+      "date": "2025-05",
       "journal": "Sustainable Cities and Society",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3839,6 +4076,7 @@
         "Hui Zeng"
       ],
       "year": 2026,
+      "date": "2026-12",
       "journal": "Cities",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3870,6 +4108,7 @@
         "Hui Zeng"
       ],
       "year": 2026,
+      "date": "2026-06",
       "journal": "Urban Forestry & Urban Greening",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3906,6 +4145,7 @@
         "Jianqing Zhao"
       ],
       "year": 2026,
+      "date": "2026-09",
       "journal": "Energy and Buildings",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3942,6 +4182,7 @@
         "Jianqing Zhao"
       ],
       "year": 2025,
+      "date": "2025-11",
       "journal": "Energy and Buildings",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -3977,6 +4218,7 @@
         "Ruidi Yuan"
       ],
       "year": 2025,
+      "date": "2025-05",
       "journal": "Sustainable Cities and Society",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -4009,6 +4251,7 @@
         "Hui Zeng"
       ],
       "year": 2026,
+      "date": "2026-07",
       "journal": "International Journal of Digital Earth",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -4043,6 +4286,7 @@
         "Hui Zeng"
       ],
       "year": 2026,
+      "date": "2026-07-02",
       "journal": "International Journal of Sustainable Development &  World Ecology",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -4076,6 +4320,7 @@
         "Jinglin He"
       ],
       "year": 2026,
+      "date": "2026-03",
       "journal": "Environmental Pollution",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -4108,6 +4353,7 @@
         "Hui Zeng"
       ],
       "year": 2026,
+      "date": "2026-07-14",
       "journal": "Ecological Processes",
       "type": "journal-article",
       "type_label": "期刊论文",
@@ -4139,6 +4385,7 @@
         "Yushuo Zhang"
       ],
       "year": 2023,
+      "date": "2023-11-22",
       "journal": "Chinese Geographical Science",
       "type": "journal-article",
       "type_label": "期刊论文",

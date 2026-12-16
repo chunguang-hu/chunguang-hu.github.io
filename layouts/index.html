@@ -86,7 +86,7 @@
       </div>
     </div>
     <div class="pub-pane" id="pane-selected" role="tabpanel" aria-labelledby="tab-selected">
-      {{ partial "selected-publications.html" (dict "id" "pub-list-selected") }}
+      {{ partial "selected-publications.html" (dict "id" "pub-list-selected" "home" true "homeLimit" (site.Data.overrides.home_selected_limit | default 6)) }}
       <p class="source-note no-print">{{ T "selected_note" }}</p>
     </div>
     <div class="pub-pane" id="pane-recent" role="tabpanel" aria-labelledby="tab-recent" hidden>
@@ -95,6 +95,31 @@
     </div>
     <p class="more-link"><a href="{{ "publications/" | relLangURL }}">{{ T "more_pubs" (dict "total" site.Data.publications.total) }} <span aria-hidden="true">→</span></a></p>
   </section>
+
+  {{- /* 动态：人工维护的 news 与由一作/通讯论文自动派生的 auto_news 合并后按年月倒序 */ -}}
+  {{- $allNews := slice -}}
+  {{- range ($s.news | default (slice)) }}{{- $allNews = $allNews | append . }}{{- end -}}
+  {{- if ne (site.Data.overrides.auto_news_enabled | default true) false -}}
+    {{- range (site.Data.auto_news.items | default (slice)) }}{{- $allNews = $allNews | append . }}{{- end -}}
+  {{- end -}}
+  {{- if $allNews }}
+  <section class="section is-tinted" id="news">
+    <div class="section-head">
+      <p class="eyebrow">News</p>
+      <h2>{{ T "sec_news" }}</h2>
+      <p class="section-desc">{{ T "sec_news_desc" }}</p>
+    </div>
+    <ul class="timeline news-timeline">
+      {{- range first (site.Data.overrides.auto_news_limit | default 8) (sort $allNews "date" "desc") }}
+      <li>
+        <div class="t-head">{{ partial "lx.html" (dict "d" . "k" "text") }}{{ if eq .kind "auto" }}<span class="news-auto">{{ T "news_auto" }}</span>{{ end }}</div>
+        <div class="t-date">{{ .date }}</div>
+      </li>
+      {{- end }}
+    </ul>
+    <p class="source-note">{{ T "news_source" }}</p>
+  </section>
+  {{- end }}
 
   <section class="section">
     <div class="section-head">
@@ -121,26 +146,14 @@
         <h3>{{ T "service_review" }}</h3>
         {{- if and $rj $rj.available (gt (len $rj.items) 0) }}
         <p class="service-lead">{{ T "service_review_lead" (dict "reviews" $rj.total_reviews "journals" $rj.journal_count) | safeHTML }}{{ if and $rj.year_from $rj.year_to }}{{ T "year_range" (dict "from" $rj.year_from "to" $rj.year_to) }}{{ else }}{{ T "dot" }}{{ end }}</p>
-        {{ partial "review-journals.html" (dict "compact" true "limit" 6) }}
-        <p class="source-note"><a href="{{ "teaching/" | relLangURL }}#review-journals">{{ T "more_reviews" }} <span aria-hidden="true">→</span></a></p>
+        {{ partial "review-journals.html" (dict "compact" true "limit" 8) }}
+        <p class="source-note">{{ T "service_review_hint" }} <a href="{{ "teaching/" | relLangURL }}#review-journals">{{ T "more_reviews" }} <span aria-hidden="true">→</span></a></p>
         {{- else }}
         <p class="muted">{{ T "service_review_empty" }}</p>
         {{- end }}
       </div>
     </div>
   </section>
-
-  {{- with $s.news }}
-  <section class="section">
-    <div class="section-head">
-      <p class="eyebrow">News</p>
-      <h2>{{ T "sec_news" }}</h2>
-    </div>
-    <ul class="timeline">
-      {{- range . }}<li><div class="t-head">{{ partial "lx.html" (dict "d" . "k" "text") }}</div><div class="t-date">{{ .date }}</div></li>{{ end }}
-    </ul>
-  </section>
-  {{- end }}
 
 </div>
 {{ end }}

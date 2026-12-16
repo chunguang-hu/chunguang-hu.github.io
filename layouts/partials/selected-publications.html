@@ -1,12 +1,33 @@
-{{- /* 代表性成果：顺序由 build_data.py 按 overrides.selected 人工指定 + 影响力评分预计算，模板只负责渲染 */ -}}
+{{- /* 代表性成果：顺序由 build_data.py 按后台 selected_items 人工清单预计算，模板只负责渲染。
+      首页（home=true）默认展示前 homeLimit 篇，其余折叠在 details 中（无 JS 也能展开）。
+      板块本身已是代表作，因此传入 no_star 抑制冗余的 ★ 角标，只保留作者角色角标。 */ -}}
 {{- $sel := site.Data.publications.selected -}}
-{{- $limit := .limit | default 0 -}}
 {{- $id := .id | default "pub-list-selected" -}}
+{{- $home := .home | default false -}}
+{{- $limit := .limit | default 0 -}}
+{{- $homeLimit := .homeLimit | default 6 -}}
 {{- if and $limit (gt $limit 0) }}{{ $sel = first $limit $sel }}{{ end -}}
 {{- if $sel -}}
+  {{- $head := $sel -}}
+  {{- $rest := slice -}}
+  {{- if and $home (gt (len $sel) $homeLimit) -}}
+    {{- $head = first $homeLimit $sel -}}
+    {{- $rest = after $homeLimit $sel -}}
+  {{- end -}}
 <ul class="pub-list pub-list-selected" id="{{ $id }}">
-  {{- range $sel }}{{ partial "publication-item.html" . }}{{- end -}}
+  {{- range $head }}{{ partial "publication-item.html" (merge . (dict "no_star" true)) }}{{- end -}}
 </ul>
+{{- with $rest }}
+<details class="pub-expand no-print" id="pub-expand-selected">
+  <summary class="btn pub-expand-btn">
+    <span class="pub-expand-open">{{ T "expand_selected" (dict "count" (len $sel)) }}</span>
+    <span class="pub-expand-close">{{ T "collapse_selected" }}</span>
+  </summary>
+  <ul class="pub-list pub-list-selected pub-list-extra">
+    {{- range . }}{{ partial "publication-item.html" (merge . (dict "no_star" true)) }}{{- end -}}
+  </ul>
+</details>
+{{- end -}}
 {{- else -}}
 <p class="pub-empty">{{ T "pubs_empty" }}</p>
 {{- end -}}

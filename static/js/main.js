@@ -79,6 +79,13 @@
     if (location.hash === "#recent") activate("recent");
   })();
 
+  // 首页「展开全部代表作」：原生 details 折叠，无 JS 也可展开；#all-selected 可直达
+  (function () {
+    var d = document.getElementById("pub-expand-selected");
+    if (!d) return;
+    if (location.hash === "#all-selected") d.open = true;
+  })();
+
   var input = document.getElementById("pub-search");
   var yearSel = document.getElementById("pub-year");
   var typeSel = document.getElementById("pub-type");

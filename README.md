@@ -234,6 +234,10 @@ academic-site/
 | 设置代表性成果（顺序 = 展示顺序） | `data/overrides.json` 的 `selected_items`（后台自动维护）；`selected`（DOI 列表）为兼容回退 |
 | 隐藏征稿类条目 | `data/overrides.json` 的 `hidden` |
 | 标注第一 / 通讯作者（全站统一生效） | `data/overrides.json` 的 `role_overrides`（后台「全部成果与角色」自动维护）；`corresponding` 为兼容派生列表 |
+| 首页默认展示几篇代表作 / 其余折叠 | `data/overrides.json` 的 `home_selected_limit`（默认 6） |
+| 给代表作上传配图 | 后台编辑表单里的「代表性论文配图」；文件落到 `static/images/pubs/`，条目 `image` 字段写进 `selected_items` |
+| 首页精选哪些审稿期刊（及顺序） | `data/overrides.json` 的 `home_review_journals`（ISSN 数组，后台「首页审稿期刊」自动维护）；完整 63 刊在 `教学与服务` 页 |
+| 一作/通讯论文自动生成的动态 | `data/auto_news.json`（`build_data.py` 按 ORCID 发表年月派生）；开关与首页条数见 `auto_news_enabled` / `auto_news_limit` |
 | 给论文加中文标题、PDF、标签、备注 | `data/overrides.json` 的 `items`（按 DOI 索引） |
 | 补充 ORCID 未收录的成果 | `data/overrides.json` 的 `extra_items` |
 | 填 Google Scholar 官方引用数 | `data/scholar_manual.json` |
@@ -262,14 +266,22 @@ GitHub 本身就是本站的托管方与权限边界，直接用它做身份与�
 |---|---|
 | 挑选 / 添加 / 编辑 / 删除 / 调整顺序代表作 | `data/overrides.json` 的 `selected_items`（完整条目数组，顺序即展示顺序）与 `selected`（DOI 回退列表） |
 | **逐篇指定全部成果的本人角色（第一作者 / 通讯作者 / 一作兼通讯 / 合作作者 / 自动）** | `data/overrides.json` 的 `role_overrides`（`corresponding` 由它派生，兼容旧读取方） |
-| 发布 / 编辑 / 删除 / 排序动态 News | `data/site.json` 的 `news`（`date` / `text` / `text_en`） |
-| 候选成果库 / 生成数据 | `static/admin/candidates.json` 等由 `scripts/build_data.py` 自动生成；后台**不直接改**这些文件 |
+| **为单篇代表作上传配图**（JPG/PNG/WebP/GIF，< 4 MB） | `static/images/pubs/{doi或标题}.{ext}`；`selected_items` 该条目写入 `image`（相对 `static/` 的路径） |
+| **勾选 / 排序首页精选审稿期刊** | `data/overrides.json` 的 `home_review_journals`（按 ISSN 的数组，顺序即首页展示顺序） |
+| 发布 / 编辑 / 删除 / 排序动态 News | `data/site.json` 的 `news`（`date` / `text` / `text_en`）；另有按发表年月自动生成的动态，见下 |
+| 候选成果库 / 审稿期刊清单 / 生成数据 | `static/admin/candidates.json`、`static/admin/review_journals.json`、`data/auto_news.json` 等由 `scripts/build_data.py` 自动生成；后台**不直接改**这些文件 |
 
-**发布链路（关键）**：后台只提交 `data/overrides.json` 与 `data/site.json`。命中 `deploy-gh-pages.yml` 后，
-工作流会先安装 Python 并运行 `python -m scripts.build_data` 与 `python -m scripts.generate_cv`，把人工配置
-合并进 `data/publications.json`（首页 / 论文页 / CV / BibTeX 实际读取的文件）、角色角标、候选库与 CV PDF，
+**发布链路（关键）**：后台提交 `data/overrides.json`、`data/site.json`，以及（有配图时）`static/images/pubs/**`。
+命中 `deploy-gh-pages.yml` 后，工作流会先安装 Python 并运行 `python -m scripts.build_data` 与
+`python -m scripts.generate_cv`，把人工配置合并进 `data/publications.json`（首页 / 论文页 / CV / BibTeX
+实际读取的文件）、`data/auto_news.json`（自动动态）、角色角标、审稿精选、徽标缩写去重、候选库与 CV PDF，
 再把有实际变化的生成文件写回仓库（仅时间戳变化会被 `scripts/stage_generated.py` 忽略），最后用 `hugo` 构建部署。
 因此约 **2–3 分钟**后全站（含下载的 CV PDF）同步更新；若浏览器仍见旧内容请强制刷新。
+
+**自动动态**：`build_data.py` 会从 ORCID / OpenAlex 成果里筛出第一作者 / 通讯作者论文，按 `date` 的
+`YYYY.MM`（无月份则 `YYYY`）生成中英文动态写入 `data/auto_news.json`；首页把它与人工 `news` 合并、按年月倒序
+取前 `auto_news_limit` 条（默认 8），并标上「自动同步」。每次 ORCID 同步出现新的一作/通讯论文时，动态会
+自动更新，不需要在后台手工录入；可在 `overrides.json` 用 `auto_news_enabled: false` 关闭。
 
 **通讯作者说明**：ORCID 不提供通讯作者字段，OpenAlex 的 `is_corresponding` 覆盖也不完整，因此后台
 「全部成果与角色」标签页以 ORCID 作者位次自动判定第一作者，通讯作者由你逐篇指定（`role_overrides`）。
@@ -286,13 +298,18 @@ GitHub 本身就是本站的托管方与权限边界，直接用它做身份与�
 ## 6. 已实现的功能
 
 - 页面：首页、个人简介、研究方向、论文与引用、项目、教学与学术服务、CV/下载、联系方式
-- 审稿期刊：ORCID peer-review 按 ISSN 聚合，首页标签云 + 学术服务页完整排行；无数据时整块自动隐藏
+- 审稿期刊：ORCID peer-review 按 ISSN 聚合，首页仅展示后台精选的高声誉期刊（徽标缩写自动去重，如 EI / ECI / EIA），
+  完整 63 刊排行保留在学术服务页；无数据时整块自动隐藏
 - 视觉：主题配图（WebP）、内联矢量图标、衬线标题 + 无衬线正文、明暗双主题
-- 学术条目：作者（本人加粗）、期刊、DOI、全文/PDF、被引徽标、类型标签、精选标记
-- 代表作：首页「代表性成果」板块按后台维护的清单顺序置顶展示代表作，并提供「代表作 / 最新发表」切换标签；
-  `First Author` / `Corresponding Author` 角色角标覆盖首页、论文页与 CV；论文页精选区与 CV/PDF 代表作区同步置顶
+- 学术条目：作者（本人加粗）、期刊、DOI、全文/PDF、被引徽标、类型标签、代表作配图；
+  `★ 代表作` 只出现在「最新发表」与全量论文列表，代表作板块内不重复贴标
+- 代表作：首页「代表性成果」板块默认展示后台清单的前 6 篇，其余由「展开全部 N 篇代表作」折叠（无 JS 也可用），
+  并提供「代表作 / 最新发表」切换标签；`First Author` / `Corresponding Author` 角色角标覆盖首页、论文页与 CV；
+  论文页精选区与 CV/PDF 代表作区同步置顶
+- 动态 News：人工动态 + 由一作/通讯论文按发表年月自动派生的动态合并展示，按年月倒序，位置前移到代表作之后
 - 交互：移动端汉堡菜单、成果关键词搜索、年份/类型筛选、回到顶部、滚动阴影
-- 后台：`/admin/` 用 GitHub 账号登录，可挑选/添加/编辑/删除/排序代表作、逐篇维护全部成果的本人角色与发布动态 News，保存即自动重建发布
+- 后台：`/admin/` 用 GitHub 账号登录，可挑选/添加/编辑/删除/排序代表作、上传代表作配图、逐篇维护全部成果的
+  本人角色、勾选首页精选审稿期刊与发布动态 News，保存即自动重建发布
 - SEO：canonical、description、Open Graph、Twitter Card、`sitemap.xml`、`robots.txt`、
   `schema.org` Person / ProfilePage JSON-LD、Google Scholar 兼容的 `citation_*` 元信息
 - 响应式 / 可访问性：≤760px 单列、深色模式、跳转主内容链接、aria 标签、语义化标题

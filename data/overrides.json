@@ -280,7 +280,18 @@
     "武汉市土地利用演化仿真模拟及优化策略研究": "first",
     "10.3390/land14010153": "coauthor"
   },
+  "home_review_journals": [
+    "2210-6707",
+    "0195-9255",
+    "0360-1323",
+    "0959-6526",
+    "2212-0955",
+    "1569-8432"
+  ],
+  "auto_news_enabled": true,
+  "auto_news_limit": 8,
+  "home_selected_limit": 6,
   "items": {},
   "extra_items": [],
-  "notes": "按 DOI（小写）或标题作为 key。role_overrides 是后台「全部成果与角色」维护的本人角色覆盖（first / corresponding / both / coauthor），对首页、论文页、CV、PDF 全站生效；selected_items 为后台维护的代表作完整清单（顺序即展示顺序）；items 可用字段: title_zh, authors, featured, hidden, role, pdf_url, note, tags, year, journal。后台 /admin/ 可直接维护代表作、角色与 site.json 的 news，无需修改代码。"
+  "notes": "按 DOI（小写）或标题作为 key。role_overrides 是后台「全部成果与角色」维护的本人角色覆盖；selected_items 为代表作完整清单（顺序即展示顺序）；home_selected_limit 控制首页默认展示篇数，其余折叠；home_review_journals 按 ISSN 指定首页精选审稿期刊（完整 63 刊在教学与服务页）；auto_news_enabled / auto_news_limit 控制由一作/通讯论文按发表年月自动生成的动态；selected_items 条目可带 image 字段（相对 static 根的路径）。后台 /admin/ 可直接维护以上内容，无需修改代码。"
 }

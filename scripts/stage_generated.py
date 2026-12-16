@@ -22,11 +22,13 @@ ROOT = Path(__file__).resolve().parent.parent
 
 JSON_FILES = [
     "data/publications.json",
+    "data/auto_news.json",
     "data/metrics.json",
     "data/profile.json",
     "data/timeline.json",
     "data/review_journals.json",
     "static/admin/candidates.json",
+    "static/admin/review_journals.json",
 ]
 PDF_FILES = ["static/downloads/cv.pdf"]
 DATE_RE = re.compile(rb"\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?")

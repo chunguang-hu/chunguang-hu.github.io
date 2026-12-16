@@ -174,9 +174,34 @@
   "service": "auto",
   "news": [
     {
-      "date": "2026",
-      "text": "担任 Discover Cities、Asian Journal of Water, Environment and Pollution 等期刊客座编辑。",
-      "text_en": "Serving as Guest Editor for Discover Cities, Asian Journal of Water, Environment and Pollution, and other journals."
+      "date": "2026.12",
+      "text": "累计为 63 个期刊完成 316 次同行评审，含 Sustainable Cities and Society、Environmental Impact Assessment Review、Building and Environment 等领域主流期刊（ORCID 公开记录）。",
+      "text_en": "Completed 316 peer reviews across 63 journals, including leading venues such as Sustainable Cities and Society, Environmental Impact Assessment Review and Building and Environment (ORCID public record)."
+    },
+    {
+      "date": "2026.12",
+      "text": "2024 年发表于《Sustainable Cities and Society》的城市热环境论文被引突破 100 次（OpenAlex）。",
+      "text_en": "The 2024 Sustainable Cities and Society paper on the urban thermal environment surpassed 100 citations (OpenAlex)."
+    },
+    {
+      "date": "2026.11",
+      "text": "以第一作者在《Landscape and Urban Planning》发表城市热暴露风险网络研究，提出面向热不适缓解的网络分析框架。",
+      "text_en": "Published as first author in Landscape and Urban Planning a network-analysis study of urban heat exposure risk for mitigating thermal discomfort."
+    },
+    {
+      "date": "2026.05",
+      "text": "受邀担任 Asian Journal of Water, Environment and Pollution、Discover Cities 等期刊客座编辑。",
+      "text_en": "Invited to serve as Guest Editor for Asian Journal of Water, Environment and Pollution, Discover Cities, and other journals."
+    },
+    {
+      "date": "2025.11",
+      "text": "主持「基于网络模型的流域聚落热暴露风险识别与精准缓解」项目（中国矿业大学，2025.11–2026.12）。",
+      "text_en": "Principal Investigator of the project on network-model-based identification and targeted mitigation of heat exposure risk in watershed settlements (China University of Mining and Technology, Nov 2025 – Dec 2026)."
+    },
+    {
+      "date": "2024.04",
+      "text": "受聘担任 PLOS ONE Academic Editor。",
+      "text_en": "Appointed Academic Editor at PLOS ONE."
     }
   ]
 }

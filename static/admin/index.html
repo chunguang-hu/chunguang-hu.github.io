@@ -62,6 +62,13 @@
   details { margin-top: 14px; }
   summary { cursor: pointer; font-size: .86rem; color: var(--accent); }
   .order-num { color: var(--text-3); font-variant-numeric: tabular-nums; font-size: .8rem; min-width: 22px; }
+  .image-box { display: flex; align-items: center; gap: 12px; margin-top: 9px; }
+  .image-box img { width: 132px; height: 99px; object-fit: cover; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--bg-inset); }
+  .rev-row { display: flex; gap: 9px; align-items: center; padding: 9px 11px; border-bottom: 1px solid var(--line); font-size: .82rem; }
+  .rev-row:last-child { border-bottom: 0; }
+  .rev-row .rv-main { flex: 1; min-width: 0; }
+  .rev-row .rv-name { font-weight: 600; overflow-wrap: anywhere; }
+  .rev-row .rv-meta { color: var(--text-2); font-size: .76rem; margin-top: 2px; }
   @media (max-width: 640px) {
     .form-grid { grid-template-columns: minmax(0, 1fr); }
     .item-row { flex-wrap: wrap; }
@@ -97,7 +104,7 @@
       <input type="password" id="token" autocomplete="off" placeholder="github_pat_… 或 ghp_…" required>
       <div class="actions">
         <button class="btn btn-primary" type="submit" id="login-btn">登录</button>
-        <span class="hint">登录后即可维护「代表性成果」与「动态 News」，无需修改代码。</span>
+        <span class="hint">登录后即可维护代表作、角色、首页审稿期刊、配图与「动态 News」，无需修改代码。</span>
       </div>
     </form>
     <details>
@@ -117,9 +124,11 @@
     <div class="panel">
       <h2>网站内容</h2>
       <p class="hint">
-        左侧顺序即首页展示顺序。所有修改先存在本页草稿中，点击「保存并发布」才会提交到 GitHub 仓库的
-        <code>data/overrides.json</code> 与 <code>data/site.json</code>；随后 GitHub Actions 会自动运行数据构建脚本
-        （把配置合并进 <code>data/publications.json</code>、角色角标、候选库、BibTeX 与 CV PDF）并重新部署，
+        代表作清单的顺序即首页展示顺序：<strong>首页默认只显示前 6 篇</strong>，其余折叠在「展开全部代表作」按钮里，
+        论文页精选区与 CV 仍展示完整清单。所有修改先存在本页草稿中，点击「保存并发布」才会提交到 GitHub 仓库的
+        <code>data/overrides.json</code> 与 <code>data/site.json</code>（配图另存到 <code>static/images/pubs/</code>）；
+        随后 GitHub Actions 会自动运行数据构建脚本（把配置合并进 <code>data/publications.json</code>、
+        <code>data/auto_news.json</code>、角色角标、审稿精选、候选库、BibTeX 与 CV PDF）并重新部署，
         约 2–3 分钟后首页、论文页、CV 与下载文件一起更新。
       </p>
       <div class="actions">
@@ -133,13 +142,15 @@
     <div class="tabs" role="tablist">
       <button class="is-active" data-tab="pubs" role="tab">代表性成果</button>
       <button data-tab="roles" role="tab">全部成果与角色</button>
+      <button data-tab="reviews" role="tab">首页审稿期刊</button>
       <button data-tab="news" role="tab">动态 News</button>
     </div>
 
     <!-- 代表性成果 -->
     <div class="panel" id="tab-pubs">
       <h2>代表性成果清单 <span class="hint" id="pub-count"></span></h2>
-      <p class="hint">置顶展示在首页「代表作」标签与论文页精选区；第一作者 / 通讯作者角标由「角色」字段决定。</p>
+      <p class="hint">置顶展示在首页「代表作」标签与论文页精选区；第一作者 / 通讯作者角标由「角色」字段决定。
+        在编辑表单中可为单篇上传配图（首页与论文页精选区显示缩略图）。<strong>首页默认展示前 6 篇</strong>，其余由折叠按钮展开。</p>
       <div id="pub-list"></div>
 
       <h3>从成果库挑选</h3>
@@ -175,6 +186,11 @@
           </select></div>
           <div><label for="f-citations">被引次数（可选）</label><input type="number" id="f-citations" min="0"></div>
           <div class="full"><label for="f-note">备注（可选）</label><input type="text" id="f-note"></div>
+          <div class="full"><label for="f-image">代表性论文配图（可选）</label>
+            <input type="file" id="f-image" accept="image/png,image/jpeg,image/webp,image/gif">
+            <div class="image-box" id="f-image-box" hidden><img id="f-image-preview" alt="配图预览"><button type="button" class="btn-xs" id="f-image-remove">移除配图</button></div>
+            <p class="hint">支持 JPG / PNG / WebP / GIF；点「保存并发布」时上传到仓库 <code>static/images/pubs/</code>，在首页代表作与论文页精选区展示缩略图。</p>
+          </div>
         </div>
         <div class="actions">
           <button class="btn btn-primary" type="submit">保存到草稿</button>
@@ -204,10 +220,28 @@
       <div id="role-list" style="margin-top:8px"><p class="hint" style="padding:12px">加载中…</p></div>
     </div>
 
+    <!-- 首页审稿期刊精选 -->
+    <div class="panel" id="tab-reviews" hidden>
+      <h2>首页审稿期刊 <span class="hint" id="rev-count"></span></h2>
+      <p class="hint">
+        首页「学术服务」板块只展示这里勾选的期刊，顺序即展示顺序；完整的 63 刊统计与次数条形图仍保留在
+        <code>教学与服务</code> 子页。建议在首页精选领域公认高声誉期刊，避免把高频 OA 期刊审稿放在最显眼位置。
+        徽标缩写由脚本自动去重（如 <code>EI</code> / <code>ECI</code> / <code>EIA</code>），不会重名。
+      </p>
+      <h3>已选期刊（首页展示顺序）</h3>
+      <div id="rev-selected"></div>
+      <h3>从 ORCID 审稿记录挑选</h3>
+      <div><label for="rev-search">搜索期刊名 / ISSN</label><input type="text" id="rev-search" placeholder="期刊名、ISSN…"></div>
+      <div class="candidates" id="rev-list"><p class="hint" style="padding:12px">加载中…</p></div>
+      <p class="source-note">来源：ORCID peer-review 公开记录，期刊名按 ISSN 经 Crossref / OpenAlex 解析（自动同步）。</p>
+    </div>
+
     <!-- News -->
     <div class="panel" id="tab-news" hidden>
       <h2>动态 News <span class="hint" id="news-count"></span></h2>
-      <p class="hint">中英文内容分别填写；英文站点优先显示英文内容，缺省时回退到中文。</p>
+      <p class="hint">中英文内容分别填写；英文站点优先显示英文内容，缺省时回退到中文。
+        另外，<strong>第一 / 通讯作者论文发表时会自动生成带年月的动态</strong>（由 ORCID 公开数据按发表年月派生，
+        标为「自动同步」），与这里的人工动态合并后按年月倒序在首页展示，随每次数据同步自动更新。</p>
       <div id="news-list"></div>
       <h3 id="news-form-title">发布新动态</h3>
       <form id="news-form">
@@ -237,7 +271,11 @@
   var API = "https://api.github.com";
 
   var token = localStorage.getItem(TOKEN_KEY) || "";
-  var state = { pubs: [], news: [], overrides: null, site: null, candidates: [], candByKey: {}, roleOverrides: {} };
+  var state = {
+    pubs: [], news: [], overrides: null, site: null,
+    candidates: [], candByKey: {}, roleOverrides: {},
+    reviewJournals: [], homeReviews: [], pendingImages: {}, pendingImage: null
+  };
   var editPub = -1, editNews = -1, dirty = false;
 
   var $ = function (id) { return document.getElementById(id); };
@@ -318,6 +356,17 @@
     var cls = role === "corresponding" || role === "both" ? " corr" : (role === "coauthor" ? " plain" : "");
     return '<span class="role-chip' + cls + '">' + esc(roleLabel(role)) + "</span>";
   }
+  function slugify(x) {
+    return String(x || "paper").toLowerCase().replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "").slice(0, 60) || "paper";
+  }
+  function imagePath(p, ext) { return "images/pubs/" + slugify(p.doi || p.title) + "." + ext; }
+  function showImagePreview(src) {
+    var box = $("f-image-box");
+    if (!src) { box.hidden = true; $("f-image-preview").removeAttribute("src"); return; }
+    box.hidden = false;
+    $("f-image-preview").src = src;
+  }
 
   // ---------- 登录 ----------
   function showLoggedOut() {
@@ -384,6 +433,8 @@
       state.site = st.json;
       state.pubs = (ov.json.selected_items || []).map(function (p) { return Object.assign({}, p); });
       state.news = (st.json.news || []).map(function (n) { return Object.assign({}, n); });
+      state.homeReviews = (ov.json.home_review_journals || []).slice();
+      state.pendingImages = {}; state.pendingImage = null;
       // 角色覆盖：新结构 role_overrides 为主，兼容旧版 corresponding 列表
       state.roleOverrides = {};
       Object.keys(ov.json.role_overrides || {}).forEach(function (k) {
@@ -396,7 +447,7 @@
       });
       dirty = false;
       $("dirty-note").textContent = "";
-      renderPubs(); renderNews();
+      renderPubs(); renderNews(); renderReviews();
       status($("save-status"), "已加载：代表作 " + state.pubs.length + " 篇，动态 " + state.news.length + " 条。", "ok");
     } catch (e) {
       status($("save-status"), e.message || "加载失败", "err");
@@ -411,6 +462,15 @@
       $("cand-list").innerHTML = '<p class="hint" style="padding:12px">候选成果库未加载，仍可手动添加自定义成果。</p>';
       $("role-list").innerHTML = '<p class="hint" style="padding:12px">候选成果库未加载，无法展示全部成果。</p>';
     }
+    try {
+      var rv = await fetch("review_journals.json", { cache: "no-store" });
+      var rvj = await rv.json();
+      state.reviewJournals = rvj.items || [];
+      if (!state.homeReviews.length) state.homeReviews = (rvj.featured_issns || []).slice();
+      renderReviews();
+    } catch (e) {
+      $("rev-list").innerHTML = '<p class="hint" style="padding:12px">审稿期刊清单未加载。</p>';
+    }
   }
   $("reload").addEventListener("click", function () { if (!dirty || confirm("放弃当前未发布的修改？")) loadAll(); });
 
@@ -422,7 +482,7 @@
     box.innerHTML = state.pubs.map(function (p, i) {
       var role = effectiveRole(p);
       var chip = roleChip(role);
-      var meta = [p.journal, p.year, p.citations != null ? p.citations + " 次被引" : "", p.doi ? "doi:" + p.doi : ""].filter(Boolean).join(" · ");
+      var meta = [p.journal, p.year, p.citations != null ? p.citations + " 次被引" : "", p.image ? "含配图" : "", p.doi ? "doi:" + p.doi : ""].filter(Boolean).join(" · ");
       return '<div class="item-row"><span class="order-num">' + (i + 1) + '</span><div class="item-main">' +
         '<div class="t">' + chip + esc(p.title || "（无标题）") + "</div>" +
         '<div class="m">' + esc(meta) + "</div></div>" +
@@ -459,12 +519,48 @@
     $("f-role").value = i >= 0 ? effectiveRole(p) : (p.role || "first");
     $("f-citations").value = p.citations == null ? "" : p.citations;
     $("f-note").value = p.note || "";
+    $("f-image").value = "";
+    state.pendingImage = null;
+    state.imageRemoved = false;
+    showImagePreview(p.image ? "../" + p.image : "");
     $("pub-form").hidden = false;
     $("pub-form-title").hidden = false;
     $("f-title").focus();
   }
   $("pub-new").addEventListener("click", function () { openPubForm(-1); });
-  $("pub-form-cancel").addEventListener("click", function () { $("pub-form").hidden = true; editPub = -1; });
+  $("pub-form-cancel").addEventListener("click", function () {
+    $("pub-form").hidden = true; editPub = -1;
+    state.pendingImage = null; showImagePreview("");
+  });
+  $("f-image").addEventListener("change", function (e) {
+    var f = e.target.files && e.target.files[0];
+    if (!f) return;
+    if (f.size > 4 * 1024 * 1024) {
+      status($("save-status"), "配图请小于 4 MB。", "err");
+      e.target.value = ""; return;
+    }
+    var ext = (f.name.split(".").pop() || "png").toLowerCase();
+    if (["jpg", "jpeg", "png", "webp", "gif"].indexOf(ext) === -1) {
+      status($("save-status"), "仅支持 JPG / PNG / WebP / GIF。", "err");
+      e.target.value = ""; return;
+    }
+    var reader = new FileReader();
+    reader.onload = function () {
+      var data = String(reader.result);
+      state.pendingImage = { ext: ext === "jpeg" ? "jpg" : ext, content: data.split(",")[1] };
+      state.imageRemoved = false;
+      showImagePreview(data);
+      markDirty();
+      status($("save-status"), "配图已加入草稿，点「保存并发布」上传。", "info");
+    };
+    reader.readAsDataURL(f);
+  });
+  $("f-image-remove").addEventListener("click", function () {
+    state.pendingImage = null; $("f-image").value = "";
+    showImagePreview(""); state.imageRemoved = true;
+    if (editPub >= 0 && state.pubs[editPub]) delete state.pubs[editPub].image;
+    markDirty();
+  });
   $("pub-form").addEventListener("submit", function (e) {
     e.preventDefault();
     var p = {
@@ -478,6 +574,15 @@
     });
     var y = parseInt($("f-year").value, 10); if (y) p.year = y;
     var c = parseInt($("f-citations").value, 10); if (!isNaN(c) && $("f-citations").value !== "") p.citations = c;
+    // 配图：新选择的文件随「保存并发布」上传，已有配图在编辑时保留
+    if (state.pendingImage) {
+      var rel = imagePath(p, state.pendingImage.ext);
+      p.image = rel;
+      state.pendingImages["static/" + rel] = state.pendingImage.content;
+      state.pendingImage = null;
+    } else if (editPub >= 0 && !state.imageRemoved && state.pubs[editPub] && state.pubs[editPub].image) {
+      p.image = state.pubs[editPub].image;
+    }
     var chosenRole = $("f-role").value;
     if (editPub >= 0) {
       // 成果库条目改角色写入统一的 role_overrides；自定义条目直接写 role
@@ -597,6 +702,57 @@
   $("role-search").addEventListener("input", renderRoles);
   $("role-filter").addEventListener("change", renderRoles);
 
+  // ---------- 首页审稿期刊精选 ----------
+  function renderReviews() {
+    $("rev-count").textContent = "已选 " + state.homeReviews.length + " 刊 / 共 " + state.reviewJournals.length + " 刊";
+    var byIssn = {};
+    state.reviewJournals.forEach(function (j) { byIssn[j.issn] = j; });
+    var selBox = $("rev-selected");
+    if (!state.homeReviews.length) {
+      selBox.innerHTML = '<p class="hint">尚未选择，首页将使用默认精选期刊（6 刊）。</p>';
+    } else {
+      selBox.innerHTML = state.homeReviews.map(function (issn, i) {
+        var j = byIssn[issn] || { name: issn, reviews: 0, initials: "—" };
+        return '<div class="item-row"><span class="order-num">' + (i + 1) + '</span><div class="item-main">' +
+          '<div class="t"><span class="role-chip plain">' + esc(j.initials) + "</span>" + esc(j.name) + "</div>" +
+          '<div class="m">' + esc([j.reviews + " 次审阅", "ISSN " + issn].join(" · ")) + "</div></div>" +
+          '<div class="item-ops">' +
+          '<button class="btn-xs" data-act="up" data-i="' + i + '">↑ 上移</button>' +
+          '<button class="btn-xs" data-act="down" data-i="' + i + '">↓ 下移</button>' +
+          '<button class="btn-xs danger" data-act="del" data-i="' + i + '">移除</button>' +
+          "</div></div>";
+      }).join("");
+    }
+    var q = ($("rev-search").value || "").toLowerCase();
+    var used = {}; state.homeReviews.forEach(function (x) { used[x] = true; });
+    var list = state.reviewJournals.filter(function (j) {
+      return !q || ((j.name || "") + " " + (j.issn || "")).toLowerCase().indexOf(q) !== -1;
+    });
+    if (!list.length) { $("rev-list").innerHTML = '<p class="hint" style="padding:12px">没有匹配的期刊。</p>'; return; }
+    $("rev-list").innerHTML = list.map(function (j) {
+      return '<label class="rev-row"><input type="checkbox" value="' + esc(j.issn) + '"' + (used[j.issn] ? " checked" : "") + '>' +
+        '<span class="rv-main"><span class="rv-name">' + esc(j.name) + "</span>" +
+        '<span class="rv-meta">' + esc([j.initials, j.reviews + " 次审阅", "ISSN " + j.issn].filter(Boolean).join(" · ")) + "</span></span></label>";
+    }).join("");
+  }
+  $("rev-search").addEventListener("input", renderReviews);
+  $("rev-list").addEventListener("change", function (e) {
+    var box = e.target.closest("input[type=checkbox]"); if (!box) return;
+    var i = state.homeReviews.indexOf(box.value);
+    if (box.checked && i === -1) state.homeReviews.push(box.value);
+    if (!box.checked && i !== -1) state.homeReviews.splice(i, 1);
+    markDirty(); renderReviews();
+  });
+  $("rev-selected").addEventListener("click", function (e) {
+    var b = e.target.closest("[data-act]"); if (!b) return;
+    var i = parseInt(b.dataset.i, 10), act = b.dataset.act;
+    if (act === "up" && i > 0) { var t = state.homeReviews[i - 1]; state.homeReviews[i - 1] = state.homeReviews[i]; state.homeReviews[i] = t; }
+    else if (act === "down" && i < state.homeReviews.length - 1) { var t2 = state.homeReviews[i + 1]; state.homeReviews[i + 1] = state.homeReviews[i]; state.homeReviews[i] = t2; }
+    else if (act === "del") state.homeReviews.splice(i, 1);
+    else return;
+    markDirty(); renderReviews();
+  });
+
   // ---------- News ----------
   function renderNews() {
     $("news-count").textContent = "共 " + state.news.length + " 条";
@@ -649,6 +805,7 @@
       Array.prototype.forEach.call(document.querySelectorAll("[data-tab]"), function (x) { x.classList.toggle("is-active", x === b); });
       $("tab-pubs").hidden = b.dataset.tab !== "pubs";
       $("tab-roles").hidden = b.dataset.tab !== "roles";
+      $("tab-reviews").hidden = b.dataset.tab !== "reviews";
       $("tab-news").hidden = b.dataset.tab !== "news";
     });
   });
@@ -669,6 +826,15 @@
     if (sha) body.sha = sha;
     var r = await api("/repos/" + OWNER + "/" + REPO + "/contents/" + path, { method: "PUT", body: body });
     if (!r.ok) throw new Error(apiError(r, "提交 " + path + " 失败"));
+    return r.data;
+  }
+  async function putBinary(path, content, message) {
+    // 图片上传到 static/，contents API 需要 base64 原文（不是 JSON 字符串）
+    var cur = await api("/repos/" + OWNER + "/" + REPO + "/contents/" + path + "?ref=" + BRANCH);
+    var body = { message: message, content: content, branch: BRANCH };
+    if (cur.ok && cur.data.sha) body.sha = cur.data.sha;
+    var r = await api("/repos/" + OWNER + "/" + REPO + "/contents/" + path, { method: "PUT", body: body });
+    if (!r.ok) throw new Error(apiError(r, "上传 " + path + " 失败"));
     return r.data;
   }
   $("save-all").addEventListener("click", async function () {
@@ -696,17 +862,25 @@
         selected_items: pubs,
         selected: pubs.map(function (p) { return p.doi || p.title; }).filter(Boolean),
         role_overrides: roleOverrides,
-        corresponding: corresponding
+        corresponding: corresponding,
+        home_review_journals: state.homeReviews.slice()
       });
       var nextSite = Object.assign({}, st.json, { news: state.news });
-      var msg = "chore(content): 后台更新代表性成果与动态";
+      var msg = "chore(content): 后台更新代表性成果、审稿期刊与动态";
       var results = [];
+      var paths = Object.keys(state.pendingImages);
+      for (var i = 0; i < paths.length; i++) {
+        status($("save-status"), "正在上传配图 " + (i + 1) + " / " + paths.length + "…", "info");
+        await putBinary(paths[i], state.pendingImages[paths[i]], "chore(content): 上传代表作配图");
+      }
       if (JSON.stringify(nextOv) !== JSON.stringify(ov.json)) results.push(await putFile("data/overrides.json", ov.sha, nextOv, msg));
       if (JSON.stringify(nextSite) !== JSON.stringify(st.json)) results.push(await putFile("data/site.json", st.sha, nextSite, msg));
       state.overrides = nextOv; state.site = nextSite;
+      state.pendingImages = {};
       dirty = false; $("dirty-note").textContent = "";
       var link = results.length && results[0].content && results[0].content.html_url;
-      status($("save-status"), "已提交 " + results.length + " 个文件。GitHub Actions 将重新生成数据（代表作、角色角标、CV PDF）并部署，约 2–3 分钟后生效（若仍看到旧内容请强制刷新）。" +
+      status($("save-status"), "已提交 " + results.length + " 个数据文件" + (paths.length ? "、" + paths.length + " 张配图" : "") +
+        "。GitHub Actions 将重新生成数据（代表作、角色角标、审稿精选、自动动态、CV PDF）并部署，约 2–3 分钟后生效（若仍看到旧内容请强制刷新）。" +
         (link ? " 查看：" + link : ""), "ok");
     } catch (e) {
       status($("save-status"), e.message || "保存失败", "err");

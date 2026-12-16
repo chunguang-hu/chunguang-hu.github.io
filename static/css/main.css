@@ -358,6 +358,41 @@ a.lang-opt:hover { background: var(--bg-soft); color: var(--text); text-decorati
 .badge-doi { font-family: var(--mono); font-size: .68rem; background: transparent; border-color: var(--line); color: var(--text-3); }
 .pub-empty { color: var(--text-3); padding: 2.2rem 0; text-align: center; }
 
+/* 代表作配图（后台上传）与折叠展开 */
+.pub-main { min-width: 0; }
+.pub-item.has-image .pub-main {
+  display: grid; grid-template-columns: 118px minmax(0, 1fr);
+  gap: 14px; align-items: start;
+}
+.pub-text { min-width: 0; }
+.pub-thumb {
+  display: block; overflow: hidden; border-radius: var(--radius-sm);
+  border: 1px solid var(--line); background: var(--bg-inset);
+}
+.pub-thumb img {
+  display: block; width: 100%; height: auto; aspect-ratio: 4 / 3;
+  object-fit: cover; transition: transform .25s var(--ease);
+}
+.pub-thumb:hover img { transform: scale(1.04); }
+.pub-expand { margin: 1rem 0 .4rem; }
+.pub-expand-btn {
+  display: inline-flex; align-items: center; gap: 6px; list-style: none;
+  cursor: pointer; user-select: none;
+}
+.pub-expand-btn::-webkit-details-marker { display: none; }
+.pub-expand-btn::marker { content: ""; }
+.pub-expand-btn::after { content: "▾"; font-size: .8rem; transition: transform .18s var(--ease); }
+.pub-expand[open] .pub-expand-btn::after { transform: rotate(180deg); }
+.pub-expand-close, .pub-expand[open] .pub-expand-open { display: none; }
+.pub-expand[open] .pub-expand-close { display: inline; }
+.pub-list-extra { margin-top: .5rem; }
+.news-timeline .t-head { line-height: 1.6; }
+.news-auto {
+  display: inline-block; margin-left: .55em; padding: 1px 7px;
+  font-size: .68rem; font-weight: 600; vertical-align: 1px;
+  border-radius: var(--radius-pill); background: var(--accent-soft); color: var(--accent);
+}
+
 /* 代表作 / 最新发表 切换 + 作者角色角标 */
 .pub-controls {
   display: flex; flex-wrap: wrap; align-items: center;
@@ -415,9 +450,9 @@ a.lang-opt:hover { background: var(--bg-soft); color: var(--text); text-decorati
 .review-chip:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; background: var(--accent-soft); }
 .review-badge {
   flex: none; display: grid; place-items: center;
-  width: 24px; height: 24px; border-radius: 7px;
+  width: auto; min-width: 24px; height: 24px; padding: 0 5px; border-radius: 7px;
   background: var(--accent-soft); color: var(--accent);
-  font-size: .62rem; font-weight: 600; letter-spacing: .02em;
+  font-size: .6rem; font-weight: 600; letter-spacing: .02em; white-space: nowrap;
   font-family: var(--font);
 }
 .review-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 200px; }
@@ -667,6 +702,8 @@ td { color: var(--text-2); }
   }
   .hero h1 { font-size: clamp(2rem, 9vw, 2.6rem); }
   .pub-item { grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 14px 8px; }
+  .pub-item.has-image .pub-main { grid-template-columns: 84px minmax(0, 1fr); gap: 10px; }
+  .pub-expand-btn { width: 100%; justify-content: center; }
   .pub-list-selected .pub-item { padding-left: 9px; }
   .pub-switch { display: flex; width: 100%; }
   .pub-tab { flex: 1; padding: 8px 10px; }

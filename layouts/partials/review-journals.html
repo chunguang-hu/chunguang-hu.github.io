@@ -17,6 +17,10 @@
   </div>
 
   {{- $items := $rj.items -}}
+  {{- if $compact -}}
+    {{- /* 首页用后台「首页审稿期刊」精选（按 ISSN 指定顺序）；完整 63 刊在教学与服务页 */ -}}
+    {{- with $rj.featured_items }}{{- $items = . }}{{- end -}}
+  {{- end -}}
   {{- if gt $limit 0 -}}{{- $items = first $limit $items -}}{{- end -}}
 
   {{- if $compact -}}

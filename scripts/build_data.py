@@ -10,10 +10,13 @@
 
 输出：
   data/publications.json   首页与论文页的条目
+  data/auto_news.json      由第一/通讯作者论文按年月自动派生的高含金量动态
   data/metrics.json        引用指标（OpenAlex 自动 + Scholar 手动并列）
   data/profile.json        个人资料
   data/timeline.json       学术时间线（任职/教育/基金/服务）
   static/downloads/publications.bib   可下载 BibTeX
+  static/admin/candidates.json        后台「从成果库挑选」候选库
+  static/admin/review_journals.json   后台「首页审稿期刊」可编辑清单
 """
 from __future__ import annotations
 
@@ -34,10 +37,26 @@ OVERRIDES_TEMPLATE = {
     "selected_items": [],
     "corresponding": [],
     "role_overrides": {},
+    "home_review_journals": [],
+    "auto_news_enabled": True,
+    "auto_news_limit": 8,
+    "home_selected_limit": 6,
     "items": {},
     "extra_items": [],
-    "notes": "按 DOI（小写）或标题作为 key。role_overrides 是后台「全部成果与角色」维护的本人角色覆盖（first / corresponding / both / coauthor），对首页、论文页、CV、PDF 全站生效；selected_items 为后台维护的代表作完整清单（顺序即展示顺序），未设置时回退到 selected（DOI 列表）+ 自动影响力补足；items 可用字段: title_zh, authors, featured, hidden, role, pdf_url, note, tags, year, journal。后台 /admin/ 可直接维护代表作、角色与 site.json 的 news，无需修改代码。",
+    "notes": "按 DOI（小写）或标题作为 key。role_overrides 是后台「全部成果与角色」维护的本人角色覆盖（first / corresponding / both / coauthor），对首页、论文页、CV、PDF 全站生效；selected_items 为后台维护的代表作完整清单（顺序即展示顺序），未设置时回退到 selected（DOI 列表）+ 自动影响力补足；home_selected_limit 控制首页默认展示篇数，其余折叠；home_review_journals 按 ISSN 指定首页精选审稿期刊；auto_news_enabled / auto_news_limit 控制由一作/通讯论文自动生成的动态。items 可用字段: title_zh, authors, featured, hidden, role, pdf_url, note, tags, year, journal。后台 /admin/ 可直接维护代表作、角色、审稿期刊与 site.json 的 news，无需修改代码。",
 }
+
+# 首页默认精选的高声誉审稿期刊（按 ISSN）；后台「首页审稿期刊」可随时改。
+# 完整 63 刊统计仍保留在「教学与服务」子页。
+DEFAULT_HOME_REVIEW_ISSNS = [
+    "2210-6707",  # Sustainable Cities and Society
+    "0195-9255",  # Environmental Impact Assessment Review
+    "0360-1323",  # Building and Environment
+    "0959-6526",  # Journal of Cleaner Production
+    "2212-0955",  # Urban Climate
+    "1569-8432",  # International Journal of Applied Earth Observation and Geoinformation
+]
+SELECTED_BADGE_STOPWORDS = {"of", "and", "the", "for", "in", "a", "an", "&"}
 
 # 代表性成果的影响力权重：期刊层级为主，辅以单篇被引与年份近度。
 # 仅当 overrides.selected 未列满 6 篇时用于自动补足；人工指定顺序始终优先。
@@ -229,6 +248,104 @@ def write_candidates(items: list[dict]) -> None:
                {"generated_at": now_iso(), "total": len(out), "items": out})
 
 
+def write_review_candidates(items: list[dict], featured: list[str]) -> None:
+    """后台「首页审稿期刊」用的完整期刊清单（随 ORCID 同步自动更新）。"""
+    out = [{
+        "issn": i.get("issn") or "",
+        "name": i.get("name") or "",
+        "publisher": i.get("publisher") or "",
+        "reviews": i.get("reviews") or 0,
+        "initials": i.get("initials") or "",
+        "first_year": i.get("first_year"),
+        "last_year": i.get("last_year"),
+    } for i in items]
+    write_json(STATIC / "admin" / "review_journals.json",
+               {"generated_at": now_iso(), "total": len(out),
+                "featured_issns": featured, "items": out})
+
+
+def _badge_words(name: str) -> list[str]:
+    return [w for w in re.split(r"[^A-Za-z0-9]+", str(name or ""))
+            if w and w.lower() not in SELECTED_BADGE_STOPWORDS]
+
+
+def _unique_initials(items: list[dict]) -> None:
+    """重算期刊徽标缩写，确保同一批期刊内不重名（例如 EI 曾同时代表三份期刊）。
+
+    优先用实词首字母（最多 3 个）；冲突时依次尝试「首词前 2 字母 + 其余首字母」、
+    「首字母 + 第二词前 2 字母」，最后加序号兜底。结果只依赖期刊顺序，可重复生成。
+    """
+    used: set[str] = set()
+    for it in items:
+        words = _badge_words(it.get("name"))
+        if not words:
+            it["initials"] = "—"
+            continue
+        cands = ["".join(w[0].upper() for w in words[:3])]
+        if len(words) > 3:
+            cands.append("".join(w[0].upper() for w in words[:4]))
+        cands.append(words[0][:2].upper() + "".join(w[0].upper() for w in words[1:3]))
+        if len(words) > 1:
+            cands.append(words[0][0].upper() + words[1][:2].lower())
+        chosen = ""
+        for c in cands:
+            c = c[:4]
+            if c and c not in used:
+                chosen = c
+                break
+        if not chosen:
+            n = 2
+            while f"{cands[0][:3]}{n}" in used:
+                n += 1
+            chosen = f"{cands[0][:3]}{n}"
+        used.add(chosen)
+        it["initials"] = chosen
+
+
+def _news_date(item: dict) -> str:
+    """ORCID 的 date 形如 2026-11 / 2026-07-14 / 2026；统一成 2026.11 / 2026。"""
+    raw = str(item.get("date") or "")
+    m = re.match(r"^(\d{4})-(\d{2})", raw)
+    if m:
+        return f"{m.group(1)}.{m.group(2)}"
+    return str(item.get("year") or "")
+
+
+def write_auto_news(items: list[dict]) -> None:
+    """一作/通讯论文发表时自动派生的高含金量动态（按年月倒序）。
+
+    人工动态在 data/site.json 的 news 中维护；本文件由 ORCID/OpenAlex 同步自动生成，
+    不与后台草稿冲突。首页把两者合并后按日期倒序展示。
+    """
+    out = []
+    for it in items:
+        role = it.get("role") or "coauthor"
+        if role not in LEAD_ROLES:
+            continue
+        journal = it.get("journal") or ""
+        title = it.get("title") or ""
+        date = _news_date(it)
+        if not date:
+            continue
+        label = {"first": "第一作者", "corresponding": "通讯作者",
+                 "both": "第一作者兼通讯作者"}.get(role, "第一作者")
+        label_en = {"first": "first author", "corresponding": "corresponding author",
+                    "both": "first and corresponding author"}.get(role, "first author")
+        out.append({
+            "date": date,
+            "text": f"以{label}在《{journal}》发表论文：{title}",
+            "text_en": f"Published as {label_en} in {journal}: {title}",
+            "role": role,
+            "journal": journal,
+            "title": title,
+            "doi": it.get("doi") or "",
+            "citations": it.get("citations"),
+            "kind": "auto",
+        })
+    out.sort(key=lambda x: (x["date"], x.get("citations") or 0, x["title"]), reverse=True)
+    write_json(DATA / "auto_news.json", {"generated_at": now_iso(), "total": len(out), "items": out})
+
+
 def main() -> int:
     ensure_dirs()
     _ensure_manual_files()
@@ -285,6 +402,7 @@ def main() -> int:
             "title_zh": "",
             "authors": raw.get("authors") or [],
             "year": raw.get("year"),
+            "date": raw.get("date") or "",
             "journal": raw.get("journal") or "",
             "type": raw.get("type"),
             "type_label": raw.get("type_label") or "其他",
@@ -302,7 +420,7 @@ def main() -> int:
         }
         # 人工覆盖（含按标题或 DOI 索引）
         patch = ov.get("items", {}).get(doi) or ov.get("items", {}).get(title) or {}
-        for k in ("title_zh", "authors", "pdf_url", "note", "tags", "year", "journal", "kind", "featured", "hidden", "role"):
+        for k in ("title_zh", "authors", "pdf_url", "note", "tags", "year", "journal", "kind", "featured", "hidden", "role", "image"):
             if k in patch:
                 item[k] = patch[k]
         if item["featured"] or key in featured:
@@ -396,6 +514,13 @@ def main() -> int:
         for it in selected:
             it["selected"] = True
 
+    # 「★ 代表作」角标的正确位置：全量列表（首页「最新发表」、论文页「全部成果」）
+    # 用 selected 字段判断某篇是否入选代表作；首页「代表作」标签页则由模板抑制该角标，
+    # 避免板块内全员重复贴标。
+    sel_ids = {i["id"] for i in selected}
+    for it in visible:
+        it["selected"] = it["id"] in sel_ids
+
     # 预分组：避免在 Hugo 模板里对混合类型做排序，渲染更可靠
     by_year: dict[str, list[dict]] = {}
     for it in visible:
@@ -472,6 +597,15 @@ def main() -> int:
     max_reviews = max((i.get("reviews") or 0 for i in review_items), default=0)
     for it in review_items:
         it["share"] = round((it.get("reviews") or 0) * 100 / max_reviews) if max_reviews else 0
+    # 徽标缩写去重：Ecological Indicators / Ecological Informatics 曾同为 EI
+    _unique_initials(review_items)
+    # 首页精选：后台可编辑（overrides.home_review_journals，按 ISSN 指定顺序）；
+    # 完整 63 刊列表仍由「教学与服务」子页展示。
+    home_issns = [str(x).strip() for x in (ov.get("home_review_journals") or []) if str(x).strip()]
+    if not home_issns:
+        home_issns = list(DEFAULT_HOME_REVIEW_ISSNS)
+    by_issn = {i.get("issn"): i for i in review_items if i.get("issn")}
+    featured_items = [by_issn[k] for k in home_issns if k in by_issn]
     review_payload = {
         "generated_at": now_iso(),
         "available": bool(reviews_raw.get("available")) and bool(review_items),
@@ -482,10 +616,13 @@ def main() -> int:
         "year_to": reviews_raw.get("year_to"),
         "max_reviews": max_reviews,
         "items": review_items,
+        "featured_issns": home_issns,
+        "featured_items": featured_items,
         "source": "ORCID 公共 API（peer-review 记录）+ Crossref / OpenAlex 期刊名解析",
         "override_file": "data/review_journals_override.json",
     }
     write_json(DATA / "review_journals.json", review_payload)
+    write_review_candidates(review_items, home_issns)
 
     timeline = {
         "employment": orcid_profile.get("employment", []),
@@ -499,6 +636,7 @@ def main() -> int:
 
     write_bibtex(visible)
     write_candidates(visible)
+    write_auto_news(visible)
     print(f"[build_data] 完成：{pub_payload['total']} 条展示成果"
           f"（正式论文 {pub_payload['articles']} 条）")
     return 0
