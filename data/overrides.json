@@ -212,7 +212,8 @@
       "doi": "10.1080/13504509.2026.2698121",
       "url": "https://doi.org/10.1080/13504509.2026.2698121",
       "year": 2026,
-      "citations": 1
+      "citations": 1,
+      "image": "images/pubs/10-1080-13504509-2026-2698121.jpg"
     },
     {
       "title": "Spatiotemporal non-stationarity and heterogeneity in atmospheric aerosol pollution regulation by subtropical urban green space: A GTNNWR-Based study in Shenzhen, China",
@@ -228,7 +229,8 @@
       "doi": "10.1016/j.envpol.2026.127674",
       "url": "https://doi.org/10.1016/j.envpol.2026.127674",
       "year": 2026,
-      "citations": 4
+      "citations": 4,
+      "image": "images/pubs/10-1016-j-envpol-2026-127674.jpg"
     },
     {
       "title": "Decoding urban heat and cold cores: spatiotemporal evolution and multidimensional drivers in hyper-urbanized regions",
@@ -243,21 +245,23 @@
       "doi": "10.1186/s13717-026-00724-2",
       "url": "https://doi.org/10.1186/s13717-026-00724-2",
       "year": 2026,
-      "citations": 3
+      "citations": 3,
+      "image": "images/pubs/10-1186-s13717-026-00724-2.jpg"
     },
     {
-      "doi": "10.1007/s11769-023-1397-2",
       "title": "Multi-Scenario Simulation of the Impact of Land Use Change on the Ecosystem Service Value in the Suzhou-Wuxi-Changzhou Metropolitan Area, China",
       "authors": [
         "Bin Wang",
         "Chunguang Hu",
         "Yushuo Zhang"
       ],
-      "journal": "Chinese Geographical Science",
-      "year": 2023,
       "role": "corresponding",
+      "journal": "Chinese Geographical Science",
+      "doi": "10.1007/s11769-023-1397-2",
       "url": "https://doi.org/10.1007/s11769-023-1397-2",
-      "citations": 29
+      "year": 2023,
+      "citations": 29,
+      "image": "images/pubs/10-1007-s11769-023-1397-2.jpg"
     }
   ],
   "corresponding": [
